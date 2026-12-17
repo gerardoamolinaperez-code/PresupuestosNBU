@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nbu-presupuesto-v3';
+const CACHE_NAME = 'nbu-presupuesto-v4';
 const APP_SHELL = [
   './', './index.html', './styles.css', './app.js', './practices.json',
   './manifest.json', './icon-192.png', './icon-512.png'
@@ -22,7 +22,7 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
-  if (url.origin !== self.location.origin) return; // Never cache external fonts or services.
+  if (url.origin !== self.location.origin) return;
 
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);

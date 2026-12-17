@@ -12,18 +12,22 @@ const DEFAULT_ADMIN_PASS = 'laboratorio';
 
 let practicesDB = [];       // base + overrides
 let budgetItems = [];       // current budget lines
-let searchTimeout = null;
+let nameSearchTimeout = null;
 let adminDraft = new Map();
+
+let codeCandidate = null;   // single matching practice for code input
+let nameMatches = [];       // list of matching practices for name input
+let nameActiveIndex = -1;   // highlighted index in name suggestions
 
 // ---------- Utils ----------
 function formatMoney(value) {
-  if (isNaN(value) || value === null || value === undefined) return '$0,00';
+  if (isNaN(value) || value === null || value === undefined) return '$0';
   return new Intl.NumberFormat('es-AR', {
     style: 'currency',
     currency: 'ARS',
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2
-  }).format(value);
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0
+  }).format(Math.round(Number(value)));
 }
 
 function parseMoney(str) {
@@ -52,10 +56,19 @@ function escapeHtml(value) {
 }
 
 function formatNumberAR(num) {
+  const rounded = Math.round(Number(num) || 0);
   return new Intl.NumberFormat('es-AR', {
-    minimumFractionDigits: 2,
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0
+  }).format(rounded);
+}
+
+function formatUBNumber(num) {
+  const val = Number(num) || 0;
+  return new Intl.NumberFormat('es-AR', {
+    minimumFractionDigits: Number.isInteger(val) ? 0 : 1,
     maximumFractionDigits: 2
-  }).format(num);
+  }).format(val);
 }
 
 function showToast(msg, type = 'success') {
@@ -98,7 +111,6 @@ async function loadPractices() {
       };
     });
 
-    // Also include any new practices that were added only via overrides
     Object.keys(overrides).forEach(code => {
       const ov = overrides[code];
       if (/^[A-Za-z0-9_-]{1,40}$/.test(code) && !practicesDB.find(p => p.code === code) &&
@@ -201,8 +213,7 @@ function initBudget() {
   renderBudget();
 }
 
-function addPractice(practice) {
-  // Allow duplicates with confirmation
+function addPractice(practice, sourceInput = null) {
   const exists = budgetItems.some(i => i.code === practice.code);
   if (exists) {
     if (!confirm(`La práctica ${practice.code} ya está en el presupuesto.\n¿Desea agregarla de nuevo?`)) {
@@ -219,8 +230,20 @@ function addPractice(practice) {
     locked: false
   });
   renderBudget();
-  document.getElementById('searchInput').value = '';
-  document.getElementById('suggestions').classList.remove('visible');
+
+  const codeInput = document.getElementById('codeSearchInput');
+  const nameInput = document.getElementById('nameSearchInput');
+  codeInput.value = '';
+  nameInput.value = '';
+  codeCandidate = null;
+  nameMatches = [];
+  nameActiveIndex = -1;
+  document.getElementById('codeSuggestions').classList.remove('visible');
+  document.getElementById('nameSuggestions').classList.remove('visible');
+
+  if (sourceInput) {
+    sourceInput.focus();
+  }
 }
 
 function removePractice(id) {
@@ -240,7 +263,7 @@ function updateItemUB(id, value) {
     return;
   }
   item.ub = parsed;
-  renderBudget(false); // don't rebuild whole table, just costs
+  renderBudget(false);
 }
 
 function toggleDerivacion(id) {
@@ -276,11 +299,11 @@ function renderBudget(full = true) {
           <td class="code">${escapeHtml(item.code)}</td>
           <td class="name">${escapeHtml(item.name)}</td>
           <td class="no-print">
-            <input type="text" class="ub-input" value="${formatNumberAR(item.ub)}" data-id="${item.id}" inputmode="decimal">
+            <input type="text" class="ub-input" value="${formatUBNumber(item.ub)}" data-id="${item.id}" inputmode="decimal">
           </td>
           <td class="no-print">
             <div class="checkbox-wrap">
-              <input type="checkbox" ${item.derivacion ? 'checked' : ''} data-id="${item.id}" ${item.locked ? 'disabled' : ''}>
+              <input type="checkbox" ${item.derivacion ? 'checked' : ''} data-id="${item.id}" title="Derivación">
             </div>
           </td>
           <td class="cost no-print">${formatMoney(cost)}</td>
@@ -291,13 +314,15 @@ function renderBudget(full = true) {
         tbody.appendChild(tr);
       });
 
-      // Attach events
       tbody.querySelectorAll('.ub-input').forEach(input => {
         input.addEventListener('change', (e) => {
           updateItemUB(e.target.dataset.id, e.target.value);
         });
         input.addEventListener('blur', (e) => {
-          e.target.value = formatNumberAR(parseMoney(e.target.value));
+          const parsed = parseMoney(e.target.value);
+          if (Number.isFinite(parsed) && parsed >= 0) {
+            e.target.value = formatUBNumber(parsed);
+          }
         });
       });
 
@@ -314,7 +339,6 @@ function renderBudget(full = true) {
       });
     }
   } else {
-    // Only update costs
     tbody.querySelectorAll('tr').forEach(tr => {
       const id = tr.dataset.id;
       const item = budgetItems.find(i => i.id === id);
@@ -324,11 +348,9 @@ function renderBudget(full = true) {
     });
   }
 
-  // Totals
   const total = calcTotal();
   document.getElementById('totalCalculado').textContent = formatMoney(total);
 
-  // Auto-fill total a cobrar only if empty or was matching previous
   const totalInput = document.getElementById('totalACobrar');
   if (!totalInput.dataset.touched) {
     totalInput.value = formatNumberAR(total);
@@ -336,9 +358,79 @@ function renderBudget(full = true) {
 }
 
 // ---------- Search ----------
-function handleSearch(query) {
-  const box = document.getElementById('suggestions');
-  query = query.trim().toLowerCase();
+function expandShortCode(rawValue) {
+  const digits = String(rawValue || '').replace(/\D/g, '');
+  if (!digits) return '';
+  if (digits.length >= 6) return digits.slice(0, 6);
+  if (digits.length === 5) return '6' + digits;
+  // 1 digit -> 66000 + d
+  // 2 digits -> 6600 + dd
+  // 3 digits -> 660 + ddd
+  // 4 digits -> 66 + dddd
+  return '66' + '0'.repeat(4 - digits.length) + digits;
+}
+
+function handleCodeSearch(rawQuery) {
+  const box = document.getElementById('codeSuggestions');
+  const digits = String(rawQuery || '').replace(/\D/g, '');
+  codeCandidate = null;
+
+  if (!digits) {
+    box.classList.remove('visible');
+    box.innerHTML = '';
+    return;
+  }
+
+  const expandedCode = expandShortCode(digits);
+  const practice = getPracticeByCode(expandedCode);
+
+  if (!practice) {
+    box.innerHTML = `<div class="suggestion-item" style="cursor:default;color:var(--text-muted)">Sin coincidencia para ${escapeHtml(expandedCode)}</div>`;
+    box.classList.add('visible');
+    return;
+  }
+
+  codeCandidate = practice;
+  box.innerHTML = `
+    <div class="suggestion-item active" data-code="${escapeHtml(practice.code)}">
+      <span class="suggestion-code">${escapeHtml(practice.code)}</span>
+      <span class="suggestion-name">${escapeHtml(practice.name)}</span>
+    </div>
+  `;
+  box.classList.add('visible');
+
+  const itemEl = box.querySelector('.suggestion-item[data-code]');
+  if (itemEl) {
+    itemEl.addEventListener('click', () => {
+      addPractice(practice, document.getElementById('codeSearchInput'));
+    });
+  }
+}
+
+function normalizeText(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase();
+}
+
+function updateNameActiveHighlight() {
+  const box = document.getElementById('nameSuggestions');
+  const items = box.querySelectorAll('.suggestion-item[data-code]');
+  items.forEach((el, idx) => {
+    const isActive = idx === nameActiveIndex;
+    el.classList.toggle('active', isActive);
+    if (isActive) {
+      el.scrollIntoView({ block: 'nearest' });
+    }
+  });
+}
+
+function handleNameSearch(rawQuery) {
+  const box = document.getElementById('nameSuggestions');
+  const query = normalizeText(rawQuery).trim();
+  nameMatches = [];
+  nameActiveIndex = -1;
 
   if (query.length < 1) {
     box.classList.remove('visible');
@@ -346,38 +438,29 @@ function handleSearch(query) {
     return;
   }
 
-  let results = [];
+  nameMatches = practicesDB
+    .filter(p => normalizeText(p.name).includes(query))
+    .slice(0, 30);
 
-  // Exact code match priority
-  if (/^\d+$/.test(query)) {
-    results = practicesDB.filter(p => p.code.startsWith(query));
-  } else {
-    results = practicesDB.filter(p =>
-      p.name.toLowerCase().includes(query) || p.code.includes(query)
-    );
-  }
-
-  results = results.slice(0, 30);
-
-  if (results.length === 0) {
+  if (nameMatches.length === 0) {
     box.innerHTML = `<div class="suggestion-item" style="cursor:default;color:var(--text-muted)">Sin resultados</div>`;
     box.classList.add('visible');
     return;
   }
 
-  box.innerHTML = results.map(p => `
-    <div class="suggestion-item" data-code="${escapeHtml(p.code)}">
+  nameActiveIndex = 0;
+  box.innerHTML = nameMatches.map((p, idx) => `
+    <div class="suggestion-item ${idx === 0 ? 'active' : ''}" data-code="${escapeHtml(p.code)}" data-index="${idx}">
       <span class="suggestion-code">${escapeHtml(p.code)}</span>
-      <span class="suggestion-name">${escapeHtml(p.name)}
+      <span class="suggestion-name">${escapeHtml(p.name)}</span>
     </div>
   `).join('');
-
   box.classList.add('visible');
 
   box.querySelectorAll('.suggestion-item[data-code]').forEach(el => {
     el.addEventListener('click', () => {
       const practice = getPracticeByCode(el.dataset.code);
-      if (practice) addPractice(practice);
+      if (practice) addPractice(practice, document.getElementById('nameSearchInput'));
     });
   });
 }
@@ -391,8 +474,13 @@ function clearBudget() {
   document.getElementById('fechaNac').value = '';
   document.getElementById('dni').value = '';
   document.getElementById('celular').value = '';
-  document.getElementById('searchInput').value = '';
-  document.getElementById('suggestions').classList.remove('visible');
+  document.getElementById('codeSearchInput').value = '';
+  document.getElementById('nameSearchInput').value = '';
+  codeCandidate = null;
+  nameMatches = [];
+  nameActiveIndex = -1;
+  document.getElementById('codeSuggestions').classList.remove('visible');
+  document.getElementById('nameSuggestions').classList.remove('visible');
 
   const totalInput = document.getElementById('totalACobrar');
   totalInput.value = '';
@@ -429,9 +517,10 @@ function preparePrint() {
     patient.appendChild(line);
   });
 
-  document.getElementById('printTotal').textContent = `Total: $${totalACobrar}`;
+  const rawTotal = parseMoney(document.getElementById('totalACobrar').value);
+  const totalFinal = Number.isFinite(rawTotal) && rawTotal >= 0 ? rawTotal : calcTotal();
+  document.getElementById('printTotal').textContent = `Total: ${formatMoney(totalFinal)}`;
 
-  // Hide cost/ub/deriv columns via CSS already (.no-print)
   window.print();
 }
 
@@ -464,9 +553,11 @@ function checkAdminPass() {
 
 function renderAdminList(query) {
   const list = document.getElementById('adminList');
-  query = query.trim().toLowerCase();
+  query = normalizeText(query).trim();
   let items = practicesDB;
-  if (query) items = practicesDB.filter(p => p.code.includes(query) || p.name.toLowerCase().includes(query));
+  if (query) {
+    items = practicesDB.filter(p => p.code.includes(query) || normalizeText(p.name).includes(query));
+  }
   items = items.slice(0, 50);
   list.replaceChildren();
 
@@ -482,7 +573,7 @@ function renderAdminList(query) {
     name.type = 'text'; name.className = 'admin-name'; name.value = draft.name;
     name.dataset.code = p.code; name.setAttribute('aria-label', `Nombre de ${p.code}`);
     const ub = document.createElement('input');
-    ub.type = 'text'; ub.className = 'admin-ub'; ub.value = formatNumberAR(draft.ub);
+    ub.type = 'text'; ub.className = 'admin-ub'; ub.value = formatUBNumber(draft.ub);
     ub.dataset.code = p.code; ub.inputMode = 'decimal'; ub.setAttribute('aria-label', `UB de ${p.code}`);
     const label = document.createElement('span'); label.textContent = 'UB';
     row.append(code, name, ub, label);
@@ -579,7 +670,7 @@ async function init() {
   loadLogo();
   initBudget();
 
-  // Events
+  // UB inputs
   ['ubInterno', 'ubDerivacion'].forEach(id => {
     const input = document.getElementById(id);
     input.addEventListener('change', () => {
@@ -589,14 +680,14 @@ async function init() {
         input.value = localStorage.getItem(id === 'ubInterno' ? STORAGE_KEYS.ubInterno : STORAGE_KEYS.ubDerivacion) || '';
         return;
       }
-      input.value = formatNumberAR(value);
+      input.value = formatUBNumber(value);
       saveUBValues();
       renderBudget(false);
     });
     input.addEventListener('blur', () => {
       const value = parseMoney(input.value);
       if (Number.isFinite(value) && value >= 0) {
-        input.value = formatNumberAR(value);
+        input.value = formatUBNumber(value);
         saveUBValues();
       }
     });
@@ -605,19 +696,57 @@ async function init() {
   document.getElementById('logoInput').addEventListener('change', handleLogoUpload);
   document.getElementById('btnRemoveLogo').addEventListener('click', removeLogo);
 
-  const searchInput = document.getElementById('searchInput');
-  searchInput.addEventListener('input', (e) => {
-    clearTimeout(searchTimeout);
-    searchTimeout = setTimeout(() => handleSearch(e.target.value), 180);
+  // Code search (immediate single candidate + Enter to add)
+  const codeInput = document.getElementById('codeSearchInput');
+  codeInput.addEventListener('input', (e) => {
+    handleCodeSearch(e.target.value);
   });
-  searchInput.addEventListener('focus', (e) => {
-    if (e.target.value.trim()) handleSearch(e.target.value);
+  codeInput.addEventListener('focus', (e) => {
+    if (e.target.value.trim()) handleCodeSearch(e.target.value);
+  });
+  codeInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      if (!codeCandidate && e.target.value.trim()) {
+        handleCodeSearch(e.target.value);
+      }
+      if (codeCandidate) {
+        addPractice(codeCandidate, codeInput);
+      }
+    }
+  });
+
+  // Name search (list + arrow keys + Enter or click)
+  const nameInput = document.getElementById('nameSearchInput');
+  nameInput.addEventListener('input', (e) => {
+    clearTimeout(nameSearchTimeout);
+    nameSearchTimeout = setTimeout(() => handleNameSearch(e.target.value), 120);
+  });
+  nameInput.addEventListener('focus', (e) => {
+    if (e.target.value.trim()) handleNameSearch(e.target.value);
+  });
+  nameInput.addEventListener('keydown', (e) => {
+    if (!nameMatches.length) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      nameActiveIndex = (nameActiveIndex + 1) % nameMatches.length;
+      updateNameActiveHighlight();
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      nameActiveIndex = (nameActiveIndex - 1 + nameMatches.length) % nameMatches.length;
+      updateNameActiveHighlight();
+    } else if (e.key === 'Enter' && nameActiveIndex >= 0) {
+      e.preventDefault();
+      const chosen = nameMatches[nameActiveIndex];
+      if (chosen) addPractice(chosen, nameInput);
+    }
   });
 
   // Close suggestions on outside click
   document.addEventListener('click', (e) => {
     if (!e.target.closest('.search-wrapper')) {
-      document.getElementById('suggestions').classList.remove('visible');
+      document.getElementById('codeSuggestions').classList.remove('visible');
+      document.getElementById('nameSuggestions').classList.remove('visible');
     }
   });
 

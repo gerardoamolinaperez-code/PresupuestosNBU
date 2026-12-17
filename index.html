@@ -31,11 +31,11 @@
       <div class="config-grid">
         <div class="field">
           <label for="ubInterno">UB Interno</label>
-          <input type="text" id="ubInterno" inputmode="decimal" placeholder="0,00" autocomplete="off">
+          <input type="text" id="ubInterno" inputmode="decimal" placeholder="0" autocomplete="off">
         </div>
         <div class="field">
           <label for="ubDerivacion">UB Derivación</label>
-          <input type="text" id="ubDerivacion" inputmode="decimal" placeholder="0,00" autocomplete="off">
+          <input type="text" id="ubDerivacion" inputmode="decimal" placeholder="0" autocomplete="off">
         </div>
       </div>
       <div class="logo-upload">
@@ -48,9 +48,18 @@
     <!-- Search -->
     <section class="card no-print">
       <div class="card-title">Agregar práctica</div>
-      <div class="search-wrapper">
-        <input type="text" class="search-input" id="searchInput" placeholder="Buscar por código o nombre..." autocomplete="off">
-        <div class="suggestions" id="suggestions"></div>
+      <div class="search-dual-grid">
+        <div class="search-wrapper">
+          <label for="codeSearchInput" class="search-label">Por código (Enter para agregar)</label>
+          <input type="text" class="search-input" id="codeSearchInput" inputmode="numeric" placeholder="Ej: 1, 63, 475, 8298..." autocomplete="off">
+          <div class="suggestions" id="codeSuggestions"></div>
+        </div>
+
+        <div class="search-wrapper">
+          <label for="nameSearchInput" class="search-label">Por nombre (↑/↓ + Enter o clic)</label>
+          <input type="text" class="search-input" id="nameSearchInput" placeholder="Buscar por nombre..." autocomplete="off">
+          <div class="suggestions" id="nameSuggestions"></div>
+        </div>
       </div>
     </section>
 
@@ -80,11 +89,11 @@
       <div class="totals no-print">
         <div class="total-item">
           <label>Total calculado</label>
-          <div class="total-calculated" id="totalCalculado">$0,00</div>
+          <div class="total-calculated" id="totalCalculado">$0</div>
         </div>
         <div class="total-item total-a-cobrar">
-          <label>Total a cobrar</label>
-          <input type="text" id="totalACobrar" inputmode="decimal" placeholder="0,00" autocomplete="off">
+          <label for="totalACobrar">Total a cobrar</label>
+          <input type="text" id="totalACobrar" inputmode="numeric" placeholder="0" autocomplete="off">
         </div>
       </div>
 

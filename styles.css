@@ -135,6 +135,21 @@ body {
 }
 
 /* Search */
+.search-dual-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.search-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-bottom: 0.35rem;
+}
+
 .search-wrapper {
   position: relative;
 }
@@ -192,6 +207,7 @@ body {
 .suggestion-item:hover,
 .suggestion-item.active {
   background: var(--bg-input);
+  outline: 1px solid var(--accent);
 }
 
 .suggestion-code {
@@ -412,7 +428,6 @@ body {
   gap: 0.75rem;
   margin-top: 1.25rem;
 }
-
 
 .print-action {
   display: flex;
@@ -648,7 +663,8 @@ body {
 
 /* Responsive */
 @media (max-width: 700px) {
-  .config-grid {
+  .config-grid,
+  .search-dual-grid {
     grid-template-columns: 1fr;
   }
 
