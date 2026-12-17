@@ -1,0 +1,678 @@
+// ===== Presupuesto Laboratorio NBU =====
+
+const STORAGE_KEYS = {
+  ubInterno: 'nbu_ub_interno',
+  ubDerivacion: 'nbu_ub_derivacion',
+  logo: 'nbu_logo',
+  overrides: 'nbu_overrides',
+  adminPass: 'nbu_admin_pass'
+};
+
+const DEFAULT_ADMIN_PASS = 'laboratorio';
+
+let practicesDB = [];       // base + overrides
+let budgetItems = [];       // current budget lines
+let searchTimeout = null;
+let adminDraft = new Map();
+
+// ---------- Utils ----------
+function formatMoney(value) {
+  if (isNaN(value) || value === null || value === undefined) return '$0,00';
+  return new Intl.NumberFormat('es-AR', {
+    style: 'currency',
+    currency: 'ARS',
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  }).format(value);
+}
+
+function parseMoney(str) {
+  if (str === null || str === undefined || String(str).trim() === '') return 0;
+  let cleaned = String(str).replace(/[$\s]/g, '').trim();
+  // Accept 1.234,56 / 1234,56 / 1234.56 / 1234
+  if (!/^-?[\d.,]+$/.test(cleaned)) return NaN;
+  if (cleaned.includes(',') && cleaned.includes('.')) {
+    cleaned = cleaned.replace(/\./g, '').replace(',', '.');
+  } else if (cleaned.includes(',')) {
+    if ((cleaned.match(/,/g) || []).length > 1) return NaN;
+    cleaned = cleaned.replace(',', '.');
+  } else if ((cleaned.match(/\./g) || []).length > 1) {
+    const parts = cleaned.split('.');
+    if (parts.slice(1).some(part => part.length !== 3)) return NaN;
+    cleaned = parts.join('');
+  }
+  const num = Number(cleaned);
+  return Number.isFinite(num) ? num : NaN;
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>"']/g, char => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  })[char]);
+}
+
+function formatNumberAR(num) {
+  return new Intl.NumberFormat('es-AR', {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  }).format(num);
+}
+
+function showToast(msg, type = 'success') {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.className = 'toast visible ' + type;
+  setTimeout(() => toast.classList.remove('visible'), 2500);
+}
+
+function uid() {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+}
+
+// ---------- Data ----------
+async function loadPractices() {
+  try {
+    const res = await fetch('./practices.json');
+    if (!res.ok) throw new Error(`HTTP ${res.status} al cargar practices.json`);
+    const base = await res.json();
+    if (!Array.isArray(base)) throw new Error('El nomenclador debe ser una lista');
+    const seenCodes = new Set();
+    base.forEach((p, index) => {
+      if (!p || typeof p.code !== 'string' || !p.code.trim() || typeof p.name !== 'string' || !p.name.trim() || !Number.isFinite(Number(p.ub)) || Number(p.ub) < 0) {
+        throw new Error(`Registro inválido en la posición ${index + 1}`);
+      }
+      if (seenCodes.has(p.code)) throw new Error(`Código duplicado: ${p.code}`);
+      seenCodes.add(p.code);
+    });
+    let overrides;
+    try { overrides = JSON.parse(localStorage.getItem(STORAGE_KEYS.overrides) || '{}'); }
+    catch { overrides = {}; localStorage.removeItem(STORAGE_KEYS.overrides); }
+    if (!overrides || typeof overrides !== 'object' || Array.isArray(overrides)) overrides = {};
+
+    practicesDB = base.map(p => {
+      const ov = overrides[p.code];
+      return {
+        code: p.code,
+        name: (typeof ov?.name === 'string' && ov.name.trim()) ? ov.name.trim() : p.name,
+        ub: (Number.isFinite(Number(ov?.ub)) && Number(ov.ub) >= 0) ? Number(ov.ub) : Number(p.ub)
+      };
+    });
+
+    // Also include any new practices that were added only via overrides
+    Object.keys(overrides).forEach(code => {
+      const ov = overrides[code];
+      if (/^[A-Za-z0-9_-]{1,40}$/.test(code) && !practicesDB.find(p => p.code === code) &&
+          ov && typeof ov.name === 'string' && ov.name.trim() && Number.isFinite(Number(ov.ub)) && Number(ov.ub) >= 0) {
+        practicesDB.push({ code, name: ov.name.trim(), ub: Number(ov.ub) });
+      }
+    });
+
+    practicesDB.sort((a, b) => a.code.localeCompare(b.code));
+  } catch (e) {
+    console.error('Error loading practices', e);
+    showToast('Error al cargar el nomenclador', 'error');
+  }
+}
+
+function getPracticeByCode(code) {
+  return practicesDB.find(p => p.code === code);
+}
+
+// ---------- UB Config ----------
+function loadUBValues() {
+  const interno = localStorage.getItem(STORAGE_KEYS.ubInterno);
+  const derivacion = localStorage.getItem(STORAGE_KEYS.ubDerivacion);
+  if (interno !== null) document.getElementById('ubInterno').value = interno;
+  if (derivacion !== null) document.getElementById('ubDerivacion').value = derivacion;
+}
+
+function saveUBValues() {
+  localStorage.setItem(STORAGE_KEYS.ubInterno, document.getElementById('ubInterno').value);
+  localStorage.setItem(STORAGE_KEYS.ubDerivacion, document.getElementById('ubDerivacion').value);
+}
+
+function getUBInterno() {
+  return parseMoney(document.getElementById('ubInterno').value);
+}
+
+function getUBDerivacion() {
+  return parseMoney(document.getElementById('ubDerivacion').value);
+}
+
+// ---------- Logo ----------
+function loadLogo() {
+  const data = localStorage.getItem(STORAGE_KEYS.logo);
+  const img = document.getElementById('logoPreview');
+  const btnRemove = document.getElementById('btnRemoveLogo');
+  if (data) {
+    img.src = data;
+    img.style.display = 'block';
+    btnRemove.style.display = 'inline-flex';
+  } else {
+    img.style.display = 'none';
+    btnRemove.style.display = 'none';
+  }
+}
+
+function handleLogoUpload(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  if (!file.type.startsWith('image/')) {
+    showToast('Seleccioná un archivo de imagen válido', 'error');
+    e.target.value = '';
+    return;
+  }
+  if (file.size > 700 * 1024) {
+    showToast('La imagen es muy grande (máx. 700 KB)', 'error');
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = (ev) => {
+    try {
+      localStorage.setItem(STORAGE_KEYS.logo, ev.target.result);
+      loadLogo();
+      showToast('Logo actualizado');
+    } catch (error) {
+      showToast('No hay espacio suficiente para guardar el logo', 'error');
+    }
+  };
+  reader.readAsDataURL(file);
+}
+
+function removeLogo() {
+  localStorage.removeItem(STORAGE_KEYS.logo);
+  document.getElementById('logoInput').value = '';
+  loadLogo();
+  showToast('Logo eliminado');
+}
+
+// ---------- Budget ----------
+function initBudget() {
+  budgetItems = [];
+  const acto = getPracticeByCode('660001') || { code: '660001', name: 'ACTO BIOQUÍMICO', ub: 6.0 };
+  budgetItems.push({
+    id: uid(),
+    code: acto.code,
+    name: acto.name,
+    ub: acto.ub,
+    derivacion: false,
+    locked: true
+  });
+  renderBudget();
+}
+
+function addPractice(practice) {
+  // Allow duplicates with confirmation
+  const exists = budgetItems.some(i => i.code === practice.code);
+  if (exists) {
+    if (!confirm(`La práctica ${practice.code} ya está en el presupuesto.\n¿Desea agregarla de nuevo?`)) {
+      return;
+    }
+  }
+
+  budgetItems.push({
+    id: uid(),
+    code: practice.code,
+    name: practice.name,
+    ub: practice.ub,
+    derivacion: false,
+    locked: false
+  });
+  renderBudget();
+  document.getElementById('searchInput').value = '';
+  document.getElementById('suggestions').classList.remove('visible');
+}
+
+function removePractice(id) {
+  const item = budgetItems.find(i => i.id === id);
+  if (item && item.locked) return;
+  budgetItems = budgetItems.filter(i => i.id !== id);
+  renderBudget();
+}
+
+function updateItemUB(id, value) {
+  const item = budgetItems.find(i => i.id === id);
+  if (!item) return;
+  const parsed = parseMoney(value);
+  if (!Number.isFinite(parsed) || parsed < 0) {
+    showToast('Ingresá una cantidad UB válida (cero o mayor)', 'error');
+    renderBudget();
+    return;
+  }
+  item.ub = parsed;
+  renderBudget(false); // don't rebuild whole table, just costs
+}
+
+function toggleDerivacion(id) {
+  const item = budgetItems.find(i => i.id === id);
+  if (!item) return;
+  item.derivacion = !item.derivacion;
+  renderBudget(false);
+}
+
+function calcItemCost(item) {
+  const rate = item.derivacion ? getUBDerivacion() : getUBInterno();
+  return (item.ub || 0) * rate;
+}
+
+function calcTotal() {
+  return budgetItems.reduce((sum, item) => sum + calcItemCost(item), 0);
+}
+
+function renderBudget(full = true) {
+  const tbody = document.getElementById('practicesBody');
+
+  if (full) {
+    tbody.innerHTML = '';
+    if (budgetItems.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="6" class="empty-msg">No hay prácticas agregadas</td></tr>`;
+    } else {
+      budgetItems.forEach(item => {
+        const tr = document.createElement('tr');
+        tr.dataset.id = item.id;
+        const cost = calcItemCost(item);
+
+        tr.innerHTML = `
+          <td class="code">${escapeHtml(item.code)}</td>
+          <td class="name">${escapeHtml(item.name)}</td>
+          <td class="no-print">
+            <input type="text" class="ub-input" value="${formatNumberAR(item.ub)}" data-id="${item.id}" inputmode="decimal">
+          </td>
+          <td class="no-print">
+            <div class="checkbox-wrap">
+              <input type="checkbox" ${item.derivacion ? 'checked' : ''} data-id="${item.id}" ${item.locked ? 'disabled' : ''}>
+            </div>
+          </td>
+          <td class="cost no-print">${formatMoney(cost)}</td>
+          <td class="no-print">
+            <button class="btn-remove" data-id="${item.id}" ${item.locked ? 'disabled' : ''} title="Quitar">✕</button>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      // Attach events
+      tbody.querySelectorAll('.ub-input').forEach(input => {
+        input.addEventListener('change', (e) => {
+          updateItemUB(e.target.dataset.id, e.target.value);
+        });
+        input.addEventListener('blur', (e) => {
+          e.target.value = formatNumberAR(parseMoney(e.target.value));
+        });
+      });
+
+      tbody.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.addEventListener('change', (e) => {
+          toggleDerivacion(e.target.dataset.id);
+        });
+      });
+
+      tbody.querySelectorAll('.btn-remove').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          removePractice(e.currentTarget.dataset.id);
+        });
+      });
+    }
+  } else {
+    // Only update costs
+    tbody.querySelectorAll('tr').forEach(tr => {
+      const id = tr.dataset.id;
+      const item = budgetItems.find(i => i.id === id);
+      if (!item) return;
+      const costCell = tr.querySelector('.cost');
+      if (costCell) costCell.textContent = formatMoney(calcItemCost(item));
+    });
+  }
+
+  // Totals
+  const total = calcTotal();
+  document.getElementById('totalCalculado').textContent = formatMoney(total);
+
+  // Auto-fill total a cobrar only if empty or was matching previous
+  const totalInput = document.getElementById('totalACobrar');
+  if (!totalInput.dataset.touched) {
+    totalInput.value = formatNumberAR(total);
+  }
+}
+
+// ---------- Search ----------
+function handleSearch(query) {
+  const box = document.getElementById('suggestions');
+  query = query.trim().toLowerCase();
+
+  if (query.length < 1) {
+    box.classList.remove('visible');
+    box.innerHTML = '';
+    return;
+  }
+
+  let results = [];
+
+  // Exact code match priority
+  if (/^\d+$/.test(query)) {
+    results = practicesDB.filter(p => p.code.startsWith(query));
+  } else {
+    results = practicesDB.filter(p =>
+      p.name.toLowerCase().includes(query) || p.code.includes(query)
+    );
+  }
+
+  results = results.slice(0, 30);
+
+  if (results.length === 0) {
+    box.innerHTML = `<div class="suggestion-item" style="cursor:default;color:var(--text-muted)">Sin resultados</div>`;
+    box.classList.add('visible');
+    return;
+  }
+
+  box.innerHTML = results.map(p => `
+    <div class="suggestion-item" data-code="${escapeHtml(p.code)}">
+      <span class="suggestion-code">${escapeHtml(p.code)}</span>
+      <span class="suggestion-name">${escapeHtml(p.name)}
+    </div>
+  `).join('');
+
+  box.classList.add('visible');
+
+  box.querySelectorAll('.suggestion-item[data-code]').forEach(el => {
+    el.addEventListener('click', () => {
+      const practice = getPracticeByCode(el.dataset.code);
+      if (practice) addPractice(practice);
+    });
+  });
+}
+
+// ---------- Clear ----------
+function clearBudget() {
+  if (!confirm('¿Limpiar el presupuesto actual?\nSe mantendrán los valores de UB y el logo.')) return;
+
+  document.getElementById('apellido').value = '';
+  document.getElementById('nombre').value = '';
+  document.getElementById('fechaNac').value = '';
+  document.getElementById('dni').value = '';
+  document.getElementById('celular').value = '';
+  document.getElementById('searchInput').value = '';
+  document.getElementById('suggestions').classList.remove('visible');
+
+  const totalInput = document.getElementById('totalACobrar');
+  totalInput.value = '';
+  delete totalInput.dataset.touched;
+
+  initBudget();
+  showToast('Presupuesto limpiado');
+}
+
+// ---------- Print ----------
+function preparePrint() {
+  const apellido = document.getElementById('apellido').value.trim();
+  const nombre = document.getElementById('nombre').value.trim();
+  const fechaNac = document.getElementById('fechaNac').value;
+  const dni = document.getElementById('dni').value.trim();
+  const celular = document.getElementById('celular').value.trim();
+
+  let fechaFmt = '';
+  if (fechaNac) {
+    const [y, m, d] = fechaNac.split('-');
+    fechaFmt = `${d}/${m}/${y}`;
+  }
+
+  const patient = document.getElementById('printPatient');
+  patient.replaceChildren();
+  [
+    ['Apellido', apellido], ['Nombre', nombre],
+    ['Fecha de nacimiento', fechaFmt], ['DNI', dni], ['Celular', celular]
+  ].forEach(([label, value]) => {
+    const line = document.createElement('div');
+    const strong = document.createElement('strong');
+    strong.textContent = `${label}: `;
+    line.append(strong, document.createTextNode(value || '—'));
+    patient.appendChild(line);
+  });
+
+  document.getElementById('printTotal').textContent = `Total: $${totalACobrar}`;
+
+  // Hide cost/ub/deriv columns via CSS already (.no-print)
+  window.print();
+}
+
+// ---------- Admin ----------
+function openAdmin() {
+  document.getElementById('adminModal').classList.add('visible');
+  document.getElementById('adminLogin').style.display = 'block';
+  document.getElementById('adminPanel').style.display = 'none';
+  document.getElementById('adminFooter').style.display = 'none';
+  document.getElementById('adminPass').value = '';
+}
+
+function closeAdmin() {
+  document.getElementById('adminModal').classList.remove('visible');
+}
+
+function checkAdminPass() {
+  const pass = document.getElementById('adminPass').value;
+  const stored = localStorage.getItem(STORAGE_KEYS.adminPass) || DEFAULT_ADMIN_PASS;
+  if (pass === stored) {
+    document.getElementById('adminLogin').style.display = 'none';
+    document.getElementById('adminPanel').style.display = 'block';
+    document.getElementById('adminFooter').style.display = 'flex';
+    adminDraft = new Map(practicesDB.map(p => [p.code, { name: p.name, ub: p.ub }]));
+    renderAdminList('');
+  } else {
+    showToast('Contraseña incorrecta', 'error');
+  }
+}
+
+function renderAdminList(query) {
+  const list = document.getElementById('adminList');
+  query = query.trim().toLowerCase();
+  let items = practicesDB;
+  if (query) items = practicesDB.filter(p => p.code.includes(query) || p.name.toLowerCase().includes(query));
+  items = items.slice(0, 50);
+  list.replaceChildren();
+
+  items.forEach(p => {
+    const draft = adminDraft.get(p.code) || { name: p.name, ub: p.ub };
+    const row = document.createElement('div');
+    row.className = 'admin-item';
+    row.dataset.code = p.code;
+    const code = document.createElement('span');
+    code.className = 'suggestion-code';
+    code.textContent = p.code;
+    const name = document.createElement('input');
+    name.type = 'text'; name.className = 'admin-name'; name.value = draft.name;
+    name.dataset.code = p.code; name.setAttribute('aria-label', `Nombre de ${p.code}`);
+    const ub = document.createElement('input');
+    ub.type = 'text'; ub.className = 'admin-ub'; ub.value = formatNumberAR(draft.ub);
+    ub.dataset.code = p.code; ub.inputMode = 'decimal'; ub.setAttribute('aria-label', `UB de ${p.code}`);
+    const label = document.createElement('span'); label.textContent = 'UB';
+    row.append(code, name, ub, label);
+    list.appendChild(row);
+  });
+}
+
+function saveAdminChanges() {
+  const overrides = JSON.parse(localStorage.getItem(STORAGE_KEYS.overrides) || '{}');
+  for (const [code, draft] of adminDraft.entries()) {
+    const newName = String(draft.name || '').trim();
+    const newUb = Number(draft.ub);
+    if (!newName || !Number.isFinite(newUb) || newUb < 0) {
+      showToast(`Revisá el nombre y la UB del código ${code}`, 'error');
+      return;
+    }
+    const original = practicesDB.find(p => p.code === code);
+    if (!original) continue;
+    if (newName !== original.name || newUb !== original.ub) {
+      overrides[code] = { name: newName, ub: newUb };
+      original.name = newName;
+      original.ub = newUb;
+    }
+  }
+  try {
+    localStorage.setItem(STORAGE_KEYS.overrides, JSON.stringify(overrides));
+  } catch (error) {
+    showToast('No se pudieron guardar los cambios: almacenamiento lleno', 'error');
+    return;
+  }
+  budgetItems.forEach(item => {
+    const p = getPracticeByCode(item.code);
+    if (p) item.name = p.name;
+  });
+  adminDraft.clear();
+  renderBudget();
+  showToast('Cambios guardados');
+  closeAdmin();
+}
+
+function exportDB() {
+  const overrides = JSON.parse(localStorage.getItem(STORAGE_KEYS.overrides) || '{}');
+  const data = {
+    exportedAt: new Date().toISOString(),
+    overrides,
+    practices: practicesDB
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `nbu-base-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  showToast('Base exportada');
+}
+
+function importDB(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  if (file.size > 2 * 1024 * 1024) {
+    showToast('El archivo supera el límite de 2 MB', 'error');
+    e.target.value = '';
+    return;
+  }
+  const reader = new FileReader();
+  reader.onload = async (ev) => {
+    try {
+      const data = JSON.parse(ev.target.result);
+      const incoming = data && data.overrides;
+      if (!incoming || typeof incoming !== 'object' || Array.isArray(incoming)) throw new Error('Formato inválido');
+      for (const [code, item] of Object.entries(incoming)) {
+        if (!/^[A-Za-z0-9_-]{1,40}$/.test(code) || !item || typeof item.name !== 'string' || !item.name.trim() ||
+            !Number.isFinite(Number(item.ub)) || Number(item.ub) < 0) throw new Error('Hay registros inválidos');
+      }
+      localStorage.setItem(STORAGE_KEYS.overrides, JSON.stringify(incoming));
+      await loadPractices();
+      adminDraft = new Map(practicesDB.map(p => [p.code, { name: p.name, ub: p.ub }]));
+      renderAdminList(document.getElementById('adminSearch').value);
+      renderBudget();
+      showToast('Base importada correctamente');
+    } catch (err) {
+      showToast(err.message === 'Hay registros inválidos' ? err.message : 'Archivo inválido o incompatible', 'error');
+    }
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+}
+
+// ---------- Init ----------
+async function init() {
+  await loadPractices();
+  loadUBValues();
+  loadLogo();
+  initBudget();
+
+  // Events
+  ['ubInterno', 'ubDerivacion'].forEach(id => {
+    const input = document.getElementById(id);
+    input.addEventListener('change', () => {
+      const value = parseMoney(input.value);
+      if (!Number.isFinite(value) || value < 0) {
+        showToast('Ingresá un valor UB válido (cero o mayor)', 'error');
+        input.value = localStorage.getItem(id === 'ubInterno' ? STORAGE_KEYS.ubInterno : STORAGE_KEYS.ubDerivacion) || '';
+        return;
+      }
+      input.value = formatNumberAR(value);
+      saveUBValues();
+      renderBudget(false);
+    });
+    input.addEventListener('blur', () => {
+      const value = parseMoney(input.value);
+      if (Number.isFinite(value) && value >= 0) {
+        input.value = formatNumberAR(value);
+        saveUBValues();
+      }
+    });
+  });
+
+  document.getElementById('logoInput').addEventListener('change', handleLogoUpload);
+  document.getElementById('btnRemoveLogo').addEventListener('click', removeLogo);
+
+  const searchInput = document.getElementById('searchInput');
+  searchInput.addEventListener('input', (e) => {
+    clearTimeout(searchTimeout);
+    searchTimeout = setTimeout(() => handleSearch(e.target.value), 180);
+  });
+  searchInput.addEventListener('focus', (e) => {
+    if (e.target.value.trim()) handleSearch(e.target.value);
+  });
+
+  // Close suggestions on outside click
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.search-wrapper')) {
+      document.getElementById('suggestions').classList.remove('visible');
+    }
+  });
+
+  document.getElementById('btnLimpiar').addEventListener('click', clearBudget);
+  document.getElementById('btnImprimir').addEventListener('click', preparePrint);
+
+  document.getElementById('totalACobrar').addEventListener('input', (e) => {
+    e.target.dataset.touched = '1';
+  });
+  document.getElementById('totalACobrar').addEventListener('blur', (e) => {
+    const value = parseMoney(e.target.value);
+    if (!Number.isFinite(value) || value < 0) {
+      showToast('Ingresá un importe válido (cero o mayor)', 'error');
+      e.target.value = formatNumberAR(calcTotal());
+      delete e.target.dataset.touched;
+    } else {
+      e.target.value = formatNumberAR(value);
+    }
+  });
+
+  // Admin
+  document.getElementById('btnAdmin').addEventListener('click', openAdmin);
+  document.getElementById('btnCloseAdmin').addEventListener('click', closeAdmin);
+  document.getElementById('btnAdminLogin').addEventListener('click', checkAdminPass);
+  document.getElementById('adminPass').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') checkAdminPass();
+  });
+  document.getElementById('adminList').addEventListener('input', (e) => {
+    const row = e.target.closest('.admin-item');
+    if (!row) return;
+    const code = row.dataset.code;
+    const draft = adminDraft.get(code) || {};
+    if (e.target.classList.contains('admin-name')) draft.name = e.target.value;
+    if (e.target.classList.contains('admin-ub')) {
+      const parsed = parseMoney(e.target.value);
+      draft.ub = Number.isFinite(parsed) ? parsed : NaN;
+    }
+    adminDraft.set(code, draft);
+  });
+  document.getElementById('adminSearch').addEventListener('input', (e) => {
+    renderAdminList(e.target.value);
+  });
+  document.getElementById('btnSaveAdmin').addEventListener('click', saveAdminChanges);
+  document.getElementById('btnExportDB').addEventListener('click', exportDB);
+  document.getElementById('importDB').addEventListener('change', importDB);
+
+  // Close modal on overlay click
+  document.getElementById('adminModal').addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeAdmin();
+  });
+
+  // Service Worker
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js').catch(console.error);
+  }
+}
+
+init();
