@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Generador de presupuestos de laboratorio - Nomenclador Bioquímico Único">
+  <title>Presupuesto Laboratorio NBU</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <img id="logoPreview" class="logo-img" alt="Logo" style="display:none;">
+        <h1>Presupuesto Laboratorio</h1>
+      </div>
+      <div class="header-actions no-print">
+        <button class="btn btn-secondary" id="btnAdmin" title="Administración">⚙</button>
+      </div>
+    </header>
+
+    <!-- Config UB -->
+    <section class="card no-print">
+      <div class="card-title">Valores de Unidad Bioquímica</div>
+      <div class="config-grid">
+        <div class="field">
+          <label for="ubInterno">UB Interno</label>
+          <input type="text" id="ubInterno" inputmode="decimal" placeholder="0" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="ubDerivacion">UB Derivación</label>
+          <input type="text" id="ubDerivacion" inputmode="decimal" placeholder="0" autocomplete="off">
+        </div>
+      </div>
+      <div class="logo-upload">
+        <label class="btn btn-secondary" for="logoInput">Subir logo</label>
+        <input type="file" id="logoInput" accept="image/*">
+        <button class="btn btn-secondary" id="btnRemoveLogo" style="display:none;">Quitar logo</button>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="card no-print">
+      <div class="card-title">Agregar práctica</div>
+      <div class="search-dual-grid">
+        <div class="search-wrapper">
+          <label for="codeSearchInput" class="search-label">Por código (Enter para agregar)</label>
+          <input type="text" class="search-input" id="codeSearchInput" inputmode="numeric" placeholder="Ej: 1, 63, 475, 8298..." autocomplete="off">
+          <div class="suggestions" id="codeSuggestions"></div>
+        </div>
+
+        <div class="search-wrapper">
+          <label for="nameSearchInput" class="search-label">Por nombre (↑/↓ + Enter o clic)</label>
+          <input type="text" class="search-input" id="nameSearchInput" placeholder="Buscar por nombre..." autocomplete="off">
+          <div class="suggestions" id="nameSuggestions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practices list -->
+    <section class="card">
+      <div class="card-title no-print">Prácticas del presupuesto</div>
+
+      <!-- Print-only patient info -->
+      <div class="print-only print-patient" id="printPatient"></div>
+
+      <div id="practicesContainer">
+        <table class="practices-table">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Nombre</th>
+              <th class="no-print">UB</th>
+              <th class="no-print">Deriv.</th>
+              <th class="no-print">Costo</th>
+              <th class="no-print"></th>
+            </tr>
+          </thead>
+          <tbody id="practicesBody"></tbody>
+        </table>
+      </div>
+
+      <div class="totals no-print">
+        <div class="total-item">
+          <label>Total calculado</label>
+          <div class="total-calculated" id="totalCalculado">$0</div>
+        </div>
+        <div class="total-item total-a-cobrar">
+          <label for="totalACobrar">Total a cobrar</label>
+          <input type="text" id="totalACobrar" inputmode="numeric" placeholder="0" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="print-only print-total" id="printTotal"></div>
+
+      <div class="actions-bar no-print">
+        <button class="btn btn-danger" id="btnLimpiar">Limpiar</button>
+      </div>
+    </section>
+
+    <!-- Patient data -->
+    <section class="card no-print">
+      <div class="card-title">Datos del paciente</div>
+      <div class="patient-grid">
+        <div class="field">
+          <label for="apellido">Apellido</label>
+          <input type="text" id="apellido" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="fechaNac">Fecha de nacimiento</label>
+          <input type="date" id="fechaNac">
+        </div>
+        <div class="field">
+          <label for="dni">DNI</label>
+          <input type="text" id="dni" inputmode="numeric" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="celular">Celular</label>
+          <input type="tel" id="celular" autocomplete="off">
+        </div>
+      </div>
+    </section>
+
+    <div class="print-action no-print">
+      <button class="btn btn-primary" id="btnImprimir">Imprimir</button>
+    </div>
+  </div>
+
+  <!-- Admin Modal -->
+  <div class="modal-overlay no-print" id="adminModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>Administración de prácticas</h2>
+        <button class="btn btn-secondary" id="btnCloseAdmin">✕</button>
+      </div>
+      <div class="modal-body">
+        <div id="adminLogin">
+          <div class="field">
+            <label for="adminPass">Contraseña</label>
+            <input type="password" id="adminPass" placeholder="Ingrese la contraseña">
+          </div>
+          <button class="btn btn-primary" id="btnAdminLogin" style="margin-top:1rem;">Ingresar</button>
+        </div>
+        <div id="adminPanel" style="display:none;">
+          <div class="admin-search">
+            <input type="text" class="search-input" id="adminSearch" placeholder="Buscar práctica para editar...">
+          </div>
+          <div class="admin-list" id="adminList"></div>
+          <div style="margin-top:1.25rem; display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <button class="btn btn-secondary" id="btnExportDB">Exportar base</button>
+            <label class="btn btn-secondary" for="importDB">Importar base</label>
+            <input type="file" id="importDB" accept=".json" style="display:none;">
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer" id="adminFooter" style="display:none;">
+        <button class="btn btn-primary" id="btnSaveAdmin">Guardar cambios</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
