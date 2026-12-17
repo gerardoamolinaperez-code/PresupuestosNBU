@@ -62,6 +62,32 @@ function parseMoney(str) {
   return Number.isFinite(num) ? num : NaN;
 }
 
+// Parser específico para UB de prácticas (permite decimales con coma o punto)
+function parseUB(str) {
+  if (str === null || str === undefined || String(str).trim() === '') return 0;
+  let cleaned = String(str).replace(/\s/g, '').trim();
+  if (!/^-?[\d.,]+$/.test(cleaned)) return NaN;
+
+  if (cleaned.includes(',') && cleaned.includes('.')) {
+    // Si tiene ambos, el último separador suele ser el decimal
+    const lastComma = cleaned.lastIndexOf(',');
+    const lastDot = cleaned.lastIndexOf('.');
+    if (lastComma > lastDot) {
+      cleaned = cleaned.replace(/\./g, '').replace(',', '.');
+    } else {
+      cleaned = cleaned.replace(/,/g, '');
+    }
+  } else if (cleaned.includes(',')) {
+    if ((cleaned.match(/,/g) || []).length > 1) return NaN;
+    cleaned = cleaned.replace(',', '.');
+  } else if (cleaned.includes('.')) {
+    if ((cleaned.match(/\./g) || []).length > 1) return NaN;
+  }
+
+  const num = Number(cleaned);
+  return Number.isFinite(num) ? num : NaN;
+}
+
 function escapeHtml(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -79,8 +105,8 @@ function formatNumberAR(num) {
 function formatUBNumber(num) {
   const val = Number(num) || 0;
   return new Intl.NumberFormat('es-AR', {
-    minimumFractionDigits: Number.isInteger(val) ? 0 : 1,
-    maximumFractionDigits: 2
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 4
   }).format(val);
 }
 
@@ -269,7 +295,7 @@ function removePractice(id) {
 function updateItemUB(id, value) {
   const item = budgetItems.find(i => i.id === id);
   if (!item) return;
-  const parsed = parseMoney(value);
+  const parsed = parseUB(value);
   if (!Number.isFinite(parsed) || parsed < 0) {
     showToast('Ingresá una cantidad UB válida (cero o mayor)', 'error');
     renderBudget();
@@ -332,7 +358,7 @@ function renderBudget(full = true) {
           updateItemUB(e.target.dataset.id, e.target.value);
         });
         input.addEventListener('blur', (e) => {
-          const parsed = parseMoney(e.target.value);
+          const parsed = parseUB(e.target.value);
           if (Number.isFinite(parsed) && parsed >= 0) {
             e.target.value = formatUBNumber(parsed);
           }
@@ -794,7 +820,7 @@ async function init() {
     const draft = adminDraft.get(code) || {};
     if (e.target.classList.contains('admin-name')) draft.name = e.target.value;
     if (e.target.classList.contains('admin-ub')) {
-      const parsed = parseMoney(e.target.value);
+      const parsed = parseUB(e.target.value);
       draft.ub = Number.isFinite(parsed) ? parsed : NaN;
     }
     adminDraft.set(code, draft);
