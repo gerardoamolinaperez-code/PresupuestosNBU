@@ -41,7 +41,7 @@
   },
   {
     "code": "660014",
-    "name": "AGLUTININAS del SISTEMA ABO",
+    "name": "AGLUTININAS del SISTEMAS ABO.",
     "ub": 10.0
   },
   {
@@ -156,7 +156,7 @@
   },
   {
     "code": "660049",
-    "name": "ANTIDESOXIRRIBONUCLEASA - ADNEASA – Anti-DNA. ANTIESTREPTOLISINAS \"O\" (ASO / ASTO / AELO)",
+    "name": "ANTIDESIXIRRIBONUCLEASA - ADNEASA – Anti-DNA.",
     "ub": 25.0
   },
   {
@@ -176,17 +176,17 @@
   },
   {
     "code": "660056",
-    "name": "ANTINUCLEARES ANTICUERPOS (FAN / ANA / AAN) ANTITRIPSINA, Alfa 1 (α1 AT) - Líq. Pleural o Mat. Fecal",
+    "name": "ANTINUCLEARES ANTICUERPOS (FAN / ANA / AAN)",
     "ub": 11.0
   },
   {
     "code": "660057",
-    "name": "ANTITRIPSINA, Alfa 1 (α1AT) - Líq. Pleural o Mat. Fecal o Sérica - C/U",
+    "name": "ANTITRIPSINA, Alfa 1 (α1 AT) - Líq. Pleural o Mat. Fecal o Sérica - C/U - (por I.D.-Cuantitativa)",
     "ub": 10.0
   },
   {
     "code": "660058",
-    "name": "ANTITROMBINA FUNCIONAL",
+    "name": "ANTITROMBINA III - con calibración de tres (3) puntos.",
     "ub": 30.0
   },
   {
@@ -196,7 +196,7 @@
   },
   {
     "code": "660060",
-    "name": "ASCORBICO, ÁCIDO - sérico (Vitamina C)",
+    "name": "ASCORBICO, ÁCIDO - sérico",
     "ub": 30.0
   },
   {
@@ -206,7 +206,7 @@
   },
   {
     "code": "660101",
-    "name": "BACILOSCOPIA DIRECTA - ZIEHL EELSEN (por muestra)",
+    "name": "BACILOSCOPIA DIRECTA - ZIEHL NEELSEN (por muestra)",
     "ub": 4.0
   },
   {
@@ -241,7 +241,7 @@
   },
   {
     "code": "660109",
-    "name": "BICARBONATO. Incluido en código: 660005",
+    "name": "BICARBONATO.",
     "ub": 0.0
   },
   {
@@ -261,17 +261,17 @@
   },
   {
     "code": "660121",
-    "name": "C4 - COMPLEMENTO CADENA LIVIANA KAPPA Y LAMBDA TOTALES",
+    "name": "C4 - COMPLEMENTO",
     "ub": 6.5
   },
   {
     "code": "660130",
-    "name": "- sérico (IMF)",
+    "name": "CADENA LIVIANA KAPPA Y LAMBDA - sérico (IMF)",
     "ub": 50.0
   },
   {
     "code": "660131",
-    "name": "- urinario (IMF)",
+    "name": "CADENA LIVIANA KAPPA Y LAMBDA - urinario (IMF)",
     "ub": 50.0
   },
   {
@@ -301,12 +301,12 @@
   },
   {
     "code": "660138",
-    "name": "CÁLCULO RINARIO - Estudio cristalográﬁco",
+    "name": "CALCULO - urinario.",
     "ub": 100.0
   },
   {
     "code": "660139",
-    "name": "CARBÓNICO ANHÍDRIDO Incluido en código: 660005. – (PCO2)",
+    "name": "CARBONICO, ANDHIDRICO - (PCO2)",
     "ub": 0.0
   },
   {
@@ -321,17 +321,17 @@
   },
   {
     "code": "660144",
-    "name": "CEA - ANTÍGENO CARCINOEMBRIOGENICO. CELULAS EOPLASICAS - líquidos",
+    "name": "CEA - ANTÍGENO CARCINOEMBRIOGENICO.",
     "ub": 12.5
   },
   {
     "code": "660148",
-    "name": "exudados, trasudados",
+    "name": "CELULAS NEOPLASICAS - líquidos, exudados, trasudados.",
     "ub": 9.0
   },
   {
     "code": "660150",
-    "name": "CEREBROSIDOS (Cromatográﬁco). (#) PP PMO",
+    "name": "CEREBROSIDOS (Cromatográfico).",
     "ub": 0.0
   },
   {
@@ -346,28 +346,33 @@
   },
   {
     "code": "660154",
-    "name": "CETONEMIA. CITOLOGIA EXFOLIATIVA - VAGINAL HORMONAL",
+    "name": "CETONEMIA.",
     "ub": 1.5
   },
   {
     "code": "660164",
-    "name": "N (por cada muestra)",
+    "name": "CITOLOGIA EXFOLIATIVA - VAGINAL HORMONAL (por cada muestra)",
     "ub": 10.0
   },
   {
     "code": "660167",
-    "name": "CITRICO, ÁCIDO - líquido seminal",
+    "name": "CITRICO, ÁCIDO - líquido seminal (ESTUDIO DEL SEMEN)",
     "ub": 17.0
   },
   {
     "code": "660168",
-    "name": "CLORO (Cl) - sérico. COAGULACION, TIEMPO DE Y RETRACCIÓN",
+    "name": "CLORO (Cl) - sérico.",
     "ub": 2.0
   },
   {
     "code": "660169",
-    "name": "U DEL COAGULO",
+    "name": "COAGULACION, TIEMPO DE",
     "ub": 2.0
+  },
+  {
+    "code": "660170",
+    "name": "COAGULO, RETRACCION DEL",
+    "ub": 6.0
   },
   {
     "code": "660171",
@@ -396,17 +401,17 @@
   },
   {
     "code": "660177",
-    "name": "COMPATIBILIDAD - sangre materna. COMPATIBILIDAD MATRIMONIAL - sanguínea",
+    "name": "COMPATIBILIDAD - sangre materna.",
     "ub": 6.0
   },
   {
     "code": "660178",
-    "name": "en cónyuges",
+    "name": "COMPATIBILIDAD MATRIMONIAL - sanguínea en cónyuges.",
     "ub": 5.0
   },
   {
     "code": "660179",
-    "name": "50% LISIS (CH-50)",
+    "name": "COMPLEMENTO, ACTIVIDAD TOTAL.- COMPLEMENTO 50% LISIS (CH-50)",
     "ub": 45.0
   },
   {
@@ -475,6 +480,11 @@
     "ub": 10.0
   },
   {
+    "code": "660241",
+    "name": "CHAGAS (AD)",
+    "ub": 3.0
+  },
+  {
     "code": "660242",
     "name": "CHAGAS (HAI)",
     "ub": 3.0
@@ -506,7 +516,7 @@
   },
   {
     "code": "660265",
-    "name": "DESCARTABLE, MATERIAL - Aplicable a toda prescripción Incluye material descartable por",
+    "name": "DESCARTABLE, MATERIAL de BIOSEGURIDAD. N/I",
     "ub": 0.0
   },
   {
@@ -516,17 +526,17 @@
   },
   {
     "code": "660269",
-    "name": "DISACARIDASAS. (#) PP PMO",
+    "name": "DISACARIDASAS.",
     "ub": 0.0
   },
   {
     "code": "660272",
-    "name": "DOMICILIO EN RADIO RBANO - HASTA DOS (2) Kms DOMICILIO A MAS DE DOS (2) Kms",
+    "name": "DOMICILIO EN RADIO URBANO - HASTA DOS (2) Kms.",
     "ub": 10.0
   },
   {
     "code": "660273",
-    "name": "DOMICILIO A MÁS DE DOS - Para asistir al domicilio que esté a o incluye el código 660272. (2) Kms. - ADICIONAL más de dos (2) Kms de distancia del por c/Km. Laboratorio, se debe incorporar este código por cada Km recorrido que",
+    "name": "DOMICILIO A MAS DE DOS (2) Kms. - ADICIONAL por c/Km.",
     "ub": 0.0
   },
   {
@@ -536,12 +546,12 @@
   },
   {
     "code": "660293",
-    "name": "EMBARAZO, REACCIÓN INMUNOLÓGICA PARA EOSINÓFILOS, RECUENTO de (en moco nasal o esputo)",
+    "name": "EMBARAZO, REACCIÓN INMUNOLÓGICA PARA",
     "ub": 8.0
   },
   {
     "code": "660295",
-    "name": "o materia fecal)",
+    "name": "EOSINÓFILOS, RECUENTO de (en moco nasal)",
     "ub": 3.0
   },
   {
@@ -591,7 +601,7 @@
   },
   {
     "code": "660309",
-    "name": "EXUDADO ASOFARINGEO, CULTIVO",
+    "name": "EXUDADO NASOFARINGEO, CULTIVO.",
     "ub": 5.0
   },
   {
@@ -621,17 +631,17 @@
   },
   {
     "code": "660336",
-    "name": "FACTOR DE MIGRACION LINFOCITARIA - MIF. (#) PP PMO",
+    "name": "FACTOR DE MIGRACION LINFOCITARIA - MIF.",
     "ub": 0.0
   },
   {
     "code": "660337",
-    "name": "FENILALANINA Para su procesamiento se requiere o incluye el código: 660338 CONFIRMATORIO (HPLC). de la determinación Fenilalanina neonatal (PKU) positiva",
+    "name": "FENILALANINA CONFIRMATORIO (HPLC)",
     "ub": 0.0
   },
   {
     "code": "660338",
-    "name": "FENILALANINA, EONATAL (PKU)",
+    "name": "FENILALANINA, NEONATAL (PKU)",
     "ub": 7.0
   },
   {
@@ -646,17 +656,17 @@
   },
   {
     "code": "660343",
-    "name": "FERREMIA (Fe) FIBRINÓGENO, PRODUCTOS DE DEGRADACION",
+    "name": "FERREMIA (Fe)",
     "ub": 2.0
   },
   {
     "code": "660344",
-    "name": "U - PDF - (plasmático)",
+    "name": "FIBRINOGENO, PRODUCTOS DE DEGRADACION - PDF - plasmático.",
     "ub": 35.0
   },
   {
     "code": "660345",
-    "name": "FIBRINÓGENO - plasmático",
+    "name": "FIBRINOGENO - sangre.",
     "ub": 12.0
   },
   {
@@ -755,8 +765,13 @@
     "ub": 8.0
   },
   {
+    "code": "660404",
+    "name": "GASES EN SANGRE, PCO2 y PO2.",
+    "ub": 10.0
+  },
+  {
     "code": "660405",
-    "name": "GASTRINA, sérica. GLIADINA, Ac. IgA Anti- PÉPTIDO DEAMIDADO",
+    "name": "GASTRINA, sérica.",
     "ub": 22.0
   },
   {
@@ -771,7 +786,7 @@
   },
   {
     "code": "660408",
-    "name": "U - materia fecal",
+    "name": "GLOBULOS BLANCOS, RECUENTO y FORMULA - materia fecal.",
     "ub": 3.0
   },
   {
@@ -786,32 +801,32 @@
   },
   {
     "code": "660411",
-    "name": "GLUCAGON. (#) PP PMO",
+    "name": "GLUCAGON.",
     "ub": 0.0
   },
   {
     "code": "660412",
-    "name": "GLUCEMIA (C/U) GLUCEMIA, PRUEBA de SOBRECARGA",
+    "name": "GLUCEMIA (C/U)",
     "ub": 2.0
   },
   {
     "code": "660413",
-    "name": "N (x 2 - dos determinaciones)",
+    "name": "GLUCEMIA, PRUEBA de SOBRECARGA (x 2 - dos determinaciones)",
     "ub": 6.0
   },
   {
     "code": "660416",
-    "name": "GLUCOPROTEINOGRAMA. (#) PP PMO",
+    "name": "GLUCOPROTEINOGRAMA.",
     "ub": 0.0
   },
   {
     "code": "660417",
-    "name": "GLUCOSA 6 FOSFATO DEHIDROGENASA (CINÉTICO)",
+    "name": "GLUCOSA en orina (C/U)",
     "ub": 36.0
   },
   {
     "code": "660418",
-    "name": "GLUCOSA en orina (C/U)",
+    "name": "GLUCOSA 6-FOSFATO ISOMERASA",
     "ub": 2.0
   },
   {
@@ -846,7 +861,7 @@
   },
   {
     "code": "660465",
-    "name": "HEMATIES, RESISTENCIA GLOBULAR OSMOTICA",
+    "name": "HEMATIES, RESISTENCIA GLOBULAR OSMOTICA (CURVA DE FRAGILIDAD OSMOTICA DE ERITROCITOS)",
     "ub": 17.5
   },
   {
@@ -901,7 +916,7 @@
   },
   {
     "code": "660484",
-    "name": "HIDATIDOSIS, Ac. IgG ó Totales Anti-",
+    "name": "HIDATIDOSIS, Ac. IgG ó Totales Anti- (IFI)",
     "ub": 35.0
   },
   {
@@ -916,7 +931,7 @@
   },
   {
     "code": "660489",
-    "name": "HIPERHEPARINEMIA. (#) PP PMO HORMONA ANTIMULLERIANA",
+    "name": "HIPERHEPARINEMIA.",
     "ub": 0.0
   },
   {
@@ -926,7 +941,7 @@
   },
   {
     "code": "660494",
-    "name": "(Rosa de Bengala - Brucelosis)",
+    "name": "HUDDLESSON, REACCION DE (Rosa de Bengala - Brucelosis).",
     "ub": 4.5
   },
   {
@@ -941,12 +956,12 @@
   },
   {
     "code": "660535",
-    "name": "INMUNOELECTROFORESIS. INMUNOELECTROFORESIS LIQUIDOS BIOLOGICOS",
+    "name": "INMUNOELECTROFORESIS.",
     "ub": 18.0
   },
   {
     "code": "660536",
-    "name": "INMUNOELECTROFORESIS - o comprende la realización de o incluye el código: 660181. DE LÍQUIDOS BIOLÓGICOS. concentración de líquidos biológicos",
+    "name": "INMUNOELECTROFORESIS LIQUIDOS BIOLOGICOS.",
     "ub": 0.0
   },
   {
@@ -976,7 +991,7 @@
   },
   {
     "code": "660543",
-    "name": "INSULINA. INSULINA, PRUEBA de SOBRECARGA",
+    "name": "INSULINA.",
     "ub": 11.0
   },
   {
@@ -996,12 +1011,12 @@
   },
   {
     "code": "660548",
-    "name": "ISOCITRICO DEHIDROGENASA. (#) PP PMO",
+    "name": "ISOCITRICO DEHIDROGENASA.",
     "ub": 0.0
   },
   {
     "code": "660591",
-    "name": "LACTAMINICO, ÁCIDO. (#) PP PMO",
+    "name": "LACTAMINICO, ÁCIDO.",
     "ub": 0.0
   },
   {
@@ -1016,27 +1031,27 @@
   },
   {
     "code": "660594",
-    "name": "LÁCTICO DEHIDROGENASA - LDH LÁCTICO DEHIDROGENASA ISOENZIMAS -",
+    "name": "LÁCTICO DEHIDROGENASA - LDH",
     "ub": 3.0
   },
   {
     "code": "660596",
-    "name": "LDH Isoenzimas",
+    "name": "LÁCTICO DEHIDROGENASA ISOENZIMAS - LDH Isoenzimas.",
     "ub": 6.0
   },
   {
     "code": "660597",
-    "name": "LACTOGENO PLACENTARIO / SOMATOMAMOTROFINA FACTOR REUMATOIDEO - ARTRITIS REUMATOIDE",
+    "name": "LACTOGENO PLACENTARIO / SOMATOMAMOTROFINA",
     "ub": 41.0
   },
   {
     "code": "660598",
-    "name": "- cuantitativo",
+    "name": "FACTOR REUMATOIDEO - ARTRITIS REUMATOIDE",
     "ub": 6.0
   },
   {
     "code": "660600",
-    "name": "(fondo oscuro o coloraciones) - urinaria",
+    "name": "LEPTOSPIRAS, INVESTIGACIÓN DE (fondo oscuro o coloraciones) - urinaria",
     "ub": 12.0
   },
   {
@@ -1096,12 +1111,12 @@
   },
   {
     "code": "660622",
-    "name": "LISTERIAS, Ac. Anti - (IFI - ELISA) LITIO (Li) (ISE - Ión selectivo - Fotometría de llama)",
+    "name": "LISTERIAS, Ac. Anti - (IFI - ELISA)",
     "ub": 9.0
   },
   {
     "code": "660623",
-    "name": "LITIO, (ISE - - Debido a la baja sensibilidad del Se recomienda por metodología Ión selectivo - Fotometría método se recomienda utilizar codiﬁcar y valorizar con el ítem: de llama o fotometría método de dopaje de Li por A.A. 660624. de emisión)",
+    "name": "LITIO (Li) (ISE - Ión selectivo - Fotometría de llama o fotometría de emisión)",
     "ub": 0.0
   },
   {
@@ -1136,7 +1151,7 @@
   },
   {
     "code": "660662",
-    "name": "METANEFRINAS FRACCIONADAS RINARIAS",
+    "name": "METANEFRINAS FRACCIONADAS URINARIAS",
     "ub": 50.0
   },
   {
@@ -1166,12 +1181,12 @@
   },
   {
     "code": "660668",
-    "name": "MOCO ASAL, PH - CITOLOGICO. MONONUCLEOSIS (Aglutinación - Test de Látex)",
+    "name": "MOCO NASAL, PH - CITOLOGICO.",
     "ub": 4.0
   },
   {
     "code": "660669",
-    "name": "o Monotest)",
+    "name": "MONONUCLEOSIS (Aglutinación - Test de Látex o Monotest).",
     "ub": 3.0
   },
   {
@@ -1201,7 +1216,7 @@
   },
   {
     "code": "660684",
-    "name": "N RESISTENTES",
+    "name": "MULTIRRESISTENCIA, VIGILANCIA DE BACTERIAS RESISTENTES",
     "ub": 26.0
   },
   {
@@ -1216,7 +1231,7 @@
   },
   {
     "code": "660702",
-    "name": "NUCLEOTIDASA - 5'",
+    "name": "NUCLEOTIDASA - 5' N",
     "ub": 10.0
   },
   {
@@ -1236,7 +1251,7 @@
   },
   {
     "code": "660716",
-    "name": "OXÍGENO EN SANGRE, PO2 Incluido en el código: 660005",
+    "name": "OXIGENO, PO2 - sangre arterial.",
     "ub": 0.0
   },
   {
@@ -1281,17 +1296,17 @@
   },
   {
     "code": "660742",
-    "name": "PH – sanguíneo Incluido en el código: 660005",
+    "name": "PH - sanguíneo",
     "ub": 0.0
   },
   {
     "code": "660743",
-    "name": "PIRUVATO- QUINASA (#) PP PMO",
+    "name": "PIRUVATO- QUINASA",
     "ub": 0.0
   },
   {
     "code": "660744",
-    "name": "PIRUVICO, ÁCIDO ENZIMATICO (#) PP PMO",
+    "name": "PIRUVICO, ÁCIDO ENZIMATICO",
     "ub": 0.0
   },
   {
@@ -1311,12 +1326,12 @@
   },
   {
     "code": "660748",
-    "name": "PLASMINOGENO",
+    "name": "PLASMINOGENO (IDR)",
     "ub": 38.0
   },
   {
     "code": "660749",
-    "name": "PLOMO (Pb) - sérico",
+    "name": "PLOMO (Pb) - sérico o urinario.",
     "ub": 30.0
   },
   {
@@ -1326,7 +1341,7 @@
   },
   {
     "code": "660751",
-    "name": "PORFIRINAS o ROPORFIRINAS - urinarias",
+    "name": "PORFIRINAS o UROPORFIRINAS - urinarias",
     "ub": 15.0
   },
   {
@@ -1336,12 +1351,12 @@
   },
   {
     "code": "660753",
-    "name": "POTASEMIA. Corresponde a la determinación Incluido en el código: 660546. de potasio en suero",
+    "name": "POTASEMIA.",
     "ub": 0.0
   },
   {
     "code": "660754",
-    "name": "POTASURIA. Corresponde a la determinación Incluido en el código: 660547. de potasio en orina",
+    "name": "POTASURIA.",
     "ub": 0.0
   },
   {
@@ -1361,7 +1376,7 @@
   },
   {
     "code": "660763",
-    "name": "PROTEINAS TOTALES",
+    "name": "PROTEINA TOTALES.",
     "ub": 2.0
   },
   {
@@ -1371,12 +1386,12 @@
   },
   {
     "code": "660765",
-    "name": "PROTEINOGRAMA ELECTROFORÉTICO - LCR PROTEINOGRAMA - líquidos biológicos",
+    "name": "PROTEINOGRAMA ELECTROFORÉTICO - LCR",
     "ub": 54.0
   },
   {
     "code": "660766",
-    "name": "N (líquido sinovial, pleural o ascítico)",
+    "name": "PROTEINOGRAMA - líquidos biológicos",
     "ub": 70.0
   },
   {
@@ -1390,18 +1405,23 @@
     "ub": 12.0
   },
   {
+    "code": "660769",
+    "name": "PROTROMBINA, CONSUMO DE",
+    "ub": 2.0
+  },
+  {
     "code": "660770",
     "name": "PROTROMBINA, RIN",
     "ub": 4.0
   },
   {
     "code": "660771",
-    "name": "PROTROMBINA, TIEMPO DE (TP) PSEUDOCOLINESTERASA (CHE)",
+    "name": "PROTROMBINA, TIEMPO DE (TP)",
     "ub": 3.0
   },
   {
     "code": "660772",
-    "name": "N o BUTIRILCOLINESTERASA",
+    "name": "PSEUDOCOLINESTERASA (CHE) o BUTIRILCOLINESTERASA.",
     "ub": 4.0
   },
   {
@@ -1411,8 +1431,13 @@
   },
   {
     "code": "660812",
-    "name": "RENINA - ANGIOTENSINA",
+    "name": "RENINA - ANGIOTESINA.",
     "ub": 30.0
+  },
+  {
+    "code": "660813",
+    "name": "Rho FACTOR - GRUPO SANGUINEO.",
+    "ub": 0.0
   },
   {
     "code": "660814",
@@ -1476,12 +1501,12 @@
   },
   {
     "code": "660839",
-    "name": "SODIO - sérico o urinario. y 660547",
+    "name": "SODIO - sérico o urinario.",
     "ub": 0.0
   },
   {
     "code": "660841",
-    "name": "SOMATOTROFINA (STH) SREPTOCOCCUS BETA-HEMOLÍTICO Grupo B",
+    "name": "SOMATOTROFINA (STH)",
     "ub": 12.0
   },
   {
@@ -1491,7 +1516,7 @@
   },
   {
     "code": "660846",
-    "name": "DETERMINACION DE (electroforesis)",
+    "name": "SUBTIPO HEMOGLOBINA A2, DETERMINACION DE (electroforesis)",
     "ub": 11.0
   },
   {
@@ -1511,7 +1536,7 @@
   },
   {
     "code": "660864",
-    "name": "THORN, PRUEBA DE (#) PP PMO",
+    "name": "THORN, PRUEBA DE",
     "ub": 0.0
   },
   {
@@ -1531,7 +1556,7 @@
   },
   {
     "code": "660870",
-    "name": "TOXOPLASMA GONDII (AD o HEA)",
+    "name": "TOXOPLASMOSIS (HA)",
     "ub": 6.0
   },
   {
@@ -1565,13 +1590,18 @@
     "ub": 9.0
   },
   {
+    "code": "660879",
+    "name": "TROMBINA, PRUEBA DE GENERACIÓN DE LA",
+    "ub": 3.0
+  },
+  {
     "code": "660880",
-    "name": "TROMBINA, TIEMPO DE TROMBOPLASTINA, TIEMPO DE",
+    "name": "TROMBINA, TIEMPO DE",
     "ub": 5.0
   },
   {
     "code": "660887",
-    "name": "U (KPTT / APTT / TTPC / KT)",
+    "name": "TROMBOPLASTINA, TIEMPO DE (KPTT / TTPC / KT)",
     "ub": 3.0
   },
   {
@@ -1651,17 +1681,17 @@
   },
   {
     "code": "660933",
-    "name": "V D R L / SR",
+    "name": "V D R L / USR",
     "ub": 4.0
   },
   {
     "code": "660935",
-    "name": "VARIANTE BACTERIANA. (#) PP PMO",
+    "name": "VARIANTE BACTERIANA.",
     "ub": 0.0
   },
   {
     "code": "660936",
-    "name": "VERONAL, PRUEBA DEL (#) PP PMO",
+    "name": "VERONAL, PRUEBA DEL",
     "ub": 0.0
   },
   {
@@ -1681,12 +1711,12 @@
   },
   {
     "code": "660940",
-    "name": "VOLEMIA RADIOQUÍMICO. (#) PP PMO",
+    "name": "VOLEMIA RADIOQUÍMICO.",
     "ub": 0.0
   },
   {
     "code": "660953",
-    "name": "WIDAL, REACCION DE (Salmonella spp)",
+    "name": "WIDAL, REACCION DE",
     "ub": 10.0
   },
   {
@@ -1711,12 +1741,12 @@
   },
   {
     "code": "661011",
-    "name": "Panel: CD45-CD3-CD4 Conteo absoluto y/o porcentual - Citometría de Flujo CD8, SUBPOBLACIÓN LINFOCITARIA T. Panel:",
+    "name": "CD4 - SUB POBLACIÓN LINFOCITARIA por Citom. de flujo",
     "ub": 70.0
   },
   {
     "code": "661015",
-    "name": "CD45-CD3-CD8 Conteo absoluto y/o porcentual - Citometría de Flujo",
+    "name": "CD8 - SUB POBLACIÓN LINFOCITARIA por Citom. de flujo",
     "ub": 72.0
   },
   {
@@ -1751,12 +1781,12 @@
   },
   {
     "code": "661045",
-    "name": "(CKMB / CPKMB)",
+    "name": "CREATINFOSFOQUINASA, ISOENZIMA MB (CKMB / CPKMB)",
     "ub": 10.0
   },
   {
     "code": "661050",
-    "name": "DROGAS de ABUSO screening (x cada analito)",
+    "name": "DROGAS de ABUSO SCREENING (c/u)",
     "ub": 15.0
   },
   {
@@ -1821,13 +1851,18 @@
   },
   {
     "code": "661100",
-    "name": "HIDATIDOSIS, Ac",
+    "name": "HIDATIDOSIS, Ac. IgG ó Totales Anti- (IFI)",
     "ub": 35.0
   },
   {
     "code": "661105",
     "name": "HIV, CARGA VIRAL",
     "ub": 140.0
+  },
+  {
+    "code": "661110",
+    "name": "HIV, WESTERN- BLOT",
+    "ub": 100.0
   },
   {
     "code": "661115",
@@ -1846,27 +1881,27 @@
   },
   {
     "code": "661130",
-    "name": "MICROALBUMINURIA / ALBUMINA RINARIA MONITOREO de FARMACOS para ENF. CRONICAS I",
+    "name": "MICROALBUMINURIA / ALBUMINA URINARIA",
     "ub": 12.5
   },
   {
     "code": "661135",
-    "name": "N (Anticonvulsivantes I)",
+    "name": "MONITOREO de FARMACOS para ENF. CRONICAS I (Anticonvulsivantes I)",
     "ub": 15.0
   },
   {
     "code": "661136",
-    "name": "N (Anticonvulsivantes II)",
+    "name": "MONITOREO de FARMACOS para ENF. CRONICAS II (Anticonvulsivantes II)",
     "ub": 24.0
   },
   {
     "code": "661137",
-    "name": "N (Anticonvulsivantes III)",
+    "name": "MONITOREO de FARMACOS para ENF. CRONICAS III (Anticonvulsivantes III)",
     "ub": 60.0
   },
   {
     "code": "661140",
-    "name": "MYCOPLASMA PNEUMONIAE Ac Anti-IgG PÉPTIDO CITRULINADO CICLICO - Ac. Anti- IgG",
+    "name": "MYCOPLASMA PNEUMONIAE Ac Anti-IgG",
     "ub": 18.0
   },
   {
@@ -1876,7 +1911,7 @@
   },
   {
     "code": "661142",
-    "name": "U (MÓDULO TRANSFUSIONAL)",
+    "name": "PREPARACIÓN DE SANGRE A TRANSFUNDIR (MÓDULO TRANSFUSIONAL)",
     "ub": 118.0
   },
   {
@@ -1886,27 +1921,27 @@
   },
   {
     "code": "661150",
-    "name": "RUBEOLA, Ac. IgM Anti- TORCH (Toxoplasmosis, Rubeola, Citomegalovirus)",
+    "name": "RUBEOLA, Ac. IgM Anti-",
     "ub": 15.0
   },
   {
     "code": "661160",
-    "name": "N y Herpes 1 y 2 )",
+    "name": "TORCH (Toxoplasmosis , Rubeola, Citomegalovirus y Herpes 1 y 2 )",
     "ub": 74.0
   },
   {
     "code": "661170",
-    "name": "U (cualitativa) - HCG o β-HCG - Sub β",
+    "name": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cualitativa) - HCG o β-HCG - Sub β",
     "ub": 8.0
   },
   {
     "code": "661175",
-    "name": "U (cuantitativa) - HCG o β-HCG - Sub β",
+    "name": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cuantitativa) -  HCG o β-HCG - Sub β",
     "ub": 14.0
   },
   {
     "code": "661180",
-    "name": "N TEST RAPIDO en FAUCES para",
+    "name": "TEST RAPIDO en FAUCES para STREPTOCOCCUS β-HEMOLÍTICO Grupo \"A\"",
     "ub": 15.0
   },
   {
@@ -1926,17 +1961,17 @@
   },
   {
     "code": "661196",
-    "name": "y TIR -BIOTINIDASA, GALACTOSEMIA y 17-HO-PROGESTERONA - eonatales)",
+    "name": "SCREENING NEONATAL x 6 (TSH, FENIL ALANINA y TIR -BIOTINIDASA, GALACTOSEMIA y 17-HO-PROGESTERONA - Neonatales)",
     "ub": 62.0
   },
   {
     "code": "661200",
-    "name": "URGENCIAS. - Se considerará rgencia a todas las - Se incluye un código 661200 a prescripciones que se indique por toda/s la/s prescripción/es médica/s pedido expreso del profesional de urgencia, independientemente médico y conste la conformidad del del horario, día o cantidad de",
+    "name": "URGENCIAS.-",
     "ub": 0.0
   },
   {
     "code": "661530",
-    "name": "KITS O EQUIPO DE PROTECCIÓN PERSONAL (EPP) PANEL DROGAS DE ABUSO",
+    "name": "KITS O EQUIPO DE PROTECCIÓN PERSONAL (EPP)",
     "ub": 30.0
   },
   {
@@ -2151,7 +2186,7 @@
   },
   {
     "code": "662184",
-    "name": "ÁCIDO GUANIDINACÉTICO. (#) PP PE",
+    "name": "ÁCIDO GUANIDINACÉTICO.",
     "ub": 0.0
   },
   {
@@ -2206,7 +2241,7 @@
   },
   {
     "code": "662273",
-    "name": "ÁCIDO METIL MALÓNICO - orina",
+    "name": "ÁCIDO METIL MALÓNICO",
     "ub": 45.0
   },
   {
@@ -2216,7 +2251,7 @@
   },
   {
     "code": "662277",
-    "name": "ÁCIDO MICOFENÓLICO",
+    "name": "ÁCIDO MUCÓNICO",
     "ub": 60.0
   },
   {
@@ -2241,7 +2276,7 @@
   },
   {
     "code": "662307",
-    "name": "ÁCIDO PERCLÓRICO (#) PP PE",
+    "name": "ÁCIDO PERCLÓRICO",
     "ub": 0.0
   },
   {
@@ -2306,7 +2341,7 @@
   },
   {
     "code": "662379",
-    "name": "ÁCIDOS GRASOS O ESTERIFICADOS (NEFA) ÁCIDOS GRASOS OMEGA 3, 6, 9",
+    "name": "ÁCIDOS GRASOS NO ESTERIFICADOS (NEFA)",
     "ub": 65.0
   },
   {
@@ -2326,17 +2361,17 @@
   },
   {
     "code": "662401",
-    "name": "ACIL CARNITINAS - screening",
+    "name": "ACIL CARNITINAS - plasmáticos",
     "ub": 175.0
   },
   {
     "code": "662405",
-    "name": "ACTINA AC (AAC) - IFI (#) PP PE ACUAPORINA 4 - euromielitis Optica–Ac. IgG",
+    "name": "ACTINA AC (AAC) - IFI",
     "ub": 0.0
   },
   {
     "code": "662410",
-    "name": "(NMO-Ac. IgG) (Aquaporina 4)",
+    "name": "ACUAPORINA 4 - Neuromielitis Optica–Ac. IgG (NMO-Ac. IgG)",
     "ub": 131.0
   },
   {
@@ -2381,7 +2416,7 @@
   },
   {
     "code": "662452",
-    "name": "ADRENAL, Ac. Totales Anti- (#) PP PE",
+    "name": "ADRENAL, Ac. Totales Anti-",
     "ub": 0.0
   },
   {
@@ -2391,22 +2426,22 @@
   },
   {
     "code": "662469",
-    "name": "ALDRIN 8332 Alfa 1 ANTITRIPSINA, CLEARENCE de",
+    "name": "ALDRIN",
     "ub": 60.0
   },
   {
     "code": "662495",
-    "name": "(α1 AT - Clearence) - M.F. / sérica",
+    "name": "Alfa 1 ANTITRIPSINA, CLEARENCE de (α1 AT - Clearence) - M.F. / sérica.",
     "ub": 20.0
   },
   {
     "code": "662508",
-    "name": "Alfa 1 GLUCOPROTEINA ACIDA (OROSOMUCOIDE) (#) PP PE",
+    "name": "Alfa 1 GLUCOPROTEINA ACIDA (OROSOMUCOIDE)",
     "ub": 0.0
   },
   {
     "code": "662521",
-    "name": "Alfa 2 ANTIPLASMINA - funcional",
+    "name": "Alfa 2 ANTIPLASMINA",
     "ub": 45.0
   },
   {
@@ -2416,7 +2451,7 @@
   },
   {
     "code": "662538",
-    "name": "- alfa-HEXACLORAN - alfa-LINDANO - 8332 α-1, 2, 3, 4, 5, 6-HEXACLOROCICLOHEXANO",
+    "name": "Alfa-BHC (α-HCH) - alfa-HEXACLORURO de BENCENO -  alfa-HEXACLORAN - alfa-LINDANO - α-1,2,3,4,5,6-HEXACLOROCICLOHEXANO.",
     "ub": 60.0
   },
   {
@@ -2426,7 +2461,7 @@
   },
   {
     "code": "662555",
-    "name": "Alfa GLUCOSIDASA EUTRA - semen",
+    "name": "Alfa GLUCOSIDASA NEUTRA - semen",
     "ub": 25.0
   },
   {
@@ -2436,12 +2471,12 @@
   },
   {
     "code": "662561",
-    "name": "Alfa MANOSIDASA (#) PP PE",
+    "name": "Alfa MANOSIDASA",
     "ub": 0.0
   },
   {
     "code": "662563",
-    "name": "Alfa ITROSO BETA AFTOL, PRUEBA de",
+    "name": "Alfa NITROSO BETA NAFTOL, PRUEBA de",
     "ub": 9.0
   },
   {
@@ -2466,7 +2501,7 @@
   },
   {
     "code": "662598",
-    "name": "AMETRYN 8327",
+    "name": "AMETRYN",
     "ub": 60.0
   },
   {
@@ -2481,12 +2516,12 @@
   },
   {
     "code": "662623",
-    "name": "AMINOÁCIDOS - sérico (Cromatografía cuantitativa) AMINOÁCIDOS - sangre seca en papel de ﬁltro",
+    "name": "AMINOÁCIDOS - sérico (Cromatografía cuantitativa)",
     "ub": 150.0
   },
   {
     "code": "662624",
-    "name": "- SSPF (cuantitativo)",
+    "name": "AMINOÁCIDOS - sangre seca en papel de filtro - SSPF (cuantitativo)",
     "ub": 150.0
   },
   {
@@ -2496,7 +2531,7 @@
   },
   {
     "code": "662630",
-    "name": "AMINOÁCIDOS",
+    "name": "AMINOÁCIDOS - urinarios (Cualitativo)",
     "ub": 22.0
   },
   {
@@ -2506,12 +2541,12 @@
   },
   {
     "code": "662657",
-    "name": "ANAEROBIOS (Cultivo). ANDROSTENEDIOL GLUCURÓNIDO",
+    "name": "ANAEROBIOS (Cultivo).",
     "ub": 30.0
   },
   {
     "code": "662666",
-    "name": "(ALFA DIOL GLUCURÓNIDO)",
+    "name": "ANDROSTENEDIOL GLUCURÓNIDO (ALFA DIOL GLUCURONIDO)",
     "ub": 130.0
   },
   {
@@ -2551,52 +2586,52 @@
   },
   {
     "code": "662712",
-    "name": "ANTIDIURÉTICA, HORMONA (HAD) -VASOPRESINA ANTIDIURÉTICA, HORMONA - urinaria (HAD u)",
+    "name": "ANTIDIURÉTICA, HORMONA (HAD) -VASOPRESINA",
     "ub": 140.0
   },
   {
     "code": "662713",
-    "name": "- VASOPRESINA urinaria",
+    "name": "ANTIDIURÉTICA, HORMONA - urinaria (HAD u) - VASOPRESINA urinaria",
     "ub": 140.0
   },
   {
     "code": "662717",
-    "name": "(Haemof..inﬂ, eis. mening., Strept. Pneum.)",
+    "name": "ANTIGENOS BACTERIANOS, screening (Haemof..infl, Neis. mening., Strept. Pneum.)",
     "ub": 80.0
   },
   {
     "code": "662730",
-    "name": "COMPLEJADO (PSA c)",
+    "name": "ANTÍGENO PROSTÁTICO ESPECÍFICO, COMPLEJADO (PSA c)",
     "ub": 25.0
   },
   {
     "code": "662734",
-    "name": "N Libre+Total (PSA-L+T) ANTIGENOS - PANEL GINECOLÓGICO - PCR X5",
+    "name": "ANTÍGENO PROSTÁTICO ESPECÍFICO, Libre+Total (PSA-L+T)",
     "ub": 32.0
   },
   {
     "code": "662739",
-    "name": "Mycoplasma genitalium / reaplasma urealyticum / eisseria gonorrhoeae)",
+    "name": "ANTIGENOS - PANEL GINECOLÓGICO - PCR (Chamydia trachomatis / Mycoplasma  hominis / Mycoplasma genitalium / Ureaplasma urealyticum / Neisseria gonorrhoeae)",
     "ub": 150.0
   },
   {
     "code": "662743",
-    "name": "ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR ANTIGENOS VIRALES - PANEL de RESPIRATORIOS",
+    "name": "ANTIGENOS VIRALES - PANEL de DIARREICOS - PCR",
     "ub": 150.0
   },
   {
     "code": "662745",
-    "name": "N - BÁSICO",
+    "name": "ANTIGENOS VIRALES - PANEL de RESPIRATORIOS - BÁSICO",
     "ub": 90.0
   },
   {
     "code": "662749",
-    "name": "N - PCR BÁSICO",
+    "name": "ANTIGENOS VIRALES - PANEL de RESPIRATORIOS  - PCR BÁSICO",
     "ub": 180.0
   },
   {
     "code": "662751",
-    "name": "N - PCR EXTENDIDO",
+    "name": "ANTIGENOS VIRALES - PANEL de RESPIRATORIOS  - PCR EXTENDIDO",
     "ub": 230.0
   },
   {
@@ -2613,6 +2648,11 @@
     "code": "662782",
     "name": "ANTIMONIO - urinario",
     "ub": 18.0
+  },
+  {
+    "code": "662790",
+    "name": "ANTIMULLERIANA, HORMONA (HAM)",
+    "ub": 75.0
   },
   {
     "code": "662803",
@@ -2641,12 +2681,12 @@
   },
   {
     "code": "662820",
-    "name": "ARILSULFATASA A - en leucocitos",
+    "name": "ARILSULTASA A - en leucocitos",
     "ub": 150.0
   },
   {
     "code": "662822",
-    "name": "ARILSULFATASA A - sérica",
+    "name": "ARILSULTASA A - sérica",
     "ub": 150.0
   },
   {
@@ -2661,12 +2701,12 @@
   },
   {
     "code": "662846",
-    "name": "ASPERGILLUS, Ac. Anti-",
+    "name": "ASPERGILLIUS, Ac. Anti-",
     "ub": 98.0
   },
   {
     "code": "662850",
-    "name": "ATRAZINA 8327",
+    "name": "ATRAZINA",
     "ub": 60.0
   },
   {
@@ -2676,12 +2716,12 @@
   },
   {
     "code": "662854",
-    "name": "BACILUS ANTHRACIS, Cultivo y Tipiﬁcación BACTERIAS RESISTENTES A CARBAPENEMES",
+    "name": "BACILUS ANTHRACIS, Cultivo y Tipificación",
     "ub": 20.0
   },
   {
     "code": "662858",
-    "name": "- PCR o similar",
+    "name": "BACTERIAS RESISTENTES A CARBAPENEMES - PCR o similar",
     "ub": 95.0
   },
   {
@@ -2746,17 +2786,17 @@
   },
   {
     "code": "662984",
-    "name": "Beta 2 GLICOPROTEÍNA, Ac. IgM Anti- Beta-BHC (β-HCH) - beta-HEXACLORURO de BENCENO",
+    "name": "Beta 2 GLICOPROTEÍNA, Ac. IgM Anti-",
     "ub": 30.0
   },
   {
     "code": "663016",
-    "name": "- beta-HEXACLORAN - beta-LINDANO - beta-1, 2, 3, 4, 5, 6 8332 -HEXACLOROCICLOHEXANO. Beta CROSS LAPS - CTX-C - TELOPÉPTIDO",
+    "name": "Beta-BHC (β-HCH) - beta-HEXACLORURO de BENCENO -  beta-HEXACLORAN - beta-LINDANO - beta-1,2,3,4,5,6-HEXACLOROCICLOHEXANO.",
     "ub": 60.0
   },
   {
     "code": "663025",
-    "name": "DE COLÁGENO TIPO I",
+    "name": "Beta CROSS LAPS - CTX-C - TELOPÉPTIDO DE COLÁGENO TIPO I",
     "ub": 32.0
   },
   {
@@ -2781,7 +2821,7 @@
   },
   {
     "code": "663062",
-    "name": "Beta MANOSIDASA (#) PP PE",
+    "name": "Beta MANOSIDASA",
     "ub": 0.0
   },
   {
@@ -2796,12 +2836,12 @@
   },
   {
     "code": "663068",
-    "name": "BIOTINIDASA, conﬁrmatorio",
+    "name": "BIOTINIDAZA, CONFIRMATORIO.",
     "ub": 120.0
   },
   {
     "code": "663076",
-    "name": "BLADER TEST ANTÍGENO - MP22 (B.T.A.) (#) PP PE",
+    "name": "BLADER TEST ANTÍGENO - NMP22 (B.T.A.)",
     "ub": 0.0
   },
   {
@@ -2811,27 +2851,27 @@
   },
   {
     "code": "663093",
-    "name": "BNP (FACTOR ATRIURÉTICO)",
+    "name": "BNP (FACTOR NATRIURÉTICO)",
     "ub": 95.0
   },
   {
     "code": "663102",
-    "name": "BORDETELLA PERTUSSIS, Ac. IgG Anti-",
+    "name": "BORDETELLA PERTUSIS, Ac. IgG Anti-",
     "ub": 35.0
   },
   {
     "code": "663110",
-    "name": "BORDETELLA PERTUSSIS, Ac. IgM Anti-",
+    "name": "BORDETELLA PERTUSIS, Ac. IgM Anti-",
     "ub": 37.0
   },
   {
     "code": "663119",
-    "name": "BORDETELLA PERTUSSIS, Ag",
+    "name": "BORDETELLA PERTUSIS, Ag.",
     "ub": 40.0
   },
   {
     "code": "663120",
-    "name": "BORDETELLA PERTUSSIS - PCR",
+    "name": "BORDETELLA PERTUSIS -  PCR",
     "ub": 90.0
   },
   {
@@ -2841,12 +2881,12 @@
   },
   {
     "code": "663136",
-    "name": "BORRELLIA BUGDORFERI, Ac. IgM Anti- BRCA 1 BRCA 2, GRANDES DELECIONES",
+    "name": "BORRELLIA BUGDORFERI, Ac. IgM Anti-",
     "ub": 37.0
   },
   {
     "code": "663141",
-    "name": "Y DUPLICACIONES (MLPA)",
+    "name": "BRCA 1 BRCA 2, GRANDES DELECCIONES Y DUPLICACIONES (MLPA)",
     "ub": 1000.0
   },
   {
@@ -2866,27 +2906,42 @@
   },
   {
     "code": "663153",
-    "name": "BROMURO - sérico BRUCELLA ABORTUS DE WRIGHT",
+    "name": "BROMURO - sérico",
     "ub": 20.0
   },
   {
+    "code": "663158",
+    "name": "BRUCELLAS, TEST DE WRIGHT",
+    "ub": 10.0
+  },
+  {
     "code": "663159",
-    "name": "con 2-Mercaptoetanol (W-2ME)",
+    "name": "BRUCELLAS, TEST DE WRIGHT, con 2-Mercaptoetanol (W-2ME)",
     "ub": 20.0
   },
   {
     "code": "663162",
-    "name": "BRUCELLA ABORTUS, Anticuerpos Totales (IFI)",
+    "name": "BRUCELOSIS (IFI)",
     "ub": 20.0
   },
   {
+    "code": "663170",
+    "name": "BRUCELOSIS (Fijación de Complemento)",
+    "ub": 5.0
+  },
+  {
+    "code": "663179",
+    "name": "BRUCELOSIS, Ac. IgG ó Totales Anti-",
+    "ub": 12.0
+  },
+  {
     "code": "663187",
-    "name": "BRUCELLA ABORTUS, Ac. IgM Anti-",
+    "name": "BRUCELOSIS, Ac. IgM Anti-",
     "ub": 20.0
   },
   {
     "code": "663190",
-    "name": "BRUCELLA ABORTUS, Ac. Incompletos Anti-",
+    "name": "BRUCELOSIS, Ac. Incompletos Anti-",
     "ub": 20.0
   },
   {
@@ -2896,12 +2951,12 @@
   },
   {
     "code": "663230",
-    "name": "C1 INHIBIDOR (C1 INHIBIDOR INMUNOLÓGICO) CA 21-1 (MARCADOR TUMORAL de PULMÓN)",
+    "name": "C1 INHIBIDOR (C1 INHIBIDOR INMUNOLÓGICO)",
     "ub": 180.0
   },
   {
     "code": "663239",
-    "name": "- CYFRA 21-1",
+    "name": "CA 21-1 (MARCADOR TUMORAL de PULMÓN) - CYFRA 21-1",
     "ub": 60.0
   },
   {
@@ -2916,12 +2971,12 @@
   },
   {
     "code": "663254",
-    "name": "(Nefelometría)",
+    "name": "CADENA LIVIANA KAPPA LIBRE  - sérica (Nefelometría)",
     "ub": 220.0
   },
   {
     "code": "663257",
-    "name": "(Nefelometría)",
+    "name": "CADENA LIVIANA LAMBDA, LIBRE - urinario (Nefelometría)",
     "ub": 220.0
   },
   {
@@ -2941,7 +2996,7 @@
   },
   {
     "code": "663273",
-    "name": "CALCIDIOIDEMICOSIS - Inmunodif. (#) PP PE",
+    "name": "CALCIDIOIDEMICOSIS - Inmunodif.",
     "ub": 0.0
   },
   {
@@ -2970,13 +3025,18 @@
     "ub": 140.0
   },
   {
+    "code": "663307",
+    "name": "CÁLCULO - biliar, salival, urinario - Estudio Cristalográfico (C/U)",
+    "ub": 20.0
+  },
+  {
     "code": "663310",
     "name": "CALPROTECTINA (CPMF)",
     "ub": 100.0
   },
   {
     "code": "663316",
-    "name": "CAMPYLOBACTER SPP, Cultivo (#) PP PE",
+    "name": "CAMPYLOBACTER SPP, Cultivo",
     "ub": 0.0
   },
   {
@@ -2991,12 +3051,12 @@
   },
   {
     "code": "663324",
-    "name": "CANDIDA ALBICANS, Ac. Totales / IgG",
+    "name": "CANDIDA ALBICANS, Ac. Totales",
     "ub": 35.0
   },
   {
     "code": "663333",
-    "name": "CANDIDA, ELECTROFORESIS DE CAMP (#) PP PE",
+    "name": "CANDIDA, ELECTROFORESIS DE CAMP",
     "ub": 0.0
   },
   {
@@ -3006,7 +3066,7 @@
   },
   {
     "code": "663350",
-    "name": "CANNABINOIDES, conﬁrmatorio (GC-MS)",
+    "name": "CANNABINOIDES, CONFIRMATORIO (MARIHUANA - CONFIRMATORIO - GC-MS)",
     "ub": 120.0
   },
   {
@@ -3026,22 +3086,22 @@
   },
   {
     "code": "663401",
-    "name": "CARDIOLIPINAS, Ac. IgM Anti- CARIOTIPO con BANDEO - Alta Resolución",
+    "name": "CARDIOLIPINAS, Ac. IgM Anti-",
     "ub": 18.0
   },
   {
     "code": "663427",
-    "name": "(Alta Sensibilidad)",
+    "name": "CARIOTIPO con BANDEO - Alta Resolución (Alta Sensibilidad)",
     "ub": 250.0
   },
   {
     "code": "663430",
-    "name": "CARIOTIPO, con BANDEO - sangre periférica",
+    "name": "CARIOTIPO, con BANDEO",
     "ub": 140.0
   },
   {
     "code": "663435",
-    "name": "CARIOTIPO - líquido amniótico",
+    "name": "CARIOTIPO - líquido anmiótico",
     "ub": 350.0
   },
   {
@@ -3085,6 +3145,11 @@
     "ub": 70.0
   },
   {
+    "code": "663478",
+    "name": "CATECOLAMINAS - LCR",
+    "ub": 25.0
+  },
+  {
     "code": "663481",
     "name": "CD45-CD3, CONTEO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo CD4 y CD8 - SUBPOBLACIONES LT AIVE Y MEMORIA",
     "ub": 64.0
@@ -3110,6 +3175,11 @@
     "ub": 142.0
   },
   {
+    "code": "663495",
+    "name": "CD34 POSITIVAS - Citometría de Flujo",
+    "ub": 35.0
+  },
+  {
     "code": "663497",
     "name": "N Panel: CD45- CD19-CD20- Citometría de Flujo",
     "ub": 60.0
@@ -3126,7 +3196,7 @@
   },
   {
     "code": "663504",
-    "name": "Panel: CD19-CD45. Conteo absoluto y/o porcentua - Citometría de Flujo CD34, STEM CELLS - Panel: CD45-CD34. RECUENTO",
+    "name": "CD10/CD19 - Citom. de Flujo",
     "ub": 64.0
   },
   {
@@ -3135,14 +3205,29 @@
     "ub": 70.0
   },
   {
+    "code": "663512",
+    "name": "CD3/CD16+56, CÉLULAS NATURAL KILLER (NK) - Citom. de Flujo",
+    "ub": 35.0
+  },
+  {
     "code": "663514",
     "name": "SONDA DE VIABILIDAD. RECUENTO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo",
     "ub": 85.0
   },
   {
+    "code": "663521",
+    "name": "CD25 RECEPTOR SOLUBLE DE INTERLUKINA 2 - Citom. de Flujo",
+    "ub": 35.0
+  },
+  {
     "code": "663522",
     "name": "CD38, Citometría de Flujo CD56/CD16, SUBPOBLACIONES K (endometriales)",
     "ub": 70.0
+  },
+  {
+    "code": "663529",
+    "name": "CD69/CD56",
+    "ub": 35.0
   },
   {
     "code": "663531",
@@ -3161,7 +3246,7 @@
   },
   {
     "code": "663538",
-    "name": "N de Flujo (C/U)",
+    "name": "CD, SUBPOBLACION LINFOCITARIA - Citometría de Flujo (C/U)",
     "ub": 70.0
   },
   {
@@ -3181,7 +3266,7 @@
   },
   {
     "code": "663546",
-    "name": "CELULAS LE CELULAS PLASMÁTICAS, DISCRASIAS/MIELOMA",
+    "name": "CELULAS LE",
     "ub": 7.0
   },
   {
@@ -3206,7 +3291,7 @@
   },
   {
     "code": "663563",
-    "name": "CENTROMERO, Ac. Anti- CÉLULAS T HELPER FOLICULARES Th1 Th2 Th17. Panel:",
+    "name": "CENTROMERO, Ac. Anti-",
     "ub": 22.0
   },
   {
@@ -3246,12 +3331,12 @@
   },
   {
     "code": "663585",
-    "name": "CHITOTRIOSIDASA - sanguínea. CHITOTRIOSIDASA - sanguínea/soporte-papel",
+    "name": "CHITOTRIOSIDASA - sanguínea.",
     "ub": 110.0
   },
   {
     "code": "663586",
-    "name": "(Fluorométrico)",
+    "name": "CHITOTRIOSIDASA - sanguínea/soporte-papel (Fluorométrico)",
     "ub": 110.0
   },
   {
@@ -3296,12 +3381,12 @@
   },
   {
     "code": "663640",
-    "name": "CHLAMYDIA TRACHOMATIS, Ag. - Inmunocromatografía",
+    "name": "CHLAMYDIA TRACHOMATIS, Ag.",
     "ub": 20.0
   },
   {
     "code": "663649",
-    "name": "CHLAMYDIA TRACHOMATIS, Ag. PCR o IFD",
+    "name": "CHLAMYDIA TRACHOMATIS, Ag. PCR",
     "ub": 80.0
   },
   {
@@ -3311,7 +3396,7 @@
   },
   {
     "code": "663651",
-    "name": "CHLAMYDIA TRACHOMATIS - LCR (#) PP PE",
+    "name": "CHLAMYDIA TRACHOMATIS - LCR",
     "ub": 0.0
   },
   {
@@ -3326,7 +3411,7 @@
   },
   {
     "code": "663657",
-    "name": "CHOLERAE VIBRIO, CULTIVO (#) PP PE",
+    "name": "CHOLERAE VIBRIO, CULTIVO",
     "ub": 0.0
   },
   {
@@ -3366,7 +3451,7 @@
   },
   {
     "code": "663734",
-    "name": "CITOPLASMA DE EUTROFILO, Ac. Anti- (ANCA C)",
+    "name": "CITOPLASMA DE NEUTROFILO, Ac. Anti- c/u (ANCA C, P - c/u)",
     "ub": 47.0
   },
   {
@@ -3386,17 +3471,17 @@
   },
   {
     "code": "663756",
-    "name": "CLORPIRIFOS ETIL 8337",
+    "name": "CLORPIRIFOS ETIL",
     "ub": 60.0
   },
   {
     "code": "663760",
-    "name": "CLOSTRIDIUM DIFFICILE, Toxina A - materia fecal. CLOSTRIDIUM DIFFICILE, Toxinas (A + B) - Materia Fecal",
+    "name": "CLOSTRIDIUM DIFFICILE, Toxina A - materia fecal.",
     "ub": 80.0
   },
   {
     "code": "663762",
-    "name": "(Inmunocromatografía)",
+    "name": "CLOSTRIDIUM DIFFICILE, Toxinas (A + B) - Materia Fecal (Inmunocromatografía)",
     "ub": 100.0
   },
   {
@@ -3426,33 +3511,38 @@
   },
   {
     "code": "663837",
-    "name": "COCCIDIOIDES IMMITIS, Ac. Anti- BANDA F (#) PP PE",
+    "name": "COCCIDIOIDES INMITIS, Ac. Anti- BANDA F",
     "ub": 0.0
   },
   {
     "code": "663845",
-    "name": "COCCIDIOIDES IMMITIS, Ac. Anti- BANDA TP (#) PP PE",
+    "name": "COCCIDIOIDES INMITIS, Ac. Anti- BANDA TP",
     "ub": 0.0
   },
   {
     "code": "663854",
-    "name": "COCCIDIOIDES IMMITIS, Ac. Anti- CIE (#) PP PE",
+    "name": "COCCIDIOIDES INMITIS, Ac. Anti- CIE",
     "ub": 0.0
   },
   {
     "code": "663860",
-    "name": "COCCIDIOIDES IMMITIS, Ac. Ig Totales Anti-",
+    "name": "COCCIDIOIDES INMITIS, Ac. Ig Totales Anti-",
     "ub": 56.0
   },
   {
     "code": "663862",
-    "name": "COCCIDIOIDES IMMITIS, Ac. IgG Anti-",
+    "name": "COCCIDIOIDES INMITIS, Ac. IgG Anti-",
     "ub": 40.0
   },
   {
     "code": "663864",
     "name": "COCCIDIOIDES IMMITIS, Ac. IgM Anti- (#) PP PE",
     "ub": 0.0
+  },
+  {
+    "code": "663871",
+    "name": "COCCIDIOIDES INMITIS, Ac. IgM Anti-",
+    "ub": 28.0
   },
   {
     "code": "663880",
@@ -3471,7 +3561,7 @@
   },
   {
     "code": "663905",
-    "name": "COFACTOR DE RISTOCETINA (Agregometría)",
+    "name": "COFACTOR DE RISTOCETINA",
     "ub": 60.0
   },
   {
@@ -3481,7 +3571,7 @@
   },
   {
     "code": "663910",
-    "name": "COLESTEROL O HDL",
+    "name": "COLESTEROL NO HDL",
     "ub": 6.0
   },
   {
@@ -3501,7 +3591,7 @@
   },
   {
     "code": "663926",
-    "name": "COMPLEMENTO C2 (#) PP PE",
+    "name": "COMPLEMENTO C2",
     "ub": 0.0
   },
   {
@@ -3511,12 +3601,12 @@
   },
   {
     "code": "663948",
-    "name": "CONCENTRACION INHIBITORIA MINIMA (CIM) CONEXINA 26 - MUTACIONES 35delG (GJB2) o Cx26 -",
+    "name": "CONCENTRACION INHIBITORIA MINIMA (CIM)",
     "ub": 28.0
   },
   {
     "code": "663953",
-    "name": "PCR Para sordera hereditaria no sindrómica",
+    "name": "CONEXINA 26 -  MUTACIONES 35delG (GJB2) o Cx26 - PCR Para sordera hereditaria no sindrómica",
     "ub": 77.0
   },
   {
@@ -3561,8 +3651,13 @@
   },
   {
     "code": "663972",
-    "name": "CORONAVIRUS (COVID-19) - SARS-CoV-2 - Ac. Totales CORONAVIRUS (COVID-19) - SARS-CoV-2 - Ac. Anti - IgG",
+    "name": "CORONAVIRUS (COVID-19) - SARS-CoV-2 - Ac. Totales",
     "ub": 30.0
+  },
+  {
+    "code": "663974",
+    "name": "COREA DE HUNTINGTON - PCR",
+    "ub": 500.0
   },
   {
     "code": "663975",
@@ -3591,18 +3686,23 @@
   },
   {
     "code": "663994",
-    "name": "CORRECCIÓN C/PLASMA ORMAL - aPTT",
+    "name": "CORRECCIÓN C/PLASMA NORMAL - aPTT",
     "ub": 25.0
   },
   {
     "code": "663996",
-    "name": "CORRECCIÓN C/PLASMA ORMAL - TP",
+    "name": "CORRECCIÓN C/PLASMA NORMAL - TP",
     "ub": 20.0
   },
   {
     "code": "664002",
-    "name": "CORTEX ADRENAL, Ac. ANTI- (A.A.C.A) PP PE",
+    "name": "CORTEX ADRENAL, Ac. ANTI- (A.A.C.A)",
     "ub": 0.0
+  },
+  {
+    "code": "664008",
+    "name": "CORTISOL LIBRE - urinario (CLU)",
+    "ub": 12.0
   },
   {
     "code": "664012",
@@ -3646,7 +3746,7 @@
   },
   {
     "code": "664093",
-    "name": "COXSACKIE VIRUS B, 1-2-3-4-5-6, Ac. Anti- (c/u) SÍNDROME ONCOHEMATOLÓGICO, ENFERMEDAD",
+    "name": "COXSACKIE VIRUS B, 1-2-3-4-5-6, Ac. Anti- (c/u)",
     "ub": 19.0
   },
   {
@@ -3701,32 +3801,32 @@
   },
   {
     "code": "664141",
-    "name": "CROMOGRANINA A CROMOSOMA, ALTERACIONES del (c/u) Delección",
+    "name": "CROMOGRANINA A",
     "ub": 150.0
   },
   {
     "code": "664143",
-    "name": "Cromosoma 13 (FISH)",
+    "name": "CROMOSOMA, ALTERACIONES del (c/u) Delección Cromosoma 13 (FISH)",
     "ub": 510.0
   },
   {
     "code": "664144",
-    "name": "17 P53 - (FISH)",
+    "name": "CROMOSOMA, ALTERACIONES del (c/u) - Delección 17 P53 - (FISH)",
     "ub": 510.0
   },
   {
     "code": "664145",
-    "name": "Delección cromosoma 6 MYB (FISH)",
+    "name": "CROMOSOMA, ALTERACIONES del (c/u) Delección cromosoma 6 MYB (FISH)",
     "ub": 510.0
   },
   {
     "code": "664146",
-    "name": "Delección C11 ATM-5q-7q - gen ATM (FISH)",
+    "name": "CROMOSOMA, ALTERACIONES del (c/u) Delección C11 ATM-5q-7q - gen ATM (FISH)",
     "ub": 510.0
   },
   {
     "code": "664147",
-    "name": "- CENTRÓMERO 12 (FISH)",
+    "name": "CROMOSOMA, ALTERACIONES del (c/u) TRISOMÍA 12 - CENTRÓMERO 12 (FISH)",
     "ub": 510.0
   },
   {
@@ -3746,8 +3846,13 @@
   },
   {
     "code": "664165",
-    "name": "CROMOSOMA Y, DELECIONES del",
+    "name": "CROMOSOMA Y, DELECCIONES del",
     "ub": 275.0
+  },
+  {
+    "code": "664187",
+    "name": "CROSS MATCH, AUTÓLOGO - Citom. de Flujo",
+    "ub": 210.0
   },
   {
     "code": "664190",
@@ -3780,18 +3885,23 @@
     "ub": 65.0
   },
   {
+    "code": "664240",
+    "name": "CROSS MATCH, PACIENTE HIPERSENSIBILIZADO",
+    "ub": 110.0
+  },
+  {
     "code": "664256",
     "name": "CRYPTOSPORIDIUM Sp",
     "ub": 15.0
   },
   {
     "code": "664264",
-    "name": "CRYPTOCOCCUS EOFORMANS, Ag. Capsulares (LCR) CRYPTOCOCCUS EOFORMANS",
+    "name": "CRYPTOCOCCUS NEOFORMANS, Ag.",
     "ub": 78.0
   },
   {
     "code": "664266",
-    "name": "Ag. (LCR - Microscopía - Tinta china)",
+    "name": "CRYPTOCOCCUS NEOFORMANS, Ag. (Microscopía - Tinta china)",
     "ub": 8.0
   },
   {
@@ -3806,37 +3916,37 @@
   },
   {
     "code": "664290",
-    "name": "CUERPOS REDUCTORES 4, 4' -DDD (p, p' -DDD) - 4, 4'-",
+    "name": "CUERPOS REDUCTORES",
     "ub": 7.0
   },
   {
     "code": "664307",
-    "name": "N 8332 DICLORODIFENILDICLOROETANO",
+    "name": "4,4' -DDD (p,p' -DDD) - 4,4'-DICLORODIFENILDICLOROETANO",
     "ub": 60.0
   },
   {
     "code": "664315",
-    "name": "N 8332 DICLORODIFENILDICLOROETILENO",
+    "name": "4,4' -DDE (p,p' - DDE) - 4,4'-DICLORODIFENILDICLOROETILENO",
     "ub": 60.0
   },
   {
     "code": "664324",
-    "name": "N 8332 DICLORODIFENILTRICLOROETANO",
+    "name": "4,4' -DDT (p,p' -DDT) - 4,4'-DICLORODIFENILTRICLOROETANO",
     "ub": 60.0
   },
   {
     "code": "664333",
-    "name": "N alérgeno- Citometría de Flujo",
+    "name": "DEGRANULACIÓN DE BASÓFILOS - TEST DE ACTIVACIÓN DE BASÓFILOS",
     "ub": 700.0
   },
   {
     "code": "664340",
-    "name": "DEHIDROEPIANDROSTERONA, MATUTINA. Delta-BHC (δ-HCH) - delta-HEXACLORURO de BENCENO",
+    "name": "DEHIDROEPIANDROSTERONA",
     "ub": 25.0
   },
   {
     "code": "664350",
-    "name": "- delta-HEXACLORAN - delta-LINDANO - delta-1, 2, 3, 4, 5, 6 8332 -HEXACLOROCICLOHEXANO",
+    "name": "Delta-BHC (δ-HCH) - delta-HEXACLORURO de BENCENO - delta-HEXACLORAN - delta-LINDANO - delta-1,2,3,4,5,6-HEXACLOROCICLOHEXANO.",
     "ub": 60.0
   },
   {
@@ -3856,7 +3966,7 @@
   },
   {
     "code": "664367",
-    "name": "DENGUE, Ag. - S1 (ELISA)",
+    "name": "DENGUE, Ag. - ELISA",
     "ub": 60.0
   },
   {
@@ -3871,7 +3981,7 @@
   },
   {
     "code": "664375",
-    "name": "DEOXIPIRIDINOLINAS (DPD) - orina",
+    "name": "DEOXIPIRIDINOLINAS (DPD)",
     "ub": 45.0
   },
   {
@@ -3885,6 +3995,11 @@
     "ub": 110.0
   },
   {
+    "code": "664388",
+    "name": "DIAZINÓN",
+    "ub": 60.0
+  },
+  {
     "code": "664389",
     "name": "DETECCIÓN DE BACTERIAS - ARNr 16S (PCR)",
     "ub": 80.0
@@ -3893,6 +4008,11 @@
     "code": "664391",
     "name": "DIAMINO OXIDASA (DAO)",
     "ub": 330.0
+  },
+  {
+    "code": "664392",
+    "name": "DIELDRIN",
+    "ub": 60.0
   },
   {
     "code": "664399",
@@ -3911,12 +4031,12 @@
   },
   {
     "code": "664418",
-    "name": "DIMERO D (cuantitativo)",
+    "name": "DIMERO-D",
     "ub": 50.0
   },
   {
     "code": "664435",
-    "name": "DIMETOATO 8337",
+    "name": "DIMETOATO",
     "ub": 60.0
   },
   {
@@ -3941,7 +4061,7 @@
   },
   {
     "code": "664452",
-    "name": "DISULFOTÓN 8337",
+    "name": "DISULFOTÓN",
     "ub": 60.0
   },
   {
@@ -3956,7 +4076,7 @@
   },
   {
     "code": "664478",
-    "name": "DNA, Muestra Forense DOAC, ACTIVIDAD ANTI-XA - (Rivaroxaban, Apixaban)",
+    "name": "DNA, Muestra Forense",
     "ub": 1400.0
   },
   {
@@ -3986,12 +4106,12 @@
   },
   {
     "code": "664546",
-    "name": "ECHINOCOCCUS GRANULOSUS, Ac. IgG Anti-",
+    "name": "ECHINOCOCCUS GRANULOSOS, Ac. IgG Anti-",
     "ub": 45.0
   },
   {
     "code": "664549",
-    "name": "ECHINOCOCCUS GRANULOSUS, Ac. IgM Anti-",
+    "name": "ECHINOCOCCUS GRANULOSOS, Ac. IgM Anti-",
     "ub": 50.0
   },
   {
@@ -4026,12 +4146,12 @@
   },
   {
     "code": "664615",
-    "name": "EMBRIOTOXICIDAD, BIOENSAYO. (#) PP PE ENA, Ac. Anti- (ANTÍGENOS UCLEARES EXTRAÍDOS)",
+    "name": "EMBRIOTOXICIDAD, BIOENSAYO.",
     "ub": 0.0
   },
   {
     "code": "664623",
-    "name": "N Ac. Anti- ) - (SSA, SSB, Sm, RNP o 1RNP)",
+    "name": "ENA, Ac. Anti- (ANTÍGENOS NUCLEARES EXTRAÍDOS, Ac. Anti- ) - (SSA, SSB, Sm, RNP o U1RNP)",
     "ub": 60.0
   },
   {
@@ -4056,17 +4176,17 @@
   },
   {
     "code": "664648",
-    "name": "ENDOSULFAN I 8332",
+    "name": "ENDOSULFAN I",
     "ub": 60.0
   },
   {
     "code": "664649",
-    "name": "ENDOSULFAN II 8332",
+    "name": "ENDOSULFAN II",
     "ub": 60.0
   },
   {
     "code": "664652",
-    "name": "ENDOSULFAN SULFATO 8332",
+    "name": "ENDOSULFAN SULFATO",
     "ub": 60.0
   },
   {
@@ -4088,6 +4208,16 @@
     "code": "664664",
     "name": "ENFERMEDAD ONCOHEMATOLÓGICA - sensibilidad mínima requerida 10-4, 10-5- Citometría de Flujo",
     "ub": 650.0
+  },
+  {
+    "code": "664666",
+    "name": "ENDRIN",
+    "ub": 60.0
+  },
+  {
+    "code": "664668",
+    "name": "ENDRIN ALDEHIDO",
+    "ub": 0.0
   },
   {
     "code": "664671",
@@ -4121,12 +4251,12 @@
   },
   {
     "code": "664700",
-    "name": "ENZIMA CONVERTIDORA de ANGIOTENSINA - ECA (suero) EPSTEIN BARR, Anti- EBNA (Epstein Barr uclear)",
+    "name": "ENZIMA CONVERTIDORA de ANGIOTENSINA (ECA)",
     "ub": 60.0
   },
   {
     "code": "664709",
-    "name": "Associated Antigen) IgG",
+    "name": "EPSTEIN BARR, Anti- EBNA (Epstein Barr Nuclear Associated Antigen)",
     "ub": 40.0
   },
   {
@@ -4146,7 +4276,7 @@
   },
   {
     "code": "664728",
-    "name": "EPSTEIN BARR, detección cualitativa - PCR ERITROCITOS, ESFEROSITOSIS HEREDITARIA EMA",
+    "name": "EPSTEIN BARR, detección cualitativa - PCR",
     "ub": 90.0
   },
   {
@@ -4176,27 +4306,27 @@
   },
   {
     "code": "664749",
-    "name": "ESPERMA, Ac. Anti- ESPERMATOZOIDES (DIRECTO) - semen",
+    "name": "ESPERMA, Ac. Anti- ESPERMATOZOIDES (DIRECTO)",
     "ub": 150.0
   },
   {
     "code": "664755",
-    "name": "- plasma seminal",
+    "name": "ESPERMA, Ac. Anti- ESPERMATOZOIDES (INDIRECTO)",
     "ub": 150.0
   },
   {
     "code": "664775",
-    "name": "ESPERMA, CÉLULAS Incluye el código: 664778. REDONDAS CON DIFERENCIACIÓN DE PEROXIDASAS",
+    "name": "ESPERMA, CÉLULAS REDONDAS CON DIFERENCIACIÓN DE PEROXIDASAS",
     "ub": 0.0
   },
   {
     "code": "664778",
-    "name": "ESPERMA, CÉLULAS REDONDAS TOTALES EN SEMEN ESPERMA, CONDENSACIÓN UCLEAR DE",
+    "name": "ESPERMA, CÉLULAS REDONDAS TOTALES EN SEMEN",
     "ub": 5.0
   },
   {
     "code": "664793",
-    "name": "LA CROMATINA (Azul Anilina, Tinción)",
+    "name": "ESPERMA, CONDENSACIÓN NUCLEAR DE LA CROMATINA (Azul Anilina, Tinción)",
     "ub": 25.0
   },
   {
@@ -4206,27 +4336,27 @@
   },
   {
     "code": "664811",
-    "name": "ESPERMA, DIGESTIÓN EN GELATINA ACROSÓMICA ESPERMA, ESPERMATOZOIDES EN ORINA, ESTUDIO",
+    "name": "ESPERMA, DIGESTIÓN EN GELATINA ACROSÓMICA",
     "ub": 20.0
   },
   {
     "code": "664823",
-    "name": "DE RETROEYACULACIÓN",
+    "name": "ESPERMA, ESPERMATOZOIDES EN ORINA, ESTUDIO DE  RETROEYACULACIÓN",
     "ub": 10.0
   },
   {
     "code": "664825",
-    "name": "N RECUPERACIÓN PARA SELECCIÓN DIAGNÓSTICA",
+    "name": "ESPERMA, ESPERMATOZOIDES DE ORINA, RECUPERACIÓN PARA SELECCIÓN  DIAGNÓSTICA",
     "ub": 60.0
   },
   {
     "code": "664827",
-    "name": "N RECUPERACIÓN PARA SELECCIÓN EN INSEMINACIÓN",
+    "name": "ESPERMA, ESPERMATOZOIDES DE ORINA, RECUPERACIÓN PARA SELECCIÓN  EN INSEMINACIÓN",
     "ub": 120.0
   },
   {
     "code": "664838",
-    "name": "(NARANJA DE ACRIDINA)",
+    "name": "ESPERMA, HETEROGENEIDAD CROMATÍNICA (NARANJA DE ACRIDINA)",
     "ub": 20.0
   },
   {
@@ -4246,7 +4376,7 @@
   },
   {
     "code": "664868",
-    "name": "(OMS 2010 - MORFOLOGÍA KRUGER)",
+    "name": "ESPERMA, MORFOLOGÍA CRITERIO ESTRICTO (OMS 2010 - MORFOLOGÍA KRUGER)",
     "ub": 10.0
   },
   {
@@ -4256,7 +4386,7 @@
   },
   {
     "code": "664878",
-    "name": "ESPERMA, PRUEBA o incluye el código: 664941. DE SOBREVIDA ESPERMÁTICA",
+    "name": "ESPERMA, PRUEBA DE SOBREVIDA ESPERMÁTICA",
     "ub": 0.0
   },
   {
@@ -4266,27 +4396,27 @@
   },
   {
     "code": "664923",
-    "name": "ESPERMA, SELECCIÓN DE GRADIENTES (DIAGNÓSTICO) ESPERMA, SELECCIÓN DE GRADIENTES",
+    "name": "ESPERMA, SELECCIÓN DE GRADIENTES (DIAGNÓSTICO)",
     "ub": 60.0
   },
   {
     "code": "664930",
-    "name": "(INSEMINACIÓN)",
+    "name": "ESPERMA, SELECCIÓN DE GRADIENTES (INSEMINACIÓN)",
     "ub": 100.0
   },
   {
     "code": "664941",
-    "name": "ESPERMA, SWIM P (DIAGNÓSTICO)",
+    "name": "ESPERMA, SWIM UP (DIAGNÓSTICO)",
     "ub": 60.0
   },
   {
     "code": "664949",
-    "name": "ESPERMA, SWIM P - Incluye la preparación de la (INSEMINACIÓN) muestra para ser Inseminada",
+    "name": "ESPERMA, SWIM UP (INSEMINACIÓN)",
     "ub": 0.0
   },
   {
     "code": "664964",
-    "name": "- Citometría de Flujo",
+    "name": "ESPERMA, TEST DE FRAGMENTACIÓN DE ADN ESPERMÁTICO",
     "ub": 200.0
   },
   {
@@ -4296,7 +4426,7 @@
   },
   {
     "code": "664978",
-    "name": "ESPERMA, TEST DE MOST - Incluye Espermograma, Swim-up - Incluye el código: 664941. Test diagnóstico",
+    "name": "ESPERMA, TEST DE MOST",
     "ub": 0.0
   },
   {
@@ -4331,7 +4461,7 @@
   },
   {
     "code": "665043",
-    "name": "ETIÓN 8337",
+    "name": "ETIÓN",
     "ub": 60.0
   },
   {
@@ -4351,7 +4481,7 @@
   },
   {
     "code": "665059",
-    "name": "FACTOR de COAGULACIÓN II FACTOR DE COAGULACIÓN (NO VIII / O IX)",
+    "name": "FACTOR de COAGULACIÓN II",
     "ub": 35.0
   },
   {
@@ -4386,7 +4516,7 @@
   },
   {
     "code": "665067",
-    "name": "FACTOR de COAGULACIÓN XI FACTOR DE COAGULACIÓN IX, TITULACIÓN DE",
+    "name": "FACTOR de COAGULACIÓN XI",
     "ub": 35.0
   },
   {
@@ -4441,12 +4571,12 @@
   },
   {
     "code": "665127",
-    "name": "FAMPHUR (FAMFUR) 8337",
+    "name": "FAMPHUR (FAMFUR)",
     "ub": 60.0
   },
   {
     "code": "665132",
-    "name": "FELBAMATO (#) PP PE",
+    "name": "FELBAMATO",
     "ub": 0.0
   },
   {
@@ -4461,7 +4591,7 @@
   },
   {
     "code": "665204",
-    "name": "FENITOTRIÓN 8337",
+    "name": "FENITOTRIÓN",
     "ub": 60.0
   },
   {
@@ -4475,13 +4605,18 @@
     "ub": 50.0
   },
   {
+    "code": "665230",
+    "name": "FERRITINA",
+    "ub": 15.0
+  },
+  {
     "code": "665235",
     "name": "FIBRILACIÓN AURICULAR - Canalopatía (#) PP PE FIBRINÓGENO, PRODUCTOS DE DEGRADACIÓN (P.D.F.)",
     "ub": 0.0
   },
   {
     "code": "665238",
-    "name": "U - urinario",
+    "name": "FIBRINÓGENO, PRODUCTOS DE DEGRADACIÓN (P.D.F.) - urinario",
     "ub": 35.0
   },
   {
@@ -4501,12 +4636,12 @@
   },
   {
     "code": "665265",
-    "name": "FIBROSIS QUISTICA, DF508 FILIACIÓN ESTUDIO DNA EXTRA",
+    "name": "FIBROSIS QUISTICA, DF508",
     "ub": 100.0
   },
   {
     "code": "665273",
-    "name": "(por cada uno agregado)",
+    "name": "FILIACIÓN ESTUDIO DNA EXTRA (por cada uno agregado)",
     "ub": 150.0
   },
   {
@@ -4541,7 +4676,7 @@
   },
   {
     "code": "665307",
-    "name": "FORATO 8337",
+    "name": "FORATO",
     "ub": 60.0
   },
   {
@@ -4610,6 +4745,11 @@
     "ub": 25.0
   },
   {
+    "code": "665443",
+    "name": "FOSFOHEXOSA ISOMERASA, Sérica - PHI",
+    "ub": 6.0
+  },
+  {
     "code": "665447",
     "name": "FOSFOLIPASA A2, Ac. IgG RECEPTOR (RFLA2G o PLA2R)",
     "ub": 300.0
@@ -4646,17 +4786,17 @@
   },
   {
     "code": "665486",
-    "name": "(#) PP PE - rinaria)",
+    "name": "FSH, Urinaria (HORMONA FOLÍCULO ESTIMULANTE - Urinaria)",
     "ub": 0.0
   },
   {
     "code": "665494",
-    "name": "GABAPENTINA (#) PP PE GAD, Ac. Anti- Glutamico Acid Decarboxilase",
+    "name": "GABAPENTINA",
     "ub": 0.0
   },
   {
     "code": "665503",
-    "name": "(ÁCIDO GLUTÁMICO DESCARBOXILASA, Ac. Anti-)",
+    "name": "GAD, Ac. Anti- Glutamico Acid Decarboxilase (ÁCIDO GLUTÁMICO DESCARBOXILASA, Ac. Anti-)",
     "ub": 60.0
   },
   {
@@ -4666,17 +4806,37 @@
   },
   {
     "code": "665512",
-    "name": "GALACTOSA 1-URIDIL FOSFOTRANSFERASA Gamma-BHC (γ-HCH) - gamma-HEXACLORURO de",
+    "name": "GALACTOSA 1-URIDIL FOSFOTRANSFERASA",
     "ub": 75.0
   },
   {
     "code": "665520",
-    "name": "BENCENO - gamma-HEXACLORAN - gamma-LINDANO - 8332 gamma-1, 2, 3, 4, 5, 6-HEXACLOROCICLOHEXANO GANGLIOSIDOS PANEL, Ac. (IgG + IgM) GM1 Asialo",
+    "name": "Gamma-BHC (γ-HCH) - gamma-HEXACLORURO de BENCENO - gamma-HEXACLORAN - gamma-LINDANO - gamma-1,2,3,4,5,6-HEXACLOROCICLOHEXANO",
     "ub": 60.0
   },
   {
+    "code": "665529",
+    "name": "GANGLIOSIDO ASIALO GM1, Ac. Anti-",
+    "ub": 200.0
+  },
+  {
+    "code": "665533",
+    "name": "GANGLIOSIDO GD 1B, Ac. Anti-",
+    "ub": 150.0
+  },
+  {
+    "code": "665537",
+    "name": "GANGLIOSIDO GM1, Ac. (IgG + IgM) Anti-",
+    "ub": 150.0
+  },
+  {
+    "code": "665541",
+    "name": "GANGLIOSIDO QUADROSIALO, GQ1b Ac. IgG",
+    "ub": 200.0
+  },
+  {
     "code": "665546",
-    "name": "(#) PP PE GM2, GD1A, GD1b, GQ1b",
+    "name": "GANGLIOSIDOS PANEL, Ac. (IgG + IgM) GM1 Asialo, GM2, GD1A, GD1b, GQ1b",
     "ub": 0.0
   },
   {
@@ -4695,33 +4855,48 @@
     "ub": 24.0
   },
   {
+    "code": "665576",
+    "name": "GLIADINA, Ac. IgA Anti- PÉPTIDO DEAMIDADO de (DGP-IgA Anti-)",
+    "ub": 24.0
+  },
+  {
     "code": "665580",
     "name": "GLIADINA, Ac. IgG Anti- (AGG-IgG )",
     "ub": 24.0
   },
   {
+    "code": "665583",
+    "name": "GLIADINA, Ac. IgG Anti- PÉPTIDO DEAMIDADO de (DGP-IgG Anti-)",
+    "ub": 24.0
+  },
+  {
     "code": "665589",
-    "name": "GLICEROL, sérico. (#) PP PE",
+    "name": "GLICEROL, sérico.",
     "ub": 0.0
   },
   {
     "code": "665597",
-    "name": "GLICINA (HPLC) (#) PP PE",
+    "name": "GLICINA (HPLC)",
     "ub": 0.0
   },
   {
+    "code": "665606",
+    "name": "GLICOFORINA, Citometría de Flujo",
+    "ub": 30.0
+  },
+  {
     "code": "665621",
-    "name": "GLICOSAMINOGLICANOS, cuantitativo GLOBULINA LIGADORA DE ANDROGENOS",
+    "name": "GLICOSAMINOGLICANOS, cuantitativo",
     "ub": 70.0
   },
   {
     "code": "665632",
-    "name": "Y ESTROGENOS (GLAE / SHBG)",
+    "name": "GLOBULINA LIGADORA DE ANDROGENOS Y ESTROGENOS (GLAE / SHBG)",
     "ub": 22.0
   },
   {
     "code": "665640",
-    "name": "GLOBULINA LIGADORA DE CORTICOIDES (CBG) (#) PP PE",
+    "name": "GLOBULINA LIGADORA DE CORTICOIDES (CBG)",
     "ub": 0.0
   },
   {
@@ -4801,7 +4976,7 @@
   },
   {
     "code": "665768",
-    "name": "HELICOBACTER PYLORI, Aire expirado (#) PP PE",
+    "name": "HELICOBACTER PYLORI, Aire espirado",
     "ub": 0.0
   },
   {
@@ -4821,12 +4996,12 @@
   },
   {
     "code": "665780",
-    "name": "HEMATÍES, PRUEBA ELUSIÓN ÁCIDA DE HEMOCROMATOSIS, Gen HFE - PCR (HEMOCROMATOSIS)",
+    "name": "HEMATÍES, PRUEBA ELUSIÓN ÁCIDA DE",
     "ub": 8.0
   },
   {
     "code": "665785",
-    "name": "(#) PP PE HEREDITARIA Gen HFE-CROMOSOMA 6)",
+    "name": "HEMOCROMATOSIS, Gen HH - PCR (HEMOCROMATOSIS HEREDITARIA HH - Gen HFE-CROMOSOMA 6)",
     "ub": 0.0
   },
   {
@@ -4851,8 +5026,13 @@
   },
   {
     "code": "665802",
-    "name": "HEMOGLOBINA A1 (Hb-A1) Electroforesis HEMOGLOBINA A2 (HbA2)",
+    "name": "HEMOGLOBINA A1 (Hb-A1) Electroforesis",
     "ub": 12.0
+  },
+  {
+    "code": "665811",
+    "name": "HEMOGLOBINA A2 (HbA2) (Cromatografía/Intercambio Iónico)",
+    "ub": 20.0
   },
   {
     "code": "665820",
@@ -4861,12 +5041,12 @@
   },
   {
     "code": "665828",
-    "name": "HEMOGLOBINA S Hemoglobinuria paroxística nocturna - Citometría",
+    "name": "HEMOGLOBINA S",
     "ub": 12.0
   },
   {
     "code": "665837",
-    "name": "de Flujo. Panel sugerido incluye FLAER",
+    "name": "HEMOGLOBINURIA PAROXÍSTICA NOCTURNA, DETECCIÓN de -  por Citometría de Flujo",
     "ub": 300.0
   },
   {
@@ -4881,17 +5061,22 @@
   },
   {
     "code": "665868",
-    "name": "HEPARINA, Ac. Anti- (PFA4) HEPARINA, ACTIVIDAD ANTI XA de la (LMWH) -",
+    "name": "HEPARINA, Ac. Anti- (PFA4)",
     "ub": 100.0
   },
   {
     "code": "665871",
-    "name": "U HEPARINA de BAJO PESO MOLECULAR (HBPM)",
+    "name": "HEPARINA, ACTIVIDAD ANTI XA de la (LMWH) - HEPARINA de BAJO PESO MOLECULAR (HBPM).",
     "ub": 50.0
   },
   {
+    "code": "665879",
+    "name": "HEPÁTICOS, AUTOANTICUERPOS (panel)",
+    "ub": 0.0
+  },
+  {
     "code": "665888",
-    "name": "(RIA o ELISA)",
+    "name": "HEPATITIS A, Ac. Anti- IgG (HVA IgG) o Ac. Totales (RIA o ELISA)",
     "ub": 15.0
   },
   {
@@ -4921,7 +5106,7 @@
   },
   {
     "code": "665945",
-    "name": "HEPATITIS C, Antígeno - PCR",
+    "name": "HEPATITIS C, Antígeno",
     "ub": 60.0
   },
   {
@@ -4971,12 +5156,12 @@
   },
   {
     "code": "666016",
-    "name": "HEPTACLORO 8332",
+    "name": "HEPTACLORO",
     "ub": 60.0
   },
   {
     "code": "666019",
-    "name": "HEPTACLORO HEPOXIDE 8332",
+    "name": "HEPTACLORO HEPOXIDE",
     "ub": 60.0
   },
   {
@@ -4986,7 +5171,7 @@
   },
   {
     "code": "666034",
-    "name": "HERPES SIMPLEX, 1 / 2 - Antic. Totales",
+    "name": "HERPES SIMPLEX, 1 / 2 - Antic. Totales (IFI)",
     "ub": 30.0
   },
   {
@@ -5116,7 +5301,7 @@
   },
   {
     "code": "666196",
-    "name": "HIDROLASAS ÁCIDAS EN LEUCOCITOS (#) PP PE",
+    "name": "HIDROLASAS ÁCIDAS EN LEUCOCITOS",
     "ub": 0.0
   },
   {
@@ -5146,7 +5331,7 @@
   },
   {
     "code": "666213",
-    "name": "HIERRO - rinario",
+    "name": "HIERRO - Urinario",
     "ub": 4.0
   },
   {
@@ -5166,12 +5351,12 @@
   },
   {
     "code": "666222",
-    "name": "HISTAMINA - Plasmática (#) PP PE",
+    "name": "HISTAMINA - Plasmática",
     "ub": 0.0
   },
   {
     "code": "666225",
-    "name": "HISTAMINA - rinaria (#) PP PE",
+    "name": "HISTAMINA - Urinaria",
     "ub": 0.0
   },
   {
@@ -5201,7 +5386,7 @@
   },
   {
     "code": "666272",
-    "name": "HIV 1 y 2 Antic. - P-24 (core)",
+    "name": "HIV 1 ANTI-P-24 (core)",
     "ub": 34.0
   },
   {
@@ -5256,7 +5441,7 @@
   },
   {
     "code": "666332",
-    "name": "HLA B 27 - Citometría de Flujo-Molecular HLA-B 5701 GENOTIPO, ABACAVIR HIPERSENSIBILIDAD",
+    "name": "HLA B 27 Molecular",
     "ub": 88.0
   },
   {
@@ -5278,6 +5463,11 @@
     "code": "666401",
     "name": "HLA DQ Molecular",
     "ub": 160.0
+  },
+  {
+    "code": "666409",
+    "name": "HLA DR Citometría Flujo",
+    "ub": 100.0
   },
   {
     "code": "666426",
@@ -5356,67 +5546,67 @@
   },
   {
     "code": "666585",
-    "name": "Concentración en lágrima",
+    "name": "IgA BC - lágrima - INMUNOGLOBULINA A Baja Concentración en lágrima.",
     "ub": 20.0
   },
   {
     "code": "666587",
-    "name": "Concentración en Líquido Céfalo Raquídeo",
+    "name": "IgA BC - LCR - INMUNOGLOBULINA A Baja Concentración en Líquido Céfalo Raquídeo.",
     "ub": 10.0
   },
   {
     "code": "666589",
-    "name": "Concentración en saliva",
+    "name": "IgA BC - saliva - INMUNOGLOBULINA A Baja Concentración en saliva.",
     "ub": 10.0
   },
   {
     "code": "666597",
-    "name": "IgE BC - INMUNOGLOBULINA E Baja Concentración. IgE BC - lágrimas - INMUNOGLOBULINA E Baja",
+    "name": "IgE BC - INMUNOGLOBULINA E Baja Concentración.",
     "ub": 12.0
   },
   {
     "code": "666600",
-    "name": "Concentración en lágrima",
+    "name": "IgE BC - lágrimas - INMUNOGLOBULINA E Baja Concentración en lágrima.",
     "ub": 20.0
   },
   {
     "code": "666602",
-    "name": "Concentración en Líquido Céfalo Raquídeo",
+    "name": "IgE BC - LCR - INMUNOGLOBULINA E Baja Concentración en Líquido Céfalo Raquídeo.",
     "ub": 12.0
   },
   {
     "code": "666606",
-    "name": "IgE ESPECÍFICA - INMUNOGLOBULINA E ESPECÍFICA. IgE RAST - INMUNOGLOBULINA E - para antibióticos",
+    "name": "IgE ESPECÍFICA - INMUNOGLOBULINA E ESPECÍFICA.",
     "ub": 13.0
   },
   {
     "code": "666614",
-    "name": "(incluye Penicilinas)",
+    "name": "IgE RAST - INMUNOGLOBULINA E - para antibióticos (incluye Penicilinas)",
     "ub": 20.0
   },
   {
     "code": "666634",
-    "name": "- Citometría de Flujo",
+    "name": "IgG - INMUNOGLOBULINA G, ASOCIADA A PLAQUETAS.",
     "ub": 135.0
   },
   {
     "code": "666640",
-    "name": "IgG - INMUNOGLOBULINA G, Índice de (LCR/Sérica) IgG - LCR - INMUNOGLOBULINA G en Líquido",
+    "name": "IgG - INMUNOGLOBULINA G, Índice de (LCR/Sérica)",
     "ub": 28.0
   },
   {
     "code": "666648",
-    "name": "Céfalo Raquídeo",
+    "name": "IgG - LCR - INMUNOGLOBULINA G en Líquido Céfalo Raquídeo.",
     "ub": 20.0
   },
   {
     "code": "666652",
-    "name": "ALIMENTICIA (c/u)",
+    "name": "IgG - INMUNOGLUBULINA G, INTOLERANCIA ALIMENTICIA (c/u)",
     "ub": 10.0
   },
   {
     "code": "666657",
-    "name": "(#) PP PE (Modulo 4 Subclases)",
+    "name": "IgG - INMUNOGLOBULINA G, Subclases (Modulo 4 Subclases)",
     "ub": 0.0
   },
   {
@@ -5426,27 +5616,27 @@
   },
   {
     "code": "666666",
-    "name": "A PLAQUETAS - Citometría de Flujo. IgM, LCR - INMUNOGLOBULINA M, en Líquido",
+    "name": "IgM - INMUNOGLOBULINA M, ASOCIADA A PLAQUETAS.",
     "ub": 135.0
   },
   {
     "code": "666674",
-    "name": "Céfalo Raquídeo",
+    "name": "IgM, LCR - INMUNOGLOBULINA M, en Líquido Céfalo Raquídeo.",
     "ub": 12.0
   },
   {
     "code": "666676",
-    "name": "en saliva",
+    "name": "IgM - INMUNOGLOBULINA M Baja Concentración, en saliva",
     "ub": 12.0
   },
   {
     "code": "666691",
-    "name": "RECEPTOR",
+    "name": "IL2-R - CD25 receptor soluble",
     "ub": 75.0
   },
   {
     "code": "666700",
-    "name": "RECEPTOR INDICAN",
+    "name": "INDICAN",
     "ub": 5.0
   },
   {
@@ -5456,17 +5646,17 @@
   },
   {
     "code": "666711",
-    "name": "INDICE de FUNCIÓN RENAL INDICE de LESIÓN RENAL (ALBUMINA / CREATININA)",
+    "name": "INDICE de FUNCIÓN RENAL",
     "ub": 3.0
   },
   {
     "code": "666713",
-    "name": "N - urinario",
+    "name": "INDICE de LESIÓN RENAL (ABUMINA / CREATININA) - urinario",
     "ub": 15.5
   },
   {
     "code": "666714",
-    "name": "N - urinario",
+    "name": "INDICE de LESIÓN RENAL (PROTEINAS / CREATININA) - urinario",
     "ub": 4.5
   },
   {
@@ -5481,27 +5671,52 @@
   },
   {
     "code": "666722",
-    "name": "INDICE de RIESGO CARDIOVASCULAR",
+    "name": "INDICE de RIESGO CARDIOVACULAR",
     "ub": 2.0
   },
   {
     "code": "666725",
-    "name": "INFLUENZA A, ANTÍGENO (Ag.) INFLUENZA A - PCR",
+    "name": "INFLUENZA A, ANTÍGENO (Ag.)",
     "ub": 20.0
   },
   {
     "code": "666728",
-    "name": "(hisopado nasal / faríngeo / aspirados)",
+    "name": "INFLUENZA A, ANTIGENOS (Ags.) - Material: hisopado nasal / faríngeo / aspirados - PCR",
     "ub": 90.0
   },
   {
+    "code": "666730",
+    "name": "INFLUENZA A, ANTIGENOS (Ags.) Suptipo H1N1 - Material: hisopado nasal / faríngeo / aspirados",
+    "ub": 20.0
+  },
+  {
     "code": "666732",
-    "name": "Material: hisopado nasal / faríngeo / aspirados - PCR",
+    "name": "INFLUENZA A, ANTIGENOS (Ags.) Suptipo H1N1 - Material: hisopado nasal / faríngeo / aspirados - PCR",
     "ub": 95.0
   },
   {
+    "code": "666734",
+    "name": "INFLUENZA A, Ac. IgG Anti-",
+    "ub": 16.0
+  },
+  {
+    "code": "666742",
+    "name": "INFLUENZA A, Ac. IgM Anti-",
+    "ub": 18.0
+  },
+  {
+    "code": "666751",
+    "name": "INFLUENZA B, Ac. IgG Anti-",
+    "ub": 16.0
+  },
+  {
+    "code": "666760",
+    "name": "INFLUENZA B, Ac. IgM Anti-",
+    "ub": 18.0
+  },
+  {
     "code": "666768",
-    "name": "INFLUENZA B, ANTÍGENO (Ag.) INFLUENZA B - PCR",
+    "name": "INFLUENZA B, ANTÍGENO (Ag.)",
     "ub": 20.0
   },
   {
@@ -5550,13 +5765,18 @@
     "ub": 162.0
   },
   {
+    "code": "666856",
+    "name": "INMUNOMARCACIÓN EN SANGRE PERIFÉRICA.",
+    "ub": 0.0
+  },
+  {
     "code": "666862",
     "name": "INSULINA, Ac. Anti- (Ac. Anti- IAA)",
     "ub": 60.0
   },
   {
     "code": "666871",
-    "name": "INTERFERON GAMMA (IFN-G)",
+    "name": "INTERFERON GAMMA",
     "ub": 130.0
   },
   {
@@ -5641,7 +5861,7 @@
   },
   {
     "code": "666970",
-    "name": "LEGIONELLA PNEUMOPHILA, Ag. (#) PP PE",
+    "name": "LEGIONELLA PNEUMOPHILA, Ag.",
     "ub": 0.0
   },
   {
@@ -5686,7 +5906,7 @@
   },
   {
     "code": "667013",
-    "name": "LEPTOSPIRA (cultivo) LEUCEMIA LINFOBLÁSTICA AGUDA, detección de",
+    "name": "LEPTOSPIRA (cultivo)",
     "ub": 20.0
   },
   {
@@ -5720,8 +5940,13 @@
     "ub": 0.0
   },
   {
+    "code": "667027",
+    "name": "LEUCINA - sérica (AA) (incluida en el perfil de AA en diferentes matrices - Cromatografía de AA)",
+    "ub": 0.0
+  },
+  {
     "code": "667059",
-    "name": "LEVADURAS SENSIBILIDAD - screening (#) PP PE",
+    "name": "LEVADURAS SENSIBILIDAD - SCREENING",
     "ub": 0.0
   },
   {
@@ -5741,27 +5966,27 @@
   },
   {
     "code": "667093",
-    "name": "LEVULOSA - semen (#) PP PE",
+    "name": "LEVULOSA - semen",
     "ub": 0.0
   },
   {
     "code": "667096",
-    "name": "LEVULOSA - sérica (#) PP PE",
+    "name": "LEVULOSA - sérica",
     "ub": 0.0
   },
   {
     "code": "667099",
-    "name": "LEVULOSA - urinaria (#) PP PE",
+    "name": "LEVULOSA - urinaria",
     "ub": 0.0
   },
   {
     "code": "667119",
-    "name": "LINDANE 8332",
+    "name": "LINDANE",
     "ub": 60.0
   },
   {
     "code": "667127",
-    "name": "LINFOCITARIO, CULTIVO MIXTO (#) PP PE LINFOCITOS T, B y K, RECUENTO ABSOLUTO y/o",
+    "name": "LINFOCITARIO, CULTIVO MIXTO",
     "ub": 0.0
   },
   {
@@ -5791,7 +6016,7 @@
   },
   {
     "code": "667153",
-    "name": "LINFOCITOS PERIFÉRICOS \"SRY\" (#) PP PE",
+    "name": "LINFOCITOS PERIFÉRICOS \"SRY\"",
     "ub": 0.0
   },
   {
@@ -5846,27 +6071,27 @@
   },
   {
     "code": "667270",
-    "name": "LYNCH, SINDROME DE - GEN MLH1 (MYH) (#) PP PE LYNCH, SINDROME DE - GEN MSH2 SECUENCIACIÓN",
+    "name": "LYNCH, SINDROME DE - GEN MLH1 (MYH)",
     "ub": 0.0
   },
   {
     "code": "667271",
-    "name": "(#) PP PE COMPLETA (M2Y)",
+    "name": "LYNCH, SINDROME DE - GEN MSH2 SECUENCIACIÓN COMPLETA (M2Y)",
     "ub": 0.0
   },
   {
     "code": "667273",
-    "name": "LYNCH, SINDROME DE - GEN MSH6 (M6Y) (#) PP PE",
+    "name": "LYNCH, SINDROME DE - GEN MSH6 (M6Y)",
     "ub": 0.0
   },
   {
     "code": "667274",
-    "name": "LYNCH, SINDROME DE - GEN PMS2 (M3Y) (#) PP PE",
+    "name": "LYNCH, SINDROME DE - GEN PMS2 (M3Y)",
     "ub": 0.0
   },
   {
     "code": "667275",
-    "name": "LYNCH, SINDROME DE - GEN (MLH1, MSH2, MSH6, PMS2) (#) PP PE",
+    "name": "LYNCH, SINDROME DE - GEN (MLH1, MSH2, MSH6, PMS2)",
     "ub": 0.0
   },
   {
@@ -5901,7 +6126,7 @@
   },
   {
     "code": "667319",
-    "name": "MALATION 8337",
+    "name": "MALATION",
     "ub": 60.0
   },
   {
@@ -5926,8 +6151,13 @@
   },
   {
     "code": "667349",
-    "name": "MAO plaquetario (#) PP PE",
+    "name": "MAO plaquetario",
     "ub": 0.0
+  },
+  {
+    "code": "667353",
+    "name": "MARCADORES PRONOSTICOS de LLC (Citometría de flujo)",
+    "ub": 154.0
   },
   {
     "code": "667366",
@@ -5951,12 +6181,12 @@
   },
   {
     "code": "667401",
-    "name": "METADONA, screening",
+    "name": "METADONA (FPIA)",
     "ub": 22.0
   },
   {
     "code": "667409",
-    "name": "METAHEMOGLOBINA METANEFRINAS FRACCIONADAS - plasmáticas",
+    "name": "METAHEMOGLOBINA",
     "ub": 10.0
   },
   {
@@ -5966,7 +6196,7 @@
   },
   {
     "code": "667426",
-    "name": "METANEFRINAS LIBRES - plasmáticas (c/u)",
+    "name": "METANEFRINAS LIBRES - plasmáticas",
     "ub": 25.0
   },
   {
@@ -5991,12 +6221,12 @@
   },
   {
     "code": "667449",
-    "name": "METIL PARATHION 8337",
+    "name": "METIL PARATHION",
     "ub": 60.0
   },
   {
     "code": "667454",
-    "name": "METIL-TRITIÓN 8337 METILENTETRAHIDROFOLATO REDUCTASA (MTHRT)",
+    "name": "METIL-TRITIÓN",
     "ub": 60.0
   },
   {
@@ -6006,12 +6236,12 @@
   },
   {
     "code": "667469",
-    "name": "METILNICOTINAMIDA (#) PP PE METIONINA - PRUEBA DE SOBRECARGA",
+    "name": "METILNICOTINAMIDA",
     "ub": 0.0
   },
   {
     "code": "667477",
-    "name": "(dos determinaciones)",
+    "name": "METIONINA - PRUEBA DE SOBRECARGA (dos determinaciones)",
     "ub": 40.0
   },
   {
@@ -6026,37 +6256,37 @@
   },
   {
     "code": "667486",
-    "name": "METOTREXATO MICOLOGÍA, CULTIVO DE HONGOS PRODUCTORES",
+    "name": "METOTREXATO",
     "ub": 40.0
   },
   {
     "code": "667489",
-    "name": "N DE MICOSIS PROFUNDAS O SISTÉMICAS",
+    "name": "MICOLOGÍA, CULTIVO DE HONGOS PRODUCTORES DE MICOSIS PROFUNDAS O SISTÉMICAS.",
     "ub": 15.0
   },
   {
     "code": "667490",
-    "name": "N PRODUCTORES DE MICOSIS PROFUNDAS O SISTÉMICAS",
+    "name": "MICOLOGÍA, IDENTIFICACIÓN DE HONGOS PRODUCTORES DE MICOSIS PROFUNDAS O SISTÉMICAS.",
     "ub": 15.0
   },
   {
     "code": "667491",
-    "name": "N ANTIFÚNGICOS",
+    "name": "MICOLOGÍA, PRUEBA DE SENSIBILIDAD A ANTIFÚNGICOS.",
     "ub": 25.0
   },
   {
     "code": "667495",
-    "name": "MICROAGREGADO PLAQUETARIOS (#) PP PE",
+    "name": "MICROAGREGADO PLAQUETARIOS",
     "ub": 0.0
   },
   {
     "code": "667499",
-    "name": "MICROARRAYS - ESTUDIO GENETICO (#) PP PE",
+    "name": "MICROARRAYS - ESTUDIO GENETICO",
     "ub": 0.0
   },
   {
     "code": "667503",
-    "name": "MICROGLOBULINA BETA 2 - orina",
+    "name": "MICROGLOBULINA BETA 2",
     "ub": 30.0
   },
   {
@@ -6081,13 +6311,23 @@
   },
   {
     "code": "667527",
-    "name": "MIELOPEROXIDASA, Ac. Ant- IgG (MPO - Inmunológica)",
+    "name": "MIELOPEROXIDASA, Ac. Ant- (Inmunológica)",
     "ub": 35.0
+  },
+  {
+    "code": "667529",
+    "name": "MIELOPEROXIDASA, (Citoquímica)",
+    "ub": 15.0
   },
   {
     "code": "667537",
     "name": "MIOCARDIO, Ac. Anti-",
     "ub": 8.0
+  },
+  {
+    "code": "667546",
+    "name": "MIOGLOBINA - sérica",
+    "ub": 13.0
   },
   {
     "code": "667550",
@@ -6121,12 +6361,12 @@
   },
   {
     "code": "667614",
-    "name": "MUCOSA GÁSTRICA, Ac. Anti- (IFI)",
+    "name": "MUCOSA GÁSTRICA, Ac. Anti- (CELULAS PARIETALES Ac. Anti- (IFI)",
     "ub": 19.0
   },
   {
     "code": "667621",
-    "name": "MUCOSEMEN CRUZADO (método microscópico) MUSCULATURA ESPINAL, ATROFIA DE - AME",
+    "name": "MUCOSEMEN CRUZADO (método microscópico)",
     "ub": 26.0
   },
   {
@@ -6146,17 +6386,17 @@
   },
   {
     "code": "667636",
-    "name": "MuSK, Ac. Anti- MUTACIONES EN EL DOMINIO TK DEL TRANSCRIPTO",
+    "name": "MuSK, Ac. Anti-",
     "ub": 220.0
   },
   {
     "code": "667640",
-    "name": "MUTACIONES EN EL DOMINIO TK DEL TRANSCRIPTO BCR-ABL",
+    "name": "MUTACIONES EN EL DOMINIO TK DEL TRANSCRIPTO BCR-AB",
     "ub": 500.0
   },
   {
     "code": "667648",
-    "name": "MYCOAVIUM COMPLEX - PCR (#) PP PE",
+    "name": "MYCOAVIUM COMPLEX - PCR",
     "ub": 0.0
   },
   {
@@ -6176,17 +6416,17 @@
   },
   {
     "code": "667674",
-    "name": "MYCOBACTERIUM TUBERCULOSIS, en LCR (#) PP PE",
+    "name": "MYCOBACTERIUM TUBERCULOSIS, en LCR",
     "ub": 0.0
   },
   {
     "code": "667691",
-    "name": "MYCOPLASMA - REAPLASMA, Ac. Anti-",
+    "name": "MYCOPLASMA - UREAPLASMA, Ac. Anti-",
     "ub": 42.0
   },
   {
     "code": "667700",
-    "name": "MYCOPLASMA - REAPLASMA, CULTIVO",
+    "name": "MYCOPLASMA - UREAPLASMA, CULTIVO",
     "ub": 50.0
   },
   {
@@ -6221,7 +6461,7 @@
   },
   {
     "code": "667734",
-    "name": "MYCOPLASMA PNEUMONIAE, cultivo (#) PP PE",
+    "name": "MYCOPLASMA PNEUMONIAE, cultivo",
     "ub": 0.0
   },
   {
@@ -6241,12 +6481,12 @@
   },
   {
     "code": "667742",
-    "name": "N, -DIMETILTRIPTAMINA EONATAL, 17-HIDROXIPROGESTERONA",
+    "name": "N,N-DIMETILTRIPTAMINA",
     "ub": 24.0
   },
   {
     "code": "667751",
-    "name": "(17-HO-Pg-Neo)",
+    "name": "NEONATAL, 17-HIDROXIPROGESTERONA (17-HO-Pg-Neo)",
     "ub": 9.0
   },
   {
@@ -6261,17 +6501,17 @@
   },
   {
     "code": "667773",
-    "name": "NEONATAL, LEUCINA EONATAL SCREENING AMPLIADO",
+    "name": "NEONATAL, LEUCINA",
     "ub": 12.0
   },
   {
     "code": "667775",
-    "name": "N (#) PP PE POR ESPECTROMETRIA DE MASA EN TANDEM",
+    "name": "NEONATAL SCREENENG AMPLIADO POR ESPECTROMETRIA DE MASA EN TANDEM",
     "ub": 0.0
   },
   {
     "code": "667777",
-    "name": "NEONATAL, T.I.R. (TRIPSINA INMUNORREACTIVA)",
+    "name": "NEONATAL, T.I.R. (TRIPSINA INMUNOREATIVA)",
     "ub": 8.0
   },
   {
@@ -6286,27 +6526,27 @@
   },
   {
     "code": "667794",
-    "name": "NEUMOCOCO, Ac. Anti- (plasma)",
+    "name": "NEUMOCOCO, Ac. Anti-",
     "ub": 200.0
   },
   {
     "code": "667802",
-    "name": "NEURON SPECIFIC ENOLASE - SE",
+    "name": "NEURON SPECIFIC ENOLASE - NSE",
     "ub": 39.0
   },
   {
     "code": "667810",
-    "name": "NEUTRÓFILOS, ACTIVIDAD FAGOCITARIA (#) PP PE",
+    "name": "NEUTRÓFILOS, ACTIVIDAD FAGOCITARIA",
     "ub": 0.0
   },
   {
     "code": "667828",
-    "name": "NIQUEL RINARIO (Ni urinario)",
+    "name": "NIQUEL URINARIO (Ni urinario)",
     "ub": 20.0
   },
   {
     "code": "667836",
-    "name": "NITRÓGENO O PROTEICO",
+    "name": "NITRÓGENO NO PROTEICO",
     "ub": 3.0
   },
   {
@@ -6371,7 +6611,7 @@
   },
   {
     "code": "667905",
-    "name": "Orto-CRESOL (2-METILFENO) - orina",
+    "name": "ORTO CRESOL (2-metilfenol)",
     "ub": 20.0
   },
   {
@@ -6381,7 +6621,7 @@
   },
   {
     "code": "667919",
-    "name": "ORTO, O, O - TIETILFOSFOROTOATO 8337",
+    "name": "ORTO,O,O - TIETILFOSFOROTOATO",
     "ub": 60.0
   },
   {
@@ -6406,42 +6646,42 @@
   },
   {
     "code": "667964",
-    "name": "OXICODONA, screening - urinaria",
+    "name": "OXICODON A - urinaria",
     "ub": 40.0
   },
   {
     "code": "667973",
-    "name": "p53 Ac. (#) PP PE",
+    "name": "p53 Ac.",
     "ub": 0.0
   },
   {
     "code": "667982",
-    "name": "p53 mutante (#) PP PE",
+    "name": "p53 mutante",
     "ub": 0.0
   },
   {
     "code": "667999",
-    "name": "PANEL HEPÁTICO INMUNOLÓGICO (#) PP PE",
+    "name": "PANEL HEPÁTICO INMUNOLÓGICO",
     "ub": 0.0
   },
   {
     "code": "668009",
-    "name": "PAPILOMA VIRUS HUMANO - HPV (Carga viral) PAPILOMA VIRUS HUMANO - HPV (Genotipiﬁcación)",
+    "name": "PAPILOMA VIRUS HUMANO - HPV (Carga viral)",
     "ub": 160.0
   },
   {
     "code": "668011",
-    "name": "- PCR + Hibridización)",
+    "name": "PAPILOMA VIRUS HUMANO - HPV (Genotipificación - PCR + Hibridización)",
     "ub": 110.0
   },
   {
     "code": "668018",
-    "name": "N A EMBARAZO)",
+    "name": "PAPP-A (PROTEÍNA A PLASMÁTICA ASOCIADA A EMBARAZO)",
     "ub": 40.0
   },
   {
     "code": "668024",
-    "name": "PARA AMINOFENOL (#) PP PE",
+    "name": "PARA AMINOFENOL",
     "ub": 0.0
   },
   {
@@ -6471,7 +6711,7 @@
   },
   {
     "code": "668139",
-    "name": "PARAINFLUENZA I, Ag. PARAINFLUENZA I - IV, Ag. (hisopado o aspirado)",
+    "name": "PARAINFLUENZA I, Ag.",
     "ub": 20.0
   },
   {
@@ -6526,7 +6766,7 @@
   },
   {
     "code": "668170",
-    "name": "PARATIÓN 8337",
+    "name": "PARATIÓN",
     "ub": 60.0
   },
   {
@@ -6546,17 +6786,17 @@
   },
   {
     "code": "668204",
-    "name": "PAROTIDITIS, Ac. solubles (#) PP PE",
+    "name": "PAROTIDITIS, Ac. solubles",
     "ub": 0.0
   },
   {
     "code": "668212",
-    "name": "PAROTIDITIS, Ag. (#) PP PE",
+    "name": "PAROTIDITIS, Ag.",
     "ub": 0.0
   },
   {
     "code": "668221",
-    "name": "PAROTIDITIS, Ag. en LCR (#) PP PE",
+    "name": "PAROTIDITIS, Ag. en LCR",
     "ub": 0.0
   },
   {
@@ -6571,17 +6811,17 @@
   },
   {
     "code": "668241",
-    "name": "PARVOVIRUS B19 - PCR PENFIGOIDE Ac. Anti- (MEMBRANA BASAL)",
+    "name": "PARVOVIRUS B19 - PCR",
     "ub": 90.0
   },
   {
     "code": "668250",
-    "name": "EN PIEL Ac. Anti-)",
+    "name": "PENFIGOIDE Ac. Anti- (MEMBRANA BASAL EN PIEL Ac. Anti-)",
     "ub": 60.0
   },
   {
     "code": "668272",
-    "name": "PENTACLOROFENOL PÉPTIDO C - PRUEBA de ESTÍMULO con GLUCAGON",
+    "name": "PENTACLOROFENOL",
     "ub": 18.0
   },
   {
@@ -6596,7 +6836,7 @@
   },
   {
     "code": "668281",
-    "name": "PEPTIDO C - matutino",
+    "name": "PEPTIDO C",
     "ub": 18.0
   },
   {
@@ -6605,8 +6845,13 @@
     "ub": 18.0
   },
   {
+    "code": "668284",
+    "name": "PÉPTIDO CITRULINADO CICLICO - Ac. Anti- IgG (Ac. Anti- CCP / PCC)",
+    "ub": 50.0
+  },
+  {
     "code": "668286",
-    "name": "PEPTIDO INTESTINAL VASOACTIVO (VIP) (#) PP PE",
+    "name": "PEPTIDO INTESTINAL VASOACTIVO (VIP)",
     "ub": 0.0
   },
   {
@@ -6630,18 +6875,23 @@
     "ub": 200.0
   },
   {
+    "code": "668315",
+    "name": "PEROXIDASA TIROIDEO, Ac. Anti- (ATPO / TPO)",
+    "ub": 12.0
+  },
+  {
     "code": "668327",
-    "name": "PESTICIDAS ITROGENADOS - c/u 8327 PESTICIDAS ORGANOCLORADOS (plaguicidas)",
+    "name": "PESTICIDAS NITROGENADOS - c/u",
     "ub": 60.0
   },
   {
     "code": "668332",
-    "name": "N 8332 urinarios",
+    "name": "PESTICIDAS ORGANOCLORADOS (plaguicidas), urinarios",
     "ub": 60.0
   },
   {
     "code": "668337",
-    "name": "N 8337 (plaguicidas - parathion) - plasmáticos",
+    "name": "PESTICIDAS ORGANOFOSFORADOS (plaguicidas - parathion) - plasmáticos",
     "ub": 60.0
   },
   {
@@ -6650,8 +6900,13 @@
     "ub": 28.0
   },
   {
+    "code": "668358",
+    "name": "PLAQUETARIA ADHESIVIDAD",
+    "ub": 20.0
+  },
+  {
     "code": "668366",
-    "name": "PLAQUETARIA AGREGACION en PRP (con 5 inductores) PLAQUETARIA AGREGACION RÁPIDA para ASPIRINA",
+    "name": "PLAQUETARIA AGREGACION (con 6 inductores)",
     "ub": 120.0
   },
   {
@@ -6681,17 +6936,22 @@
   },
   {
     "code": "668379",
-    "name": "PLASMA RICO La práctica comprende EN PLAQUETAS, la preparación de productos PREPARACIÓN DE (PRP). biológicos autólogos derivados de sangre periférica, incluyendo Plasma",
+    "name": "PLASMA RICO EN PLAQUETAS, PREPARACIÓN DE (PRP)",
     "ub": 0.0
   },
   {
+    "code": "668383",
+    "name": "PLASMINÓGENO",
+    "ub": 38.0
+  },
+  {
     "code": "668385",
-    "name": "(Biológico-Inmunológico)",
+    "name": "PLASMINÓGENO, ACTIVADOR TISULAR de - t-PA (Biológico-Inmunológico)             : t-PA",
     "ub": 75.0
   },
   {
     "code": "668387",
-    "name": "del (PAI - AIP) (Molecular)",
+    "name": "PLASMINÓGENO, INHIBIDOR del ACTIVADOR TISULAR del (PAI - AIP) (Molecular)           : PAI  4G/5G",
     "ub": 90.0
   },
   {
@@ -6716,7 +6976,7 @@
   },
   {
     "code": "668418",
-    "name": "PM-1, Ac. Anti- (#) PP PE",
+    "name": "PM-1, Ac. Anti-",
     "ub": 0.0
   },
   {
@@ -6766,12 +7026,12 @@
   },
   {
     "code": "668467",
-    "name": "POLIOMAVIRUS JC, ADN - PCR - LCR",
+    "name": "POLIOMAVIRUS JC,  PCR - LCR",
     "ub": 110.0
   },
   {
     "code": "668469",
-    "name": "POLIQUISTOSIS RENAL - PCR (#) PP PE",
+    "name": "POLIQUISTOSIS RENAL - PCR",
     "ub": 0.0
   },
   {
@@ -6801,17 +7061,17 @@
   },
   {
     "code": "668537",
-    "name": "POTASIO - eritrocitario (#) PP PE",
+    "name": "POTASIO - eritrocitario",
     "ub": 0.0
   },
   {
     "code": "668546",
-    "name": "PREALBÚMINA Pro BNP - proHORMONA PEPTIDO ATRIURÉTICO",
+    "name": "PREALBÚMINA",
     "ub": 10.0
   },
   {
     "code": "668554",
-    "name": "CEREBRAL -Terminal (NT-ProBNP)",
+    "name": "Pro BNP - proHORMONA PEPTIDO NATRIURÉTICO CEREBRAL N-Terminal (NT-ProBNP)",
     "ub": 95.0
   },
   {
@@ -6821,7 +7081,7 @@
   },
   {
     "code": "668571",
-    "name": "PROINSULINA - plasmática (#) PP PE",
+    "name": "PROINSULINA - plasmática",
     "ub": 0.0
   },
   {
@@ -6831,12 +7091,12 @@
   },
   {
     "code": "668584",
-    "name": "PROMETRYN 8327",
+    "name": "PROMETRYN",
     "ub": 60.0
   },
   {
     "code": "668588",
-    "name": "PROPAZINA 8327",
+    "name": "PROPAZINA",
     "ub": 60.0
   },
   {
@@ -6846,12 +7106,12 @@
   },
   {
     "code": "668597",
-    "name": "PROPOXIFENO - ORPROPOXIFENO",
+    "name": "PROPOXIFENO - NORPROPOXIFENO",
     "ub": 23.0
   },
   {
     "code": "668606",
-    "name": "PROTEÍNA BÁSICA de MIELINA (LCR)",
+    "name": "PROTEÍNA BÁSICA de MIELINA",
     "ub": 600.0
   },
   {
@@ -6861,7 +7121,7 @@
   },
   {
     "code": "668623",
-    "name": "PROTEÍNA C REACTIVA - LTRASENSIBLE (PCRus)",
+    "name": "PROTEÍNA C REACTIVA - ULTRASENSIBLE (PCRus)",
     "ub": 12.0
   },
   {
@@ -6871,7 +7131,12 @@
   },
   {
     "code": "668631",
-    "name": "PROTEÍNA S Libre (Inmunoturbidimétrico)",
+    "name": "PROTEÍNA S Libre = Inmunoturbidimétrio",
+    "ub": 45.0
+  },
+  {
+    "code": "668640",
+    "name": "PROTEÍNA S Total",
     "ub": 45.0
   },
   {
@@ -6881,12 +7146,12 @@
   },
   {
     "code": "668656",
-    "name": "PROTEINASA 3 (PR3), Ac. Anti- PROTOPORFIRINA ERITROCITARIA LIBRE (FEP)",
+    "name": "PROTEINASA 3 (PR3), Ac. Anti-",
     "ub": 50.0
   },
   {
     "code": "668682",
-    "name": "ZINC PROTOPORFIRINA (ZPP o ZP)",
+    "name": "PROTOPORFIRINA ERITROCITARIA LIBRE (FEP), ZINC PROTOPORFIRINA (ZPP o ZP)",
     "ub": 12.0
   },
   {
@@ -6936,7 +7201,7 @@
   },
   {
     "code": "668794",
-    "name": "Rearreglo de TCR- Citometría de Flujo",
+    "name": "REARREGLO DEL TcR (citrometría de flujo)",
     "ub": 300.0
   },
   {
@@ -6986,12 +7251,12 @@
   },
   {
     "code": "668845",
-    "name": "RETINA, Ac. Anti- (#) PP PE",
+    "name": "RETINA, Ac. Anti-",
     "ub": 0.0
   },
   {
     "code": "668853",
-    "name": "Ri (ANNA-2), Ac. Anti- (NEURONAL UCLEAR-2)",
+    "name": "Ri (ANNA-2), Ac. Anti- (NEURONAL NUCLEAR-2)",
     "ub": 100.0
   },
   {
@@ -7021,7 +7286,7 @@
   },
   {
     "code": "668888",
-    "name": "RNA, Ac. Anti- (#) PP PE",
+    "name": "RNA, Ac. Anti-",
     "ub": 0.0
   },
   {
@@ -7046,7 +7311,7 @@
   },
   {
     "code": "668934",
-    "name": "ROTAVIRUS - Ac-",
+    "name": "ROTAVIRUS - AcC-",
     "ub": 40.0
   },
   {
@@ -7071,7 +7336,7 @@
   },
   {
     "code": "668964",
-    "name": "SALIVA, Ex. Físico-Químico (#) PP PE",
+    "name": "SALIVA, Ex. Físico-Químico",
     "ub": 0.0
   },
   {
@@ -7086,7 +7351,7 @@
   },
   {
     "code": "668990",
-    "name": "SARAMPION, Ac. IgM Anti- SARS-CoV-2 Deteccion de Variantes de Preocupacion",
+    "name": "SARAMPION, Ac. IgM Anti-",
     "ub": 30.0
   },
   {
@@ -7166,12 +7431,12 @@
   },
   {
     "code": "669054",
-    "name": "SIFILIS (ELISA) (#) PP PE",
+    "name": "SIFILIS (ELISA)",
     "ub": 0.0
   },
   {
     "code": "669055",
-    "name": "SIFILIS (ELISA RECOMBINANTE) (#) PP PE",
+    "name": "SIFILIS (ELISA RECOMBINANTE)",
     "ub": 0.0
   },
   {
@@ -7181,7 +7446,7 @@
   },
   {
     "code": "669067",
-    "name": "SIMANZINA 8327",
+    "name": "SIMANZINA",
     "ub": 60.0
   },
   {
@@ -7226,23 +7491,28 @@
   },
   {
     "code": "669101",
-    "name": "FENOTIPIFICACIÓN - Inmunotipiﬁcación. SÍNDROMES MIELOPROLIFERATIVOS -",
+    "name": "SÍNDROMES LINFOPROLIFERATIVOS - FENOTIPIFICACIÓN (Inmunotipificación)",
     "ub": 300.0
   },
   {
     "code": "669102",
-    "name": "FENOTIPIFICACIÓN.- Jak 2 (JANUS QUINASA 2) - mutación: V617F SÍNDROMES MIELOPROLIFERATIVOS -",
+    "name": "SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN.- Jak 2 (JANUS QUINASA 2) - mutación: V617F",
     "ub": 300.0
   },
   {
     "code": "669103",
-    "name": "FENOTIPIFICACIÓN.- Jak 2 (JANUS QUINASA 2) – secuenciación exón 12 SÍNDROMES MIELOPROLIFERATIVOS -",
+    "name": "SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN.- Jak 2 (JANUS QUINASA 2) – secuenciación exón 12",
     "ub": 300.0
   },
   {
     "code": "669104",
-    "name": "FENOTIPIFICACIÓN.- MPL (cada mutación)",
+    "name": "SÍNDROMES MIELOPROLIFERATIVOS - FENOTIPIFICACIÓN.- MPL (cada mutación)",
     "ub": 300.0
+  },
+  {
+    "code": "669105",
+    "name": "SIROLIMUS, DROGA CITOSTÁTICA - RAPAMICINA",
+    "ub": 70.0
   },
   {
     "code": "669106",
@@ -7266,17 +7536,22 @@
   },
   {
     "code": "669118",
-    "name": "SOMATOMEDINA C - IGFB-1 SOMATOMEDINA, PROTEINA TRANSPORTADORA 3 de",
+    "name": "SOMATOMEDINA C- IGFB1",
     "ub": 35.0
   },
   {
     "code": "669120",
-    "name": "(IGFBP-3) (Insulin Like Growth Factor Bind, Prot 3)",
+    "name": "SOMATOMEDINA - IGFBP-3 - (Insulin Like Growth Factor Bind, Prot 3)",
     "ub": 60.0
   },
   {
+    "code": "669127",
+    "name": "SREPTOCOCCUS BETA-HEMOLÍTICO Grupo B - Prenatal (anal/vaginal)",
+    "ub": 18.0
+  },
+  {
     "code": "669129",
-    "name": "- PCR o similar",
+    "name": "STAPHYLOCOCCUS AUREUS METICILINO RESISTENTE - PCR o similar",
     "ub": 90.0
   },
   {
@@ -7311,7 +7586,7 @@
   },
   {
     "code": "669180",
-    "name": "STREPTOZYME, TEST (ESTREPTOZIMA) SUBPOBLACIONES LINFOCITARIAS",
+    "name": "STREPTOZYME, TEST (ESTREPTOZIMA)",
     "ub": 15.0
   },
   {
@@ -7326,12 +7601,12 @@
   },
   {
     "code": "669187",
-    "name": "SUBUNIDAD Alfa HIPOFISIARIA (#) PP PE",
+    "name": "SUBUNIDAD Alfa HIPOFISIARIA",
     "ub": 0.0
   },
   {
     "code": "669195",
-    "name": "SUCCINIL ACETONA - urinaria (#) PP PE",
+    "name": "SUCCINIL ACETONA - urinaria",
     "ub": 0.0
   },
   {
@@ -7346,12 +7621,12 @@
   },
   {
     "code": "669223",
-    "name": "SUDOR, TEST, conﬁrmatorio. (#) PP PE",
+    "name": "SUDOR, TEST CONFIRMATORIO.",
     "ub": 0.0
   },
   {
     "code": "669229",
-    "name": "SULFAHEMOGLOBINA POR COOXIMETRIA (#) PP PE",
+    "name": "SULFAHEMOGLOBINA POR COOXIMETRIA",
     "ub": 0.0
   },
   {
@@ -7361,7 +7636,7 @@
   },
   {
     "code": "669246",
-    "name": "SULFOTEP 8337",
+    "name": "SULFOTEP",
     "ub": 60.0
   },
   {
@@ -7381,12 +7656,12 @@
   },
   {
     "code": "669281",
-    "name": "TALASEMIAS, Beta-Mutaciones (#) PP PE",
+    "name": "TALASEMIAS, Beta-Mutaciones",
     "ub": 0.0
   },
   {
     "code": "669293",
-    "name": "TALIO - pelo (#) PP PE TAQUICARDIA VENTRICULAR - Canalopatia-Taquicardia",
+    "name": "TALIO - pelo",
     "ub": 0.0
   },
   {
@@ -7395,18 +7670,23 @@
     "ub": 0.0
   },
   {
+    "code": "669306",
+    "name": "Tdt - Citometría de Flujo",
+    "ub": 30.0
+  },
+  {
     "code": "669307",
     "name": "TEOFILINA",
     "ub": 50.0
   },
   {
     "code": "669309",
-    "name": "TERBUITRYN 8327",
+    "name": "TERBUITRYN",
     "ub": 60.0
   },
   {
     "code": "669311",
-    "name": "TERBUTHYLAZINA 8327",
+    "name": "TERBUTHYLAZINA",
     "ub": 60.0
   },
   {
@@ -7421,22 +7701,22 @@
   },
   {
     "code": "669314",
-    "name": "TEST de DESENSIBILIZACIÓN TESTICULAR TEST de ITRO BLUE TETRAZOLIUM con Estimulación",
+    "name": "TEST de DESENSIBILIZACIÓN TESTICULAR",
     "ub": 110.0
   },
   {
     "code": "669332",
-    "name": "(Test - BTS)",
+    "name": "TEST de NITRO BLUE TETRAZOLIUM con Estimulación (Test - NBTS)",
     "ub": 34.0
   },
   {
     "code": "669349",
-    "name": "TEST DE ITRO BLUE TETRAZOLIUM (Test - BT)",
+    "name": "TEST DE NITRO BLUE TETRAZOLIUM (Test - NBT)",
     "ub": 34.0
   },
   {
     "code": "669358",
-    "name": "TEST DE UGENT - sérico (#) PP PE",
+    "name": "TEST DE NUGENT - sérico",
     "ub": 0.0
   },
   {
@@ -7466,7 +7746,7 @@
   },
   {
     "code": "669426",
-    "name": "TIONACINA 8337",
+    "name": "TIONACINA",
     "ub": 60.0
   },
   {
@@ -7481,7 +7761,7 @@
   },
   {
     "code": "669443",
-    "name": "TIROGLOBULINA (TGs) TIPIFICACIÓN MOLECULAR DE BACILLUS",
+    "name": "TIROGLOBULINA (TGs)",
     "ub": 12.0
   },
   {
@@ -7500,18 +7780,23 @@
     "ub": 16.0
   },
   {
+    "code": "669486",
+    "name": "TITULACIÓN de ANTICUERPO VIII (Met..Biol.)",
+    "ub": 0.0
+  },
+  {
     "code": "669489",
     "name": "TOLUENO",
     "ub": 24.0
   },
   {
     "code": "669494",
-    "name": "TOXINA BOTULÍNICA, Ac. (#) PP PE TOXINA SHIGA o VEROTOXINAS - ESCHERICCIA COLI",
+    "name": "TOXINA BOTULÍNICA, Ac.",
     "ub": 0.0
   },
   {
     "code": "669503",
-    "name": "(c/u) - PCR",
+    "name": "TOXINA SHIGA o VEROTOXINAS - ESCHERICCIA COLI (c/u) - PCR",
     "ub": 80.0
   },
   {
@@ -7536,37 +7821,42 @@
   },
   {
     "code": "669561",
-    "name": "TOXOPLASMA GONDII, Ac. IgA Anti-",
+    "name": "TOXOPLASMOSIS, Ac. IgA Anti-",
     "ub": 30.0
   },
   {
     "code": "669565",
-    "name": "TOXOPLASMA GONDII, Ac. IgA ISAGA Anti- (#) PP PE",
+    "name": "TOXOPLASMOSIS, Ac. IgA ISAGA Anti-",
     "ub": 0.0
   },
   {
     "code": "669571",
-    "name": "TOXOPLASMA GONDII, Ac. IgG Anti- (ELISA)",
+    "name": "TOXOPLASMOSIS, Ac. IgG Anti- (ELISA)",
     "ub": 10.0
   },
   {
     "code": "669575",
-    "name": "TOXOPLASMA GONDII, Ac. IgG Anti- (Test de avidez)",
+    "name": "TOXOPLASMOSIS, Ac. IgG Anti- (Test de avidez)",
     "ub": 60.0
   },
   {
     "code": "669580",
-    "name": "TOXOPLASMA GONDII, Ac. IgM Anti- (ELISA) TOXOPLASMA GONDII - PCR (LCR o líquido amniótico)",
+    "name": "TOXOPLASMOSIS, Ac. IgM Anti- (ELISA)",
     "ub": 14.0
   },
   {
+    "code": "669588",
+    "name": "TOXOPLASMOSIS, Ac. IgM Anti- (IFI)",
+    "ub": 8.0
+  },
+  {
     "code": "669591",
-    "name": "u otro espécimen)",
+    "name": "TOXOPLASMOSIS - PCR",
     "ub": 90.0
   },
   {
     "code": "669597",
-    "name": "t-PA INMUNOLÓGICO (#) PP PE",
+    "name": "t-PA INMUNOLÓGICO",
     "ub": 0.0
   },
   {
@@ -7575,13 +7865,23 @@
     "ub": 26.0
   },
   {
+    "code": "669622",
+    "name": "TRANSGLUTAMINASA, Ac. IgA Anti- (TGA)",
+    "ub": 23.0
+  },
+  {
+    "code": "669631",
+    "name": "TRANSGLUTAMINASA, Ac. IgG Anti- (TGG)",
+    "ub": 23.0
+  },
+  {
     "code": "669637",
     "name": "TRANSLOCACIÓN, varias - cualitativa (c/u)",
     "ub": 262.0
   },
   {
     "code": "669642",
-    "name": "TRANSLOCACIÓN, varios - cuantitativa (c/u) TRANSTIRETINA, DETECCIÓN DE MUTACIONES",
+    "name": "TRANSLOCACIÓN, varios - cuantitativa (c/u)",
     "ub": 360.0
   },
   {
@@ -7591,7 +7891,7 @@
   },
   {
     "code": "669644",
-    "name": "TREPONEMA PALLIDUM - PCR",
+    "name": "TREPONEMA PALLIDUM, FTA ABS, Ac. IgM Anti-",
     "ub": 80.0
   },
   {
@@ -7611,7 +7911,7 @@
   },
   {
     "code": "669653",
-    "name": "TRICHOMONAS, Cultivo para- (#) PP PE",
+    "name": "TRICHOMONAS, Cultivo para-",
     "ub": 0.0
   },
   {
@@ -7626,12 +7926,12 @@
   },
   {
     "code": "669672",
-    "name": "TRIPLE TEST - Incluye el dopaje de Beta-HCG, Incluye los códigos: 660020, 661175 AFP y E3 (Estriol no conjugado y 665033. o E3 Libre)",
+    "name": "TRIPLE TEST",
     "ub": 0.0
   },
   {
     "code": "669682",
-    "name": "TRIPSINA, Ac. Anti- (#) PP PE",
+    "name": "TRIPSINA, Ac. Anti-",
     "ub": 0.0
   },
   {
@@ -7641,7 +7941,7 @@
   },
   {
     "code": "669691",
-    "name": "TRIPTOFANO (#) PP PE",
+    "name": "TRIPTOFANO",
     "ub": 0.0
   },
   {
@@ -7685,13 +7985,33 @@
     "ub": 0.0
   },
   {
+    "code": "669716",
+    "name": "TROMBOFILIA, Panel básico",
+    "ub": 230.0
+  },
+  {
+    "code": "669725",
+    "name": "TROPONINA I -TnI",
+    "ub": 17.0
+  },
+  {
+    "code": "669734",
+    "name": "TROPONINA T (cualitativo) - TnT-cuali",
+    "ub": 17.0
+  },
+  {
+    "code": "669735",
+    "name": "TROPONINA T (cuantitativo) TnT-cuanti",
+    "ub": 25.0
+  },
+  {
     "code": "669747",
-    "name": "TUMOR, ecrosis Factor (TNFalfa)",
+    "name": "TUMOR, Necrosis Factor",
     "ub": 110.0
   },
   {
     "code": "669759",
-    "name": "UREAPLASMA REALÍTICUM (Cultivo)",
+    "name": "UREAPLASMA UREALÍTICUM (Cultivo).",
     "ub": 25.0
   },
   {
@@ -7706,12 +8026,17 @@
   },
   {
     "code": "669780",
-    "name": "VACUNA LINFOCITARIA (#) PP PE",
+    "name": "VACUNA LINFOCITARIA",
     "ub": 0.0
   },
   {
+    "code": "669787",
+    "name": "VAGINAL, BALANCE DEL CONTENIDO (BACOVA)",
+    "ub": 6.0
+  },
+  {
     "code": "669790",
-    "name": "VANADIO, plasmático o urinario",
+    "name": "VANADIO, plasmático o uriniario.",
     "ub": 20.0
   },
   {
@@ -7766,7 +8091,7 @@
   },
   {
     "code": "669870",
-    "name": "VISCOSIDAD PLASMÁTICA (#) PP PE",
+    "name": "VISCOSIDAD PLASMÁTICA",
     "ub": 0.0
   },
   {
@@ -7791,22 +8116,22 @@
   },
   {
     "code": "669898",
-    "name": "VITAMINA C (plaquetaria) VITAMINA D (1, 25-DIHIDROXICOLECALCIFEROL)",
+    "name": "VITAMINA C (plaquetaria)",
     "ub": 35.0
   },
   {
     "code": "669905",
-    "name": "O CALCITRIOL - 1, 25-VITAMINA D",
+    "name": "VITAMINA D  (1,25-DIHIDROXICOLECALCIFEROL O CALCITRIOL - 1,25-VITAMINA D",
     "ub": 135.0
   },
   {
     "code": "669909",
-    "name": "+ 25-HIDROXICALCIFEROL O COLECALCIFEROL)",
+    "name": "VITAMINA D2 + D3  (ERGOCALCIFEROL + 25-HIDROXICALCIFEROL O COLECALCIFEROL)",
     "ub": 32.0
   },
   {
     "code": "669913",
-    "name": "O COLECALCIFEROL)",
+    "name": "VITAMINA D3 (25-HIDROXICALCIFEROL O COLECALCIFEROL)",
     "ub": 32.0
   },
   {
@@ -7816,7 +8141,7 @@
   },
   {
     "code": "669930",
-    "name": "BAJA DENSIDAD",
+    "name": "VLDL-COLESTEROL, LIPOPROTEINA DE MUY BAJA DENSIDAD.",
     "ub": 4.0
   },
   {
@@ -7831,7 +8156,7 @@
   },
   {
     "code": "669947",
-    "name": "YERSINIA ENTEROCOLITICA, CULTIVO (#) PP PE",
+    "name": "YERSINIA ENTEROCOLITICA, CULTIVO",
     "ub": 0.0
   },
   {
@@ -7841,7 +8166,7 @@
   },
   {
     "code": "669973",
-    "name": "ZAP 70, CD49 d, CD38",
+    "name": "ZAP 70",
     "ub": 105.0
   },
   {
