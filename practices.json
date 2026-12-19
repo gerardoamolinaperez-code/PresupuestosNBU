@@ -3081,32 +3081,32 @@
   },
   {
     "code": "663476",
-    "name": "CD2, Citometría de Flujo CD3, SUBPOBLACIONES LINFOCITARIAS T. PANEL",
+    "name": "CD2, Citometría de Flujo",
     "ub": 70.0
   },
   {
     "code": "663481",
-    "name": "CD45-CD3, CONTEO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo CD4 y CD8 - SUBPOBLACIONES LT NAIVE Y MEMORIA.",
+    "name": "CD3, SUBPOBLACIONES LINFOCITARIAS T. PANEL CD45-CD3, CONTEO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo",
     "ub": 64.0
   },
   {
     "code": "663486",
-    "name": "Panel: CD45RA-CD3-CD4 – CD8- CD27-HLA-DR Opcionales CD45RO-CCR7 - CD28 CD31- Citometría de Flujo CD4 y CD8, SUBPOBLACIONES DE LINFOCITOS T POR",
+    "name": "CD4 y CD8 - SUBPOBLACIONES LT NAIVE Y MEMORIA. Panel: CD45RA-CD3-CD4 – CD8- CD27-HLA-DR Opcionales CD45RO-CCR7 - CD28 CD31- Citometría de Flujo",
     "ub": 134.0
   },
   {
     "code": "663487",
-    "name": "CD4 y CD8. Panel: CD45-CD3-CD4-CD8 Conteo absoluto y/o porcentual- Citometría de Flujo",
+    "name": "CD4 y CD8, SUBPOBLACIONES DE LINFOCITOS T POR CD4 y CD8. Panel: CD45-CD3-CD4-CD8 Conteo absoluto y/o porcentual- Citometría de Flujo",
     "ub": 72.0
   },
   {
     "code": "663490",
-    "name": "CD5, Citometría de Flujo CD19, SUBPOBLACIONES DE LINFOCITOS B NAIVE",
+    "name": "CD5, Citometría de Flujo",
     "ub": 70.0
   },
   {
     "code": "663493",
-    "name": "Y MEMORIA. Panel: CD19-IgD-CD27-CD45-IgM-CD38 OPCIONAL: CD21 CD10 CD24- Citometría de Flujo",
+    "name": " CD19, SUBPOBLACIONES DE LINFOCITOS B NAIVEY MEMORIA. Panel: CD19-IgD-CD27-CD45-IgM-CD38 OPCIONAL: CD21 CD10 CD24- Citometría de Flujo",
     "ub": 142.0
   },
   {
@@ -3126,17 +3126,17 @@
   },
   {
     "code": "663504",
-    "name": "Panel: CD19-CD45. Conteo absoluto y/o porcentua - Citometría de Flujo",
+    "name": "CD19, SUBPOBLACIONES DE LINFOCITOS B. Panel: CD19-CD45. Conteo absoluto y/o porcentua - Citometría de Flujo",
     "ub": 64.0
   },
   {
     "code": "663511",
-    "name": "CD34, STEM CELLS - Panel: CD45-CD34. RECUENTO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo. CD34, STEM CELLS VIABLES - Panel: CD45-CD34 -",
+    "name": "CD34, STEM CELLS - Panel: CD45-CD34. RECUENTO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo.",
     "ub": 70.0
   },
   {
     "code": "663514",
-    "name": "SONDA DE VIABILIDAD. RECUENTO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo",
+    "name": " CD34, STEM CELLS VIABLES - Panel: CD45-CD34 - SONDA DE VIABILIDAD. RECUENTO ABSOLUTO y/o PORCENTUAL - Citometría de Flujo",
     "ub": 85.0
   },
   {
@@ -3206,17 +3206,17 @@
   },
   {
     "code": "663563",
-    "name": "CENTROMERO, Ac. Anti- CÉLULAS T HELPER FOLICULARES Th1 Th2 Th17. Panel:",
+    "name": "CENTROMERO, Ac. Anti-",
     "ub": 22.0
   },
   {
     "code": "663566",
-    "name": "CD4 CD45RA CXCR5(CD185) CCR6(CD186) CXCR3(CD183) CCR4(CD184) opcional PD1 ICOS- Citometría de Flujo CÉLULAS T MEMORIA Th1 Th2 Th17. Panel: CD4 CD45RA",
+    "name": " CÉLULAS T HELPER FOLICULARES Th1 Th2 Th17. Panel: CD4 CD45RA CXCR5(CD185) CCR6(CD186) CXCR3(CD183) CCR4(CD184) opcional PD1 ICOS- Citometría de Flujo",
     "ub": 160.0
   },
   {
     "code": "663568",
-    "name": "CCR6(CD186) CXCR3(CD183) CCR4(CD184) - Citometría de Flujo",
+    "name": " CÉLULAS T MEMORIA Th1 Th2 Th17. Panel: CD4 CD45RA CCR6(CD186) CXCR3(CD183) CCR4(CD184) - Citometría de Flujo",
     "ub": 144.0
   },
   {
@@ -3836,7 +3836,7 @@
   },
   {
     "code": "664350",
-    "name": "- delta-HEXACLORAN - delta-LINDANO - delta-1,2,3,4,5,6 -HEXACLOROCICLOHEXANO.",
+    "name": "Delta-BHC (δ-HCH) - delta-HEXACLORURO de BENCENO - delta-HEXACLORAN - delta-LINDANO - delta-1,2,3,4,5,6 -HEXACLOROCICLOHEXANO.",
     "ub": 60.0
   },
   {
@@ -4086,7 +4086,7 @@
   },
   {
     "code": "664664",
-    "name": "ENFERMEDAD ONCOHEMATOLÓGICA - sensibilidad mínima requerida 10-4, 10-5- Citometría de Flujo",
+    "name": "ENFERMEDAD RESIDUAL MEDIBLE -SEGUIMIENTO EN ENFERMEDAD ONCOHEMATOLÓGICA - sensibilidad mínima requerida 10-4, 10-5- Citometría de Flujo",
     "ub": 650.0
   },
   {
@@ -5521,12 +5521,12 @@
   },
   {
     "code": "666826",
-    "name": "ITRACONAZOL Leucemia Aguda B, T, Mieloide o Síndrome",
+    "name": "ITRACONAZOL",
     "ub": 90.0
   },
   {
     "code": "666833",
-    "name": "Mielodisplásico, Inmunofenotipo en sangre-médula ósea-biopsia-líquido de punción- Citometría de Flujo",
+    "name": "Leucemia Aguda B, T, Mieloide o Síndrome Mielodisplásico, Inmunofenotipo en sangre-médula ósea-biopsia-líquido de punción- Citometría de Flujo",
     "ub": 787.0
   },
   {
@@ -5761,27 +5761,27 @@
   },
   {
     "code": "667127",
-    "name": "LINFOCITARIO, CULTIVO MIXTO LINFOCITOS T, B y NK, RECUENTO ABSOLUTO y/o",
+    "name": "LINFOCITARIO, CULTIVO MIXTO",
     "ub": 0.0
   },
   {
     "code": "667134",
-    "name": "PORCENTUAL. Panel: CD45-CD19-CD3-CD4-CD8.CD56 y/o CD16 - Citometría de Flujo. CD2, subpoblaciones Linfocitaria T, conteo absoluto",
+    "name": "LINFOCITOS T, B y NK, RECUENTO ABSOLUTO y/o PORCENTUAL. Panel: CD45-CD19-CD3-CD4-CD8.CD56 y/o CD16 - Citometría de Flujo.",
     "ub": 110.0
   },
   {
     "code": "667139",
-    "name": "y/o porcentual en respuesta a inmunosupresores. Panel: CD45-CD3-CD2.27- Citometría de Flujo Linfocitos T reguladores, recuento porcentual (%).",
+    "name": "CD2, subpoblaciones Linfocitaria T, conteo absoluto y/o porcentual en respuesta a inmunosupresores. Panel: CD45-CD3-CD2.27- Citometría de Flujo.",
     "ub": 130.0
   },
   {
     "code": "667144",
-    "name": "Panel: CD3 - CD4 - CD25 - CD127 /FoxP3- CD45- Citometría de Flujo LINFOCITOS T - TCR Alfa/Beta DOBLE NEGATIVAS,",
+    "name": " Linfocitos T reguladores, recuento porcentual (%) Panel: CD3 - CD4 - CD25 - CD127 /FoxP3- CD45- Citometría de Flujo",
     "ub": 130.0
   },
   {
     "code": "667147",
-    "name": "CD4 y CD8. Panel: CD4-CD8-CD3-TCRab- Citometría de Flujo.",
+    "name": " LINFOCITOS T - TCR Alfa/Beta DOBLE NEGATIVAS, CD4 y CD8. Panel: CD4-CD8-CD3-TCRab- Citometría de Flujo.",
     "ub": 200.0
   },
   {
@@ -7321,7 +7321,7 @@
   },
   {
     "code": "669185",
-    "name": "Screening. Panel: CD45RA-CD3-CD4 – CD8- CD27-HLA-DR- CD19-IgD-CD45-IgM-CD38-CD56/16- Citometría de Flujo",
+    "name": "Subpoblaciones linfocitarias de memoria B, T y NK, Screening. Panel: CD45RA-CD3-CD4 – CD8- CD27-HLA-DR- CD19-IgD-CD45-IgM-CD38-CD56/16- Citometría de Flujo",
     "ub": 270.0
   },
   {
