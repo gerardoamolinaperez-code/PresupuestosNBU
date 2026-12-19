@@ -321,6 +321,47 @@ function calcTotal() {
   return budgetItems.reduce((sum, item) => sum + calcItemCost(item), 0);
 }
 
+/** Aplica descuento de cobertura de obra social sobre el total. Nunca retorna negativo. */
+function applyCobertura(total) {
+  const modeEl = document.querySelector('input[name="coberturaMode"]:checked');
+  const mode = modeEl ? modeEl.value : 'pct';
+  const raw = document.getElementById('coberturaValor')?.value ?? '0';
+  let result = total;
+
+  if (mode === 'pct') {
+    const pct = parseUB(raw);
+    if (Number.isFinite(pct) && pct > 0) {
+      result = total * (1 - Math.min(pct, 100) / 100);
+    }
+  } else {
+    const monto = parseMoney(raw);
+    if (Number.isFinite(monto) && monto > 0) {
+      result = total - monto;
+    }
+  }
+
+  return Math.max(0, result);
+}
+
+function getCoberturaMode() {
+  const el = document.querySelector('input[name="coberturaMode"]:checked');
+  return el ? el.value : 'pct';
+}
+
+function updateCoberturaLabel() {
+  const label = document.getElementById('coberturaValorLabel');
+  if (!label) return;
+  label.textContent = getCoberturaMode() === 'fijo' ? 'Descuento ($)' : 'Descuento (%)';
+}
+
+function resetCobertura() {
+  const pctRadio = document.getElementById('coberturaPct');
+  if (pctRadio) pctRadio.checked = true;
+  const valor = document.getElementById('coberturaValor');
+  if (valor) valor.value = '0';
+  updateCoberturaLabel();
+}
+
 function renderBudget(full = true) {
   const tbody = document.getElementById('practicesBody');
 
@@ -392,7 +433,7 @@ function renderBudget(full = true) {
 
   const totalInput = document.getElementById('totalACobrar');
   if (!totalInput.dataset.touched) {
-    totalInput.value = formatNumberAR(total);
+    totalInput.value = formatNumberAR(applyCobertura(total));
   }
 }
 
@@ -525,6 +566,7 @@ function clearBudget() {
   totalInput.value = '';
   delete totalInput.dataset.touched;
 
+  resetCobertura();
   initBudget();
   showToast('Presupuesto limpiado');
 }
@@ -799,12 +841,53 @@ async function init() {
     const value = parseMoney(e.target.value);
     if (!Number.isFinite(value) || value < 0) {
       showToast('Ingresá un importe válido (cero o mayor)', 'error');
-      e.target.value = formatNumberAR(calcTotal());
+      e.target.value = formatNumberAR(applyCobertura(calcTotal()));
       delete e.target.dataset.touched;
     } else {
       e.target.value = formatNumberAR(value);
     }
   });
+
+  // Cobertura de obra social
+  document.querySelectorAll('input[name="coberturaMode"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      updateCoberturaLabel();
+      const totalInput = document.getElementById('totalACobrar');
+      delete totalInput.dataset.touched;
+      renderBudget(false);
+    });
+  });
+  const coberturaValor = document.getElementById('coberturaValor');
+  coberturaValor.addEventListener('input', () => {
+    const totalInput = document.getElementById('totalACobrar');
+    delete totalInput.dataset.touched;
+    renderBudget(false);
+  });
+  coberturaValor.addEventListener('change', () => {
+    const mode = getCoberturaMode();
+    const raw = coberturaValor.value;
+    if (mode === 'pct') {
+      const pct = parseUB(raw);
+      if (!Number.isFinite(pct) || pct < 0) {
+        showToast('Ingresá un porcentaje válido (cero o mayor)', 'error');
+        coberturaValor.value = '0';
+      } else {
+        coberturaValor.value = formatUBNumber(Math.min(pct, 100));
+      }
+    } else {
+      const monto = parseMoney(raw);
+      if (!Number.isFinite(monto) || monto < 0) {
+        showToast('Ingresá un monto válido (cero o mayor)', 'error');
+        coberturaValor.value = '0';
+      } else {
+        coberturaValor.value = formatNumberAR(monto);
+      }
+    }
+    const totalInput = document.getElementById('totalACobrar');
+    delete totalInput.dataset.touched;
+    renderBudget(false);
+  });
+  updateCoberturaLabel();
 
   // Admin
   document.getElementById('btnAdmin').addEventListener('click', openAdmin);

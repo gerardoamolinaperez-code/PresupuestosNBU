@@ -99,6 +99,27 @@
 
       <div class="print-only print-total" id="printTotal"></div>
 
+      <!-- Cobertura de obra social -->
+      <div class="cobertura-section no-print" id="coberturaSection">
+        <div class="card-title">Cobertura de obra social</div>
+        <div class="cobertura-grid">
+          <div class="cobertura-modes">
+            <label class="cobertura-mode">
+              <input type="radio" name="coberturaMode" id="coberturaPct" value="pct" checked>
+              <span>Porcentaje (%)</span>
+            </label>
+            <label class="cobertura-mode">
+              <input type="radio" name="coberturaMode" id="coberturaFijo" value="fijo">
+              <span>Monto fijo ($)</span>
+            </label>
+          </div>
+          <div class="field cobertura-value-field">
+            <label for="coberturaValor" id="coberturaValorLabel">Descuento (%)</label>
+            <input type="text" id="coberturaValor" inputmode="decimal" placeholder="0" autocomplete="off" value="0">
+          </div>
+        </div>
+      </div>
+
       <div class="actions-bar no-print">
         <button class="btn btn-danger" id="btnLimpiar">Limpiar</button>
       </div>
