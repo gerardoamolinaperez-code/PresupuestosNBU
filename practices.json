@@ -477,7 +477,7 @@
   {
     "code": "660242",
     "name": "CHAGAS (HAI)",
-    "ub": 3.0
+    "ub": 10.0
   },
   {
     "code": "660243",
@@ -877,7 +877,7 @@
   {
     "code": "660475",
     "name": "HEMOGRAMA.",
-    "ub": 5.0
+    "ub": 6.0
   },
   {
     "code": "660479",
@@ -892,7 +892,7 @@
   {
     "code": "660481",
     "name": "HEPATOGRAMA.",
-    "ub": 6.0
+    "ub": 8.0
   },
   {
     "code": "660483",
@@ -1532,7 +1532,7 @@
   {
     "code": "660870",
     "name": "TOXOPLASMA GONDII (AD o HEA)",
-    "ub": 6.0
+    "ub": 10.0
   },
   {
     "code": "660871",

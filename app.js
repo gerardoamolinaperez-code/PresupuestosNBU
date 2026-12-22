@@ -9,6 +9,7 @@ const STORAGE_KEYS = {
 };
 
 const DEFAULT_ADMIN_PASS = 'laboratorio';
+const THEME_STORAGE_KEY = 'nbu_theme_preference';
 
 let practicesDB = [];       // base + overrides
 let budgetItems = [];       // current budget lines
@@ -744,8 +745,29 @@ function importDB(e) {
   e.target.value = '';
 }
 
+// ---------- Appearance ----------
+function applyTheme(theme) {
+  const selectedTheme = theme === 'dark' ? 'dark' : 'light';
+  document.documentElement.dataset.theme = selectedTheme;
+  const themeButton = document.getElementById('btnToggleTheme');
+  if (themeButton) {
+    themeButton.textContent = selectedTheme === 'dark' ? '☀ Activar tema claro' : '☾ Activar tema oscuro';
+  }
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) themeMeta.setAttribute('content', selectedTheme === 'dark' ? '#0f172a' : '#f8fafc');
+}
+
+function toggleSettingsMenu(forceClose = false) {
+  const menu = document.getElementById('settingsMenu');
+  const trigger = document.getElementById('btnAdmin');
+  const shouldOpen = forceClose ? false : menu.hidden;
+  menu.hidden = !shouldOpen;
+  trigger.setAttribute('aria-expanded', String(shouldOpen));
+}
+
 // ---------- Init ----------
 async function init() {
+  applyTheme(localStorage.getItem(THEME_STORAGE_KEY) || 'light');
   await loadPractices();
   loadUBValues();
   loadLogo();
@@ -889,8 +911,21 @@ async function init() {
   });
   updateCoberturaLabel();
 
-  // Admin
-  document.getElementById('btnAdmin').addEventListener('click', openAdmin);
+  // Settings menu, theme and administration
+  document.getElementById('btnAdmin').addEventListener('click', () => toggleSettingsMenu());
+  document.getElementById('btnToggleTheme').addEventListener('click', () => {
+    const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+    applyTheme(nextTheme);
+    toggleSettingsMenu(true);
+  });
+  document.getElementById('btnOpenAdmin').addEventListener('click', () => {
+    toggleSettingsMenu(true);
+    openAdmin();
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.settings-wrap')) toggleSettingsMenu(true);
+  });
   document.getElementById('btnCloseAdmin').addEventListener('click', closeAdmin);
   document.getElementById('btnAdminLogin').addEventListener('click', checkAdminPass);
   document.getElementById('adminPass').addEventListener('keydown', (e) => {

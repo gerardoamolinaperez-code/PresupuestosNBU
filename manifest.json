@@ -4,8 +4,8 @@
   "description": "Generador de presupuestos de laboratorio basado en el Nomenclador Bioquímico Único",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "background_color": "#f4f6f9",
+  "theme_color": "#f8fafc",
   "orientation": "any",
   "icons": [
     {

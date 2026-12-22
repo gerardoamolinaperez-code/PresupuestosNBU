@@ -1,4 +1,23 @@
 :root {
+  color-scheme: light;
+  --bg: #f4f6f9;
+  --bg-card: #ffffff;
+  --bg-input: #f8fafc;
+  --border: #dbe1e8;
+  --text: #1e293b;
+  --text-muted: #64748b;
+  --accent: #0284c7;
+  --accent-hover: #0369a1;
+  --success: #059669;
+  --danger: #dc2626;
+  --warning: #d97706;
+  --radius: 10px;
+  --shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+  --font: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #0f172a;
   --bg-card: #1e293b;
   --bg-input: #334155;
@@ -10,9 +29,7 @@
   --success: #34d399;
   --danger: #f87171;
   --warning: #fbbf24;
-  --radius: 10px;
   --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-  --font: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 * {
@@ -33,7 +50,7 @@ body {
 .app {
   max-width: 1100px;
   margin: 0 auto;
-  padding: 1rem;
+  padding: 0.75rem;
 }
 
 /* Header */
@@ -42,15 +59,16 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1rem 0 1.5rem;
+  padding: 0.55rem 0 0.75rem;
   border-bottom: 1px solid var(--border);
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.75rem;
 }
 
 .header-left {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 0.7rem;
+  min-width: 0;
 }
 
 .logo-img {
@@ -76,8 +94,8 @@ body {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 1.25rem;
-  margin-bottom: 1.25rem;
+  padding: 0.8rem 0.9rem;
+  margin-bottom: 0.7rem;
   box-shadow: var(--shadow);
 }
 
@@ -87,14 +105,14 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-muted);
-  margin-bottom: 1rem;
+  margin-bottom: 0.55rem;
 }
 
 /* Config UB */
 .config-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1rem;
+  gap: 0.7rem;
 }
 
 .field {
@@ -114,9 +132,9 @@ body {
   background: var(--bg-input);
   border: 1px solid var(--border);
   border-radius: 8px;
-  padding: 0.6rem 0.85rem;
+  padding: 0.45rem 0.7rem;
   color: var(--text);
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-family: inherit;
   transition: border-color 0.15s;
 }
@@ -137,8 +155,8 @@ body {
 /* Search */
 .search-dual-grid {
   display: grid;
-  grid-template-columns: 280px 1fr;
-  gap: 1rem;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  gap: 0.7rem;
   align-items: start;
 }
 
@@ -159,9 +177,9 @@ body {
   background: var(--bg-input);
   border: 1px solid var(--border);
   border-radius: 8px;
-  padding: 0.75rem 1rem;
+  padding: 0.5rem 0.75rem;
   color: var(--text);
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-family: inherit;
 }
 
@@ -233,7 +251,7 @@ body {
 
 .practices-table th {
   text-align: left;
-  padding: 0.6rem 0.5rem;
+  padding: 0.4rem 0.45rem;
   color: var(--text-muted);
   font-weight: 500;
   font-size: 0.75rem;
@@ -243,7 +261,7 @@ body {
 }
 
 .practices-table td {
-  padding: 0.65rem 0.5rem;
+  padding: 0.38rem 0.45rem;
   border-bottom: 1px solid var(--border);
   vertical-align: middle;
 }
@@ -330,8 +348,8 @@ body {
   justify-content: flex-end;
   gap: 1.5rem;
   align-items: center;
-  padding-top: 1rem;
-  margin-top: 0.5rem;
+  padding-top: 0.6rem;
+  margin-top: 0.35rem;
   border-top: 1px solid var(--border);
 }
 
@@ -375,8 +393,8 @@ body {
 
 /* Cobertura de obra social */
 .cobertura-section {
-  margin-top: 1.25rem;
-  padding-top: 1rem;
+  margin-top: 0.7rem;
+  padding-top: 0.6rem;
   border-top: 1px solid var(--border);
 }
 
@@ -438,9 +456,9 @@ body {
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  padding: 0.65rem 1.2rem;
+  padding: 0.5rem 0.9rem;
   border-radius: 8px;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   font-weight: 600;
   font-family: inherit;
   cursor: pointer;
@@ -485,7 +503,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin-top: 1.25rem;
+  margin-top: 0.7rem;
 }
 
 .print-action {
@@ -782,4 +800,101 @@ body {
     grid-template-columns: 1fr;
     gap: 0.4rem;
   }
+}
+
+
+/* Header logo controls and configuration menu */
+.header-logo-upload {
+  margin-top: 0;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.header-logo-upload .btn {
+  padding: 0.42rem 0.7rem;
+  font-size: 0.78rem;
+}
+
+.settings-wrap {
+  position: relative;
+}
+
+.settings-trigger {
+  min-width: 38px;
+  padding: 0.45rem 0.65rem;
+  font-size: 1.05rem;
+}
+
+.settings-menu {
+  position: absolute;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  z-index: 80;
+  min-width: 220px;
+  padding: 0.35rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.settings-menu[hidden] {
+  display: none;
+}
+
+.settings-menu-item {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.settings-menu-item:hover,
+.settings-menu-item:focus-visible {
+  background: var(--bg-input);
+  outline: none;
+}
+
+/* Compact responsive layout */
+@media (min-width: 701px) {
+  .app { max-width: 1180px; }
+  .card-title { margin-bottom: 0.45rem; }
+  .field { gap: 0.25rem; }
+  .field label, .search-label { font-size: 0.75rem; }
+  .practices-table { font-size: 0.84rem; }
+  .practices-table th { padding-top: 0.32rem; padding-bottom: 0.32rem; }
+  .practices-table td { padding-top: 0.3rem; padding-bottom: 0.3rem; }
+}
+
+@media (max-width: 700px) {
+  .header {
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding-bottom: 0.6rem;
+    margin-bottom: 0.6rem;
+  }
+  .header-left {
+    flex-wrap: wrap;
+    gap: 0.45rem 0.6rem;
+  }
+  .header h1 { font-size: 0.98rem; }
+  .logo-img { max-height: 36px; max-width: 82px; }
+  .header-logo-upload { width: 100%; }
+  .header-logo-upload .btn { padding: 0.38rem 0.6rem; }
+  .card { padding: 0.7rem; margin-bottom: 0.6rem; }
+  .card-title { margin-bottom: 0.45rem; font-size: 0.78rem; }
+  .config-grid, .search-dual-grid { gap: 0.55rem; }
+  .search-input, .field input, .field select { padding: 0.48rem 0.65rem; font-size: 0.88rem; }
+  .practices-table { min-width: 590px; font-size: 0.76rem; }
+  .practices-table th, .practices-table td { padding: 0.32rem 0.3rem; }
+  .totals { gap: 0.65rem; padding-top: 0.55rem; }
+  .actions-bar { margin-top: 0.6rem; }
+  .cobertura-section { margin-top: 0.65rem; padding-top: 0.55rem; }
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#f8fafc">
   <meta name="description" content="Generador de presupuestos de laboratorio - Nomenclador Bioquímico Único">
   <title>Presupuesto Laboratorio NBU</title>
   <link rel="manifest" href="manifest.json">
@@ -19,9 +19,20 @@
       <div class="header-left">
         <img id="logoPreview" class="logo-img" alt="Logo" style="display:none;">
         <h1>Presupuesto Laboratorio</h1>
+        <div class="logo-upload header-logo-upload no-print">
+          <label class="btn btn-secondary" for="logoInput">Subir logo</label>
+          <input type="file" id="logoInput" accept="image/*">
+          <button class="btn btn-secondary" id="btnRemoveLogo" style="display:none;">Quitar logo</button>
+        </div>
       </div>
       <div class="header-actions no-print">
-        <button class="btn btn-secondary" id="btnAdmin" title="Administración">⚙</button>
+        <div class="settings-wrap">
+          <button class="btn btn-secondary settings-trigger" id="btnAdmin" title="Configuración" aria-label="Configuración" aria-expanded="false">⚙</button>
+          <div class="settings-menu" id="settingsMenu" hidden>
+            <button class="settings-menu-item" id="btnToggleTheme" type="button">☾ Activar tema oscuro</button>
+            <button class="settings-menu-item" id="btnOpenAdmin" type="button">Administración de prácticas</button>
+          </div>
+        </div>
       </div>
     </header>
 
@@ -37,11 +48,6 @@
           <label for="ubDerivacion">UB Derivación</label>
           <input type="text" id="ubDerivacion" inputmode="decimal" placeholder="0" autocomplete="off">
         </div>
-      </div>
-      <div class="logo-upload">
-        <label class="btn btn-secondary" for="logoInput">Subir logo</label>
-        <input type="file" id="logoInput" accept="image/*">
-        <button class="btn btn-secondary" id="btnRemoveLogo" style="display:none;">Quitar logo</button>
       </div>
     </section>
 
