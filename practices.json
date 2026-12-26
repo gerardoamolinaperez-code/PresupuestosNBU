@@ -47,7 +47,7 @@
   {
     "code": "660015",
     "name": "ALBUMINA - sérica",
-    "ub": 2.0
+    "ub": 5.0
   },
   {
     "code": "660016",
@@ -77,7 +77,7 @@
   {
     "code": "660022",
     "name": "AMILASA - sérica.",
-    "ub": 4.0
+    "ub": 6.0
   },
   {
     "code": "660023",
@@ -152,7 +152,7 @@
   {
     "code": "660046",
     "name": "ANTICUERPOS ANTITIROGLOBULINA (ATG)",
-    "ub": 12.0
+    "ub": 10.0
   },
   {
     "code": "660049",
@@ -161,7 +161,7 @@
   },
   {
     "code": "660051",
-    "name": "ANTIESTREPTOLISINAS \"O\" (ASO / ASTO / AELO), cuantitativa",
+    "name": "ANTIESTREPTOLISINAS \"O\" (ASO / ASTO / AELO / ASLO), cuantitativa",
     "ub": 6.0
   },
   {
@@ -202,7 +202,7 @@
   {
     "code": "660063",
     "name": "ANTICUERPOS Anti- HIV (ELISA)",
-    "ub": 15.0
+    "ub": 11.0
   },
   {
     "code": "660101",
@@ -282,7 +282,7 @@
   {
     "code": "660133",
     "name": "CALCEMIA TOTAL (Ca)",
-    "ub": 2.0
+    "ub": 5.0
   },
   {
     "code": "660134",
@@ -372,7 +372,7 @@
   {
     "code": "660171",
     "name": "COAGULOGRAMA.",
-    "ub": 11.0
+    "ub": 8.0
   },
   {
     "code": "660172",
@@ -387,7 +387,7 @@
   {
     "code": "660174",
     "name": "COLESTEROL TOTAL",
-    "ub": 2.0
+    "ub": 1.5
   },
   {
     "code": "660176",
@@ -647,7 +647,7 @@
   {
     "code": "660343",
     "name": "FERREMIA (Fe)",
-    "ub": 2.0
+    "ub": 5.0
   },
   {
     "code": "660344",
@@ -717,7 +717,7 @@
   {
     "code": "660362",
     "name": "FOSFATEMIA (P)",
-    "ub": 2.0
+    "ub": 5.0
   },
   {
     "code": "660363",
@@ -792,7 +792,7 @@
   {
     "code": "660412",
     "name": "GLUCEMIA (C/U)",
-    "ub": 2.0
+    "ub": 1.5
   },
   {
     "code": "660413",
@@ -817,12 +817,12 @@
   {
     "code": "660420",
     "name": "GLUTAMIL TRANSPEPTIDASA. Gamma-",
-    "ub": 2.5
+    "ub": 5.0
   },
   {
     "code": "660430",
     "name": "GRAHAM, TEST DE",
-    "ub": 3.0
+    "ub": 6.0
   },
   {
     "code": "660432",
@@ -832,7 +832,7 @@
   {
     "code": "660433",
     "name": "GRUPO SANGUÍNEO y FACTOR Rho - Du / Dµ",
-    "ub": 5.0
+    "ub": 8.0
   },
   {
     "code": "660463",
@@ -977,7 +977,7 @@
   {
     "code": "660543",
     "name": "INSULINA.",
-    "ub": 11.0
+    "ub": 10.0
   },
   {
     "code": "660544",
@@ -987,7 +987,7 @@
   {
     "code": "660546",
     "name": "IONOGRAMA - sérico.",
-    "ub": 4.0
+    "ub": 8.0
   },
   {
     "code": "660547",
@@ -1252,7 +1252,7 @@
   {
     "code": "660736",
     "name": "PARASITOLOGICO en MATERIA FECAL.",
-    "ub": 4.0
+    "ub": 6.0
   },
   {
     "code": "660737",
@@ -1302,7 +1302,7 @@
   {
     "code": "660746",
     "name": "PLAQUETAS, RECUENTO DE",
-    "ub": 5.0
+    "ub": 2.0
   },
   {
     "code": "660747",
@@ -1362,12 +1362,12 @@
   {
     "code": "660763",
     "name": "PROTEINAS TOTALES",
-    "ub": 2.0
+    "ub": 5.0
   },
   {
     "code": "660764",
     "name": "PROTEINOGRAMA ELECTROFORÉTICO, en suero",
-    "ub": 18.0
+    "ub": 22.0
   },
   {
     "code": "660765",
@@ -1382,7 +1382,7 @@
   {
     "code": "660767",
     "name": "PROTEINURIA.",
-    "ub": 2.0
+    "ub": 6.0
   },
   {
     "code": "660768",
@@ -1592,7 +1592,7 @@
   {
     "code": "660902",
     "name": "UREA, sérica.",
-    "ub": 2.0
+    "ub": 1.5
   },
   {
     "code": "660903",
@@ -1602,7 +1602,7 @@
   {
     "code": "660904",
     "name": "ÚRICO, ÁCIDO - sérico.",
-    "ub": 2.0
+    "ub": 1.5
   },
   {
     "code": "660905",
@@ -1652,7 +1652,7 @@
   {
     "code": "660933",
     "name": "V D R L / USR",
-    "ub": 4.0
+    "ub": 6.0
   },
   {
     "code": "660935",
@@ -1737,12 +1737,12 @@
   {
     "code": "661035",
     "name": "COLESTEROL HDL (HDL-C)",
-    "ub": 3.0
+    "ub": 5.0
   },
   {
     "code": "661040",
     "name": "COLESTEROL LDL (LDL-C)",
-    "ub": 4.5
+    "ub": 5.0
   },
   {
     "code": "661042",
@@ -1897,7 +1897,7 @@
   {
     "code": "661170",
     "name": "SUBUNIDAD BETA de GONADOTROFINA CORIONICA (cualitativa) - HCG o β-HCG - Sub β",
-    "ub": 8.0
+    "ub": 10.0
   },
   {
     "code": "661175",
@@ -7447,7 +7447,7 @@
   {
     "code": "669375",
     "name": "TESTOSTERONA LIBRE (To-L)",
-    "ub": 15.0
+    "ub": 11.0
   },
   {
     "code": "669383",
@@ -7807,7 +7807,7 @@
   {
     "code": "669913",
     "name": "VITAMINA D3 (25-HIDROXICALCIFEROL O COLECALCIFEROL)",
-    "ub": 32.0
+    "ub": 37.0
   },
   {
     "code": "669920",
